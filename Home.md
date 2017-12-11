@@ -40,7 +40,22 @@ Please read about the consequences of noise induced hearing loss before proceedi
 9. Take out the headphones immediately if you feel uncomfortable
 10. Experience an altered perception of sound
 
+## Defaults
+The default wifi-password is "openmha-wifi".
+The default ssh user name is "pi" and the default password is "openmha"
+The [default openMHA configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/openMHA.cfg) includes:
+* Soft clipping
+* Binaural coherence filter
+* Multi-band dynamic compression
+* Frequency shifter
+
+The default calibration assumes a pre-amplification of 36 dB.
+The sound card is by default limited to -25 dB full scale (FS) which should be roughly 100 dB SPL.
+
 
 # The long route
-[Instructions](Instructions)
+Please read the [Instructions](Instructions)
 
+
+# Connect to the prototype via wifi and configure it
+Please read the [Instructions](Instructions)
