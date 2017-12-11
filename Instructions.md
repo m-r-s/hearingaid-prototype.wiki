@@ -70,4 +70,33 @@ It can be difficult to connect and disconnect jack clients in the terminal. You 
 ## openMHA
 1. Clone the [openMHA](http://www.openmha.org) source code with git: <code>git clone https://github.com/HoerTech-gGmbH/openMHA.git</code>
 2. Follow the installation instructions in the README.md file
-3. Use the [example configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/openMHA.cfg)
+3. Use the [example configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/openMHA.cfg) which works with the proposed setup using the Audioinjector soundcard
+4. There is also a simple [script to start openMHA](https://github.com/m-r-s/hearingaid-prototype/blob/master/start.sh) which starts jack and openMHA, opening the configuration on port 33337.
+
+
+## Remote access with SSH
+1. Start <code>sudo raspi-config</code>
+   1. Change the default password
+   2. Enable SSH access (interfacing options)
+2. Connect the Raspberry Pi to a local area network
+3. Check if it got an IP address: <code>ifconfig</code>
+4. Try to connect to that IP address (or the hostname) from a remote PC with ssh
+5. Use the -L option of SSH to enable port-forwarding of the MHA-control port: <code> ssh -L33337:localhost:33337 pi@HOSTNAME</code>
+
+
+## Graphical user interface
+OpenMHA comes with a graphical configuration tool which can be used to fit the hearing aid to your individual use.
+
+Therefore:
+1. Clone openMHA to your PC.
+2. Connect to the prototype forwarding the configuration port: <code>ssh -L33337:localhost:33337 pi@HOSTNAME</code>
+3. Using GNU/Octave (or Matlab) enter the subdirectory "mha/tools/mfiles"
+4. Edit the file "mhacontrol.m" and comment out lines 55-57 adding "%" to the beginning of those lines (this will prevent mhacontrol from resetting you calibration, only needs to be performed once)
+5. Add the java library: <code>javaaddpath 'mhactl_java.jar'</code>
+6. Run mhacontrol: <code>mhacontrol</code>
+7. Read the openMHA manual for instructions: https://github.com/HoerTech-gGmbH/openMHA/blob/master/openMHA_gui_manual.pdf
+
+
+# Autostart
+To run openMHA automatically when booting the Raspberry Pi: Add the [autostart example](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/home/pi/add_to_.bashrc) to the end of "~/.bashrc"
+
