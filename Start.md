@@ -1,5 +1,5 @@
 # Hardware list
-![Hardware](images/hardware.png)
+![Image](images/hardware.jpg)
 
 1. [Roland CS-10EM Binaural Microphones/Earphones](http://my.roland.com/products/cs-10em/) ~100€
 2. Semi-custom pre-amplifier design based on [ELV circuit](https://www.elv.de/smd-mikrofonvorverstaerker-komplettbausatz.html) with 36dB amplification ~35€
