@@ -1,5 +1,5 @@
 # Hardware list
-![Image](images/hardware.jpg)
+![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/hardware.jpg)
 
 1. [Roland CS-10EM Binaural Microphones/Earphones](http://my.roland.com/products/cs-10em/) ~100€
 2. Semi-custom pre-amplifier design based on [ELV circuit](https://www.elv.de/smd-mikrofonvorverstaerker-komplettbausatz.html) with 36dB amplification ~35€
