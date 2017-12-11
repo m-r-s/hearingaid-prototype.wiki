@@ -1,4 +1,6 @@
-# Basic setup
+# Hardware (related)
+
+## Basic setup
 1. Download Raspbian stretch lite: https://www.raspberrypi.org/downloads/raspbian/
 2. Install the Raspbian image on the SD card: https://www.raspberrypi.org/documentation/installation/installing-images/
 3. Check all hardware parts and batteries
@@ -7,7 +9,7 @@
 6. Connect the powerbank
 7. Try to log in, default user is "pi" and default password "raspberry" (with German keyboard layout letters "z" and "y" are swapped)
 
-# Advanced setup
+## Advanced setup
 1. Complete the basic setup
 2. Run <code>sudo raspi-config</code> (with German keyboard layout the "-" (dash) is on the "?"-key)
    1. Configure your keyboard layout (localization options)
@@ -22,7 +24,7 @@
 6. Configure wifi with hostapd ([example hostapd.conf](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/etc/hostapd/hostapd.conf)) to enable wireless remote access via ssh: https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/
 5. Resource for further low latency audio suggestions: https://wiki.linuxaudio.org/wiki/raspberrypi?&
 
-# Sound card setup
+## Sound card setup
 1. Add a new line with <code>dtoverlay=audioinjector-wm8731-audio</code> at the end of <code>/boot/config.txt</code>
 2. Power off: <code>sudo poweroff</code>
 3. Connect the sound card
@@ -35,3 +37,22 @@ Once you are happy with your configuration you can use <code>sudo alsactl store<
 It will be loaded the next time you boot.
 Here is an [example configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/var/lib/alsa/asound.state).
 Place it in /var/lib/alsa and it will be loaded on the next reboot or with  <code>sudo alsactl restore</code>
+
+# Software
+Update the already installed software and reboot afterwards: <code>sudo apt dist-upgrade</code>
+
+Generally it is advisable to install several packages, some of which are required and some are just for comfort: <code>sudo apt install build-essential haveged ssh mosh byobu git tig htop nmon</code>
+"build-essential" is needed for building software, "haveged" seems to help saving entropy which is needed to start the encrypted wifi connections, "byobu" is handy to tile and detach console sessions.
+
+## Jack audio server
+1. Install jackd: <code>sudo apt install jackd2 libjack-jackd2-dev</code>
+2. Add the following line to the end of the file "~/.bashrc": <code>export DBUS_SESSION_BUS_ADDRESS=unix:path=/run/dbus/system_bus_socket</code>
+3. Create the file <code>/etc/dbus-1/system-local.conf</code> and copy the content of the provided [example](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/etc/dbus-1/system-local.conf).
+4. Reboot the Raspberry: <code>sudo reboot</code>
+5. Look at a list of the sound cards: <code>aplay -l</code>
+6. Try to start jackd with the following command, replacing SOUNDCARD with the name of the soundcard (e.g., "audioinjectorpi" for the Audioinjector soundcard):
+<code>jackd -dalsa -dhw:SOUNDCARD -p96 -n4 -r48000 -s</code>
+7. Stop jackd pressing Ctrl+C
+
+
+
