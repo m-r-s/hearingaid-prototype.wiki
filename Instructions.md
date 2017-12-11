@@ -74,7 +74,7 @@ It can be difficult to connect and disconnect jack clients in the terminal. You 
 4. There is also a simple [script to start openMHA](https://github.com/m-r-s/hearingaid-prototype/blob/master/start.sh) which starts jack and openMHA, opening the configuration on port 33337.
 
 
-## Remote access with SSH
+## Remote access via SSH
 1. Start <code>sudo raspi-config</code>
    1. Change the default password
    2. Enable SSH access (interfacing options)
@@ -84,10 +84,29 @@ It can be difficult to connect and disconnect jack clients in the terminal. You 
 5. Use the -L option of SSH to enable port-forwarding of the MHA-control port: <code> ssh -L33337:localhost:33337 pi@HOSTNAME</code>
 
 
-## Graphical user interface
-OpenMHA comes with a graphical configuration tool which can be used to fit the hearing aid to your individual use.
+## Autostart
+To run openMHA automatically when booting the Raspberry Pi: Add the [autostart example](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/home/pi/add_to_.bashrc) to the end of "~/.bashrc"
 
-Therefore:
+
+# Tests and configuration
+
+## Measuring latency
+There are several different ways to measure the processing latency. Here is one example:
+
+1. Configure your soundcard correctly, e.g., adjust the volume with <code>alsamixer</code>
+2. Start byobu: <code>byobu</code> (Instead, you can also use different terminals with Ctrl+Alt+F2, Ctrl+Alt+F3, ...)
+   1. With byobu, split the window in three tiles, e.g, pressing Shift+F2 twice.
+   2. Toggle between the windows with Shift+F3 and Shift+F4
+3. Start Jack in one terminal: <code>jackd -dalsa -dhw:audioinjectorpi -p48 -n2 -r48000 -s</code>
+4. Start jack_iodelay in another terminal: <code>jack_iodelay</code>
+5. Start njconnect in the last terminal and press "a"
+6. Connect "jack_delay:out" with "system:playback_1" and "system:capture_1" with "jack_delay:in"
+7. Read out the delay: In my example 3.587 ms
+
+
+## Graphical user interface
+OpenMHA comes with a graphical configuration tool which can be used to fit the hearing aid to your individual use. Therefore:
+
 1. Clone openMHA to your PC.
 2. Connect to the prototype forwarding the configuration port: <code>ssh -L33337:localhost:33337 pi@HOSTNAME</code>
 3. Using GNU/Octave (or Matlab) enter the subdirectory "mha/tools/mfiles"
@@ -97,6 +116,20 @@ Therefore:
 7. Read the openMHA manual for instructions: https://github.com/HoerTech-gGmbH/openMHA/blob/master/openMHA_gui_manual.pdf
 
 
-# Autostart
-To run openMHA automatically when booting the Raspberry Pi: Add the [autostart example](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/home/pi/add_to_.bashrc) to the end of "~/.bashrc"
+## Calibration
+The goal of calibrating the setup is to achieve an agreement between physical values and internal values of sound pressure level (SPL).
+In other words, if the current sound pressure is, e.g., 70 dB SPL, the internal measure of the sound pressure should be 70 dB SPL as well; and for the output vice versa.
+
+In openMHA this is achieved by setting the values of <code>mha.calib_in.peaklevel</code> and <code>mha.calib_out.peaklevel</code>.
+You can read out the current internal levels with the Octave-based openMHA GUI using the "levels" tool.
+There, it can help to select the 2 second averaging.
+
+### Ad-hoc "calibration" without level meter
+Configure the hearing aid prototype with the "nogain" fitting (using the openMHA GUI).
+
+Ask someone to talk normally and continously in a quiet environment and read out the internal levels at a distance of 1 meter. 
+To "calibrate" the input, configure <code>mha.calib_in.peaklevel</code> such that the internal value is about 65 dB in that situation.
+
+Then, find a noisy environment with a constant level, e.g., switch on a hair dryer, microwave oven, or vacuum cleaner.
+To calibrate the output, configure <code>mha.calib_in.peaklevel</code> such that the perceived loudness is similar when hearing with the hearing aid prototype and without it.
 
