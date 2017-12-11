@@ -1,1 +1,46 @@
-Welcome to the hearingaid-prototype wiki!
+# Hardware list
+![Image](images/hardware.jpg)
+
+1. [Roland CS-10EM Binaural Microphones/Earphones](http://my.roland.com/products/cs-10em/) ~100€
+2. Semi-custom pre-amplifier design based on [ELV circuit](https://www.elv.de/smd-mikrofonvorverstaerker-komplettbausatz.html) with 36dB amplification ~35€
+3. [Audioinjector.net](http://www.audioinjector.net/rpi-hat) (stereo) £17.50(w/o shipping) ~20€
+4. [Raspberry Pi 3 model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) ~35€
+5. [SanDisk Ultra 32Gb microSDHC UHS-I](https://www.sandisk.com/home/memory-cards/microsd-cards/ultra-microsd) card ~20€
+6. [Intenso Powerbank Q10000](http://intenso.de/produkte_en.php?kategorie=32&&produkt=1481791802) ~15€
+7. Belt bag ~15€
+
+Total: approximately 240€ plus shipping
+
+
+# Warning and disclaimer
+First, a few words of warning:
+
+Hearing aids are medical products!
+You use these instructions and the software at you own risk.
+The described device can produce very high sound levels.
+**Exposure to high sound levels can permanently damage your hearing!**
+*You* are responsible for the configuration of the device and the protection of your hearing.
+
+Please read about the consequences of noise induced hearing loss before proceeding to the fun part: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
+
+
+# Download
+* [SD-card image (version 0.1-pre)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.1-pre.img.xz)
+
+
+# Quick start
+1. Connect the hardware according to the image
+2. Turn fully to the right all knobs of the sound card
+3. Download, extract, and copy the image to the SD card
+4. **Make sure that you don't wear the headphones!**
+5. Boot the hardware
+6. Wait a minute (the first boot takes a bit longer)
+7. Try carefully if the loudspeakers of the headphones produce sound
+8. Carefully plug-in the in-ear headphones
+9. Take out the headphones immediately if you feel uncomfortable
+10. Experience an altered perception of sound
+
+
+# The long route
+
+
