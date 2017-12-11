@@ -57,5 +57,5 @@ The sound card is by default limited to -25 dB full scale (FS) which should be r
 Please read the [Instructions](Instructions)
 
 
-# Connect to the prototype via wifi and configure it
+# Configure the prototype
 Please read the [Instructions](Instructions)
