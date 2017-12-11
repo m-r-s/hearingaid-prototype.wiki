@@ -54,5 +54,12 @@ Generally it is advisable to install several packages, some of which are require
 <code>jackd -dalsa -dhw:SOUNDCARD -p96 -n4 -r48000 -s</code>
 7. Stop jackd pressing Ctrl+C
 
+## njconnect
+It can be difficult to connect and disconnect jack clients in the terminal. You can use "njconnect" which is a simple ncurses based interface to control jack connections: https://sourceforge.net/projects/njconnect/
 
+1. To compile it, you first will need to install the ncurses librar"buildy headers <code>sudo apt install libncurses5-dev</code>
+2. Compile with: <code>make</code>
+3. Run with: <code>./njconnect</code>
+4. Press "a" to see the available and established connections and use "tab" to switch between panels
+"build
 
