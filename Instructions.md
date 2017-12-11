@@ -38,11 +38,13 @@ It will be loaded the next time you boot.
 Here is an [example configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/var/lib/alsa/asound.state).
 Place it in /var/lib/alsa and it will be loaded on the next reboot or with  <code>sudo alsactl restore</code>
 
+
 # Software
 Update the already installed software and reboot afterwards: <code>sudo apt dist-upgrade</code>
 
 Generally it is advisable to install several packages, some of which are required and some are just for comfort: <code>sudo apt install build-essential haveged ssh mosh byobu git tig htop nmon</code>
 "build-essential" is needed for building software, "haveged" seems to help saving entropy which is needed to start the encrypted wifi connections, "byobu" is handy to tile and detach console sessions.
+
 
 ## Jack audio server
 1. Install jackd: <code>sudo apt install jackd2 libjack-jackd2-dev</code>
@@ -54,6 +56,7 @@ Generally it is advisable to install several packages, some of which are require
 <code>jackd -dalsa -dhw:SOUNDCARD -p96 -n4 -r48000 -s</code>
 7. Stop jackd pressing Ctrl+C
 
+
 ## njconnect
 It can be difficult to connect and disconnect jack clients in the terminal. You can use "njconnect" which is a simple ncurses based interface to control jack connections: https://sourceforge.net/projects/njconnect/
 
@@ -63,3 +66,8 @@ It can be difficult to connect and disconnect jack clients in the terminal. You 
 4. Press "a" to see the available and established connections and use "tab" to switch between panels
 "build
 
+
+## openMHA
+1. Clone the [openMHA](http://www.openmha.org) source code with git: <code>git clone https://github.com/HoerTech-gGmbH/openMHA.git</code>
+2. Follow the installation instructions in the README.md file
+3. Use the [example configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/openMHA.cfg)
