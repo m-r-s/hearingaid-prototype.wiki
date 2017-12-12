@@ -42,7 +42,7 @@ Please read about the consequences of noise induced hearing loss before proceedi
 
 ## Defaults
 The default wifi-password is "openmha-wifi".
-The default ssh user name is "pi" and the default password is "openmha"
+The default ssh user name is "pi" and the default password is "openmha".
 The [default openMHA configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/openMHA.cfg) includes:
 * Soft clipping
 * Binaural coherence filter
@@ -51,10 +51,10 @@ The [default openMHA configuration](https://github.com/m-r-s/hearingaid-prototyp
 
 The default calibration assumes a pre-amplification of 36 dB.
 The sound card is by default limited to -25 dB full scale (FS) which should be roughly 100 dB SPL.
-The default gain table (amplification scheme) is taken from the openMHA release configutation.
+The default gain table (amplification scheme) is taken from the [openMHA release configuration](https://github.com/HoerTech-gGmbH/openMHA/blob/v4.5.2/mha/configurations/prerelease_combination.cfg#L978).
 
 # The long route
-Please read the [Instructions](Instructions)
+Please read the [Instructions](Instructions).
 
 
 # Configuration
@@ -64,10 +64,16 @@ We will have to solve some very typical problems before you can really "use" the
 This includes the calibration of the microphones and loudspeakers, the management of feedback, and finally the individualization, i.e., "fitting" to a specific hearing profile.
 
 ## Calibration
-[Calibration](Calibration)
+The goal of [calibrating the setup](Calibration) is to achieve an agreement between physical values and internal values of sound pressure level (SPL).
+It is mainly required to correctly determine which sound levels can be heard by the prospective user, and which cannot.
+
 
 ## Feedback
-[Feedback](Feedback)
+[Feedback](Feedback) is the portion of an emitted signal which is recorded by the microphones.
+It mainly depends on the acoustical paths from the loudspeaker to the microphone, i.e., on the physical connection between both.
+If feedback times amplification exceeds 100% for a certain frequency, the amplitude diverges which results in a loud and unpleasant tone.
+Hence, feedback limits the maximum amplification.
+
 
 ## Fitting
 [Fitting](Fitting)
