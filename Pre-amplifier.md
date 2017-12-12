@@ -18,7 +18,20 @@ The gain is computed by G = (1+R6/R5) * R11/R10 = 11 * R11/1kΩ
 | ------------- | ----- | ----- | ----- | ----- | ----- |
 | R11 / kΩ      | 0.901 | 1.617 | 2.875 | 5.112 | 9.091 |
 
-![Image]()
+![Pre-amplifier circuit](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/images/pre-amplifier-circuit.png)
 
 
 ### Additional information
+
+### Assembled
+![Pre-amplifier assembled](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/images/pre-amplifier-open.png)
+
+| Components per Box | Units required | Unit price | Price |
+| --- | --- | --- | --- |
+| [Microphone amplifier set incl. PCB](http://www.elv.de/smd-mikrofonvorverstaerker-komplettbausatz.html) | 2 | 6 € | 12 € |
+| Additional SMD resistor, cables, solder | 2 | 0.5 € | 1 € |
+| [Texas Instruments OPA 2134 Operational Amplifier](https://www.reichelt.de/ICs-NE-STV-/OPA-2134-UA/3/index.html?ACTION=3&GROUPID=2915&ARTICLE=26823) (Make sure the layout is compatible with the PCB) | 2 | 3 € | 6 € |
+| Jack socket, cinch cable | 1 | 5 € | 5 € |
+| Housing | 1 | 2 € | 2 € |
+| --- | --- | --- | --- |
+| Total | | | **26 €** |
