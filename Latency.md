@@ -1,3 +1,8 @@
+The signal processing after recording a signal and before playing it back takes some time, called latency. If the latency is too high it results in undesired perceptual artifacts.
+This can be interference with the direct sound or a noticeable delay between (visual) movements and the expected change in perceived sound.
+
+As a rule of thumb: Values below 5 ms can be considered good, up to 10 ms acceptable, and above 10 ms potentially disturbing.
+
 There are several different ways to measure the processing latency.
 
 # Measure latency with jack_iodelay
@@ -10,3 +15,8 @@ There are several different ways to measure the processing latency.
 5. Start njconnect in the last terminal and press "a"
 6. Connect "jack_delay:out" with "system:playback_1" and "system:capture_1" with "jack_delay:in"
 7. Read out the delay: In my example **3.587 ms**
+
+Please note, that the value here only includes the recording and playback with jack, but not the signal processing time of openMHA and hence denotes a lower limit.
+
+## Examples measures
+feel free to add your measurements
