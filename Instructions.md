@@ -88,29 +88,8 @@ It can be difficult to connect and disconnect jack clients in the terminal. You 
 To run openMHA automatically when booting the Raspberry Pi: Add the [autostart example](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/home/pi/add_to_.bashrc) to the end of "~/.bashrc"
 
 
-# Tests and configuration
-
-## Measuring latency
-There are several different ways to measure the processing latency. Here is one example:
-
-1. Configure your soundcard correctly, e.g., adjust the volume with <code>alsamixer</code>
-2. Start byobu: <code>byobu</code> (Instead, you can also use different terminals with Ctrl+Alt+F2, Ctrl+Alt+F3, ...)
-   1. With byobu, split the window in three tiles, e.g, pressing Shift+F2 twice.
-   2. Toggle between the windows with Shift+F3 and Shift+F4
-3. Start Jack in one terminal: <code>jackd -dalsa -dhw:audioinjectorpi -p48 -n2 -r48000 -s</code>
-4. Start jack_iodelay in another terminal: <code>jack_iodelay</code>
-5. Start njconnect in the last terminal and press "a"
-6. Connect "jack_delay:out" with "system:playback_1" and "system:capture_1" with "jack_delay:in"
-7. Read out the delay: In my example 3.587 ms
-
-
-## Graphical user interface
-OpenMHA comes with a graphical configuration tool which can be used to fit the hearing aid to your individual use. Therefore:
-
-1. Clone openMHA to your PC.
-2. Connect to the prototype forwarding the configuration port: <code>ssh -L33337:localhost:33337 pi@HOSTNAME</code>
-3. Using GNU/Octave (or Matlab) enter the subdirectory "mha/tools/mfiles"
-4. Edit the file "mhacontrol.m" and comment out lines 55-57 adding "%" to the beginning of those lines (this will prevent mhacontrol from resetting you calibration, only needs to be performed once)
-5. Add the java library: <code>javaaddpath 'mhactl_java.jar'</code>
-6. Run mhacontrol: <code>mhacontrol</code>
-7. Read the openMHA manual for instructions: https://github.com/HoerTech-gGmbH/openMHA/blob/master/openMHA_gui_manual.pdf
+# Tests and configure the device
+1. [Calibrate the device](Calibration)
+2. [Measure the latency](Latency)
+3. [Take note of the limitations due to feedback](Feedback)
+4. [Fit the device to an individual hearing profile](Fitting)
