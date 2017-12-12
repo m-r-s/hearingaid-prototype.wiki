@@ -1,4 +1,4 @@
-# Hardware (related)
+# Hardware
 
 ## Basic setup
 1. Download Raspbian stretch lite: https://www.raspberrypi.org/downloads/raspbian/
