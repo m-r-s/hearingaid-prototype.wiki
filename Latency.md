@@ -1,7 +1,6 @@
 There are several different ways to measure the processing latency.
 
 # Measure latency with jack_iodelay
-Here is one example:
 1. Configure your sound card correctly, e.g., adjust the volume with <code>alsamixer</code>
 2. Start byobu: <code>byobu</code> (Instead, you can also use different terminals with Ctrl+Alt+F2, Ctrl+Alt+F3, ... or connect several times via ssh)
    1. With byobu, split the window in three tiles, e.g, pressing Shift+F2 twice.
