@@ -71,10 +71,11 @@ It is mainly required to correctly determine which sound levels can be heard by 
 ## Feedback
 [Feedback](Feedback) is the portion of an emitted signal which is recorded by the microphones.
 It mainly depends on the acoustical paths from the loudspeaker to the microphone, i.e., on the physical connection between both.
-If feedback times amplification exceeds 100% for a certain frequency, the amplitude diverges which results in a loud and unpleasant tone.
+If feedback-times-amplification exceeds 100% for a certain frequency, the amplitude diverges which results in a loud and unpleasant tone.
 Hence, feedback limits the maximum amplification.
 
 
 ## Fitting
-[Fitting](Fitting)
-
+Hearing impairment is very individual.
+This requires [fitting the provided amplification](Fitting) to the individual hearing profile.
+Excessive compression makes the distinction of soft and loud sounds difficult and also can affect speech intelligibility.
