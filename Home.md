@@ -60,12 +60,16 @@ Please read the [Instructions](Instructions).
 # Configuration
 *Welcome to the world of hearing aids!*
 
-We will have to solve some very typical problems before you can really "use" the device.
-This includes the calibration of the microphones and loudspeakers, the management of feedback, and finally the individualization, i.e., "fitting" to a specific hearing profile.
+We will have to solve (or should recognize) some very typical problems before you can really "use" the device.
+This includes the calibration of the microphones and loudspeakers, the processing latency, the limitations due to feedback, and finally the individualization, i.e., "fitting" to a specific hearing profile.
 
 ## Calibration
 The goal of [calibrating the setup](Calibration) is to achieve an agreement between physical values and internal values of sound pressure level (SPL).
 It is mainly required to correctly determine which sound levels can be heard by the prospective user, and which cannot.
+
+## Latency
+The signal processing after recording a signal and before playing it back takes some time, called [latency](Latency).
+If the latency is too high it results in undesired perceptual artifacts.
 
 
 ## Feedback
