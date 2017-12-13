@@ -87,6 +87,8 @@ It can be difficult to connect and disconnect jack clients in the terminal. You 
 ## Autostart
 To run openMHA automatically when booting the Raspberry Pi: Add the [autostart example](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/home/pi/add_to_.bashrc) to the end of "~/.bashrc"
 
+## Create an SD card image
+An [image of the SD card can be created](Image) to share a pre-configured setup.
 
 # Tests and configure the device
 1. [Calibrate the device](Calibration)
