@@ -1,5 +1,5 @@
 # Download
-* [SD-card image (version 0.1-pre)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.1-pre.img.xz)
+* [SD-card image (version 0.1)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.1.img.xz)
 
 # Creation
 To create the images that are available for download the following steps are performed.:
