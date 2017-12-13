@@ -11,5 +11,6 @@ The feedback seems to have a high degree of variation within a series.
 We observed that even the left and the right side can be very different.
 There is substantial feedback which severely limits the possible amplification at the moment.
 
-We are currently ruunning systematic measurements of feedback paths. The data will soon be provided here. 
+We are currently running systematic measurements of feedback paths.
+The data will soon be provided here. 
 
