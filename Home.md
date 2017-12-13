@@ -24,7 +24,7 @@ The described device can produce very high sound levels.
 Please read about the consequences of noise induced hearing loss before proceeding to the fun part: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
 
 
-# Download
+# Image download
 * [SD-card image (version 0.1-pre)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.1-pre.img.xz)
 
 
