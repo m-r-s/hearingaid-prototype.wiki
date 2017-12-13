@@ -11,3 +11,8 @@ To create the images that are available for download the following steps are per
 6. Copy the whole SD card content to an image file with diskdump (dd)
 7. Shrink the image to the minimal size, e.g., with the script provided here: https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=58069#p436666
 8. compress the image with xz -9
+
+# Signing
+I (Marc René Schädler) sign the released images with GPG.
+The signatures can be found in the repository:
+https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
