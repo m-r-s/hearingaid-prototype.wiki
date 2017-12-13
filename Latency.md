@@ -1,5 +1,7 @@
-The signal processing after recording a signal and before playing it back takes some time, called latency. If the latency is too high it results in undesired perceptual artifacts.
-This can be interference with the direct sound or a noticeable delay between (visual) movements and the expected change in perceived sound.
+The signal processing after recording a signal and before playing it back takes some time, called latency. Latency can result in undesired perceptual artifacts and therefore limit the performance of the hearing device.
+Latency can disturb in different manners:
+* Interference with the direct sound leaking through the earplug and the sound played back by the device. This is referred to as comb-filtering effects, which are perceivable already at very low delays of less than a millisecond
+*  A noticeable delay between visual movements and the expected change in perceived sound, become relevant above roughly 80 ms.
 
 As a rule of thumb: Values below 5 ms can be considered good, up to 10 ms acceptable, and above 10 ms potentially disturbing.
 
