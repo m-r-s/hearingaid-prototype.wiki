@@ -5,7 +5,7 @@ This instructions describe our own semi-custom solution, which you can build up 
 Corresponding author: [Florian Denk](mailto:florian.denk@uni-oldenburg.de) 
 
 
-# Stereo-preamp for 2-Pin elektrectret condenser microphones
+# Stereo-preamp for 2-Pin electret condenser microphones
 The device is optimized for the Roland CS-10EM Binaural Microphones/Earphones, however it can be operated with any two-pin electret microphone that is functional with 9V supply voltage.
 
 The amplifiers are modified from a [complete kit available at ELV.](http://www.elv.de/smd-mikrofonvorverstaerker-komplettbausatz.html)
