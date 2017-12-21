@@ -54,7 +54,7 @@ The [default openMHA configuration](https://github.com/m-r-s/hearingaid-prototyp
 
 The default calibration assumes a pre-amplification of 36 dB.
 The sound card is by default limited to -25 dB full scale (FS) which should be roughly 100 dB SPL.
-The default gain table (amplification scheme) is taken from the [openMHA release configuration](https://github.com/HoerTech-gGmbH/openMHA/blob/v4.5.2/mha/configurations/prerelease_combination.cfg#L978).
+The default gain table (amplification scheme) is taken from the [openMHA prerelease configuration for offline audio file processing](https://github.com/HoerTech-gGmbH/openMHA/blob/v4.5.2/mha/configurations/prerelease_combination.cfg#L978), which applies high gains according to an assumed hearing loss for demonstration purposes.
 
 # The long route
 Please read the [Instructions](Instructions).
