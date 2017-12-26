@@ -1,4 +1,4 @@
-Fitting comprises the [calibration](/Calibration.md) of the device, as well as adjusting the amplifcation settings for a particular hearing loss. 
+Fitting comprises the [calibration](/Calibration.md) of the device, as well as adjusting the amplification settings for a particular hearing loss. 
 
 # Fitting with openMHAs graphical user interface
 OpenMHA comes with a graphical configuration tool which can be used to fit the hearing aid to your individual use. Therefore:
