@@ -13,7 +13,7 @@ OpenMHA comes with a graphical configuration tool which can be used to fit the h
 
 
 # Measure the input output (IO) function of the current MHA configuration
-A very simple possibility to measure the level and frequency dependent gain of the current configuration is to feed signals with a defined level and frequency into the MHA and analyses the corresponding output.
+A simple possibility to measure the level and frequency dependent gain of the current configuration is to feed signals with a defined level and frequency into the MHA and analyses the corresponding output.
 This signal can be a frequency sweep that is repeated at different levels.
 Tools to generate such a signal, to feed it into MHA and record simultaneously, and to evaluate the recorded signals are provided in this repository: https://github.com/m-r-s/hearingaid-prototype/tree/master/tools
 
