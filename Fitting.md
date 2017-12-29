@@ -34,4 +34,9 @@ They are intended to be used as follows:
 
 Here is an example output for a "first fit" the "camfit_compr" gainrule with 40dB hearing loss at all frequencies on one side and no hearing loss at the other side:
 ![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/inout.jpg)
-
+You can see the output levels (in dB full-scale; FS) plotted over the input levels in the upper panel, where the color indicates the corresponding frequency band.
+The left panel shows an almost linear gain (parallel to the diagonal) in the range from -60 to -20 dB.
+The right panel shows a frequency-dependent compressive behavior in that range.
+A polynomial is fitted to the data points of each frequency band.
+These corresponding functions are evaluated at different levels (here: -80 -60 -40 -20 0) and the data is plotted in the lower panel against the center frequency of that band.
+In this representation, the dashed lines indicate the input levels and the continuous lines show the corresponding frequency dependent output levels, where the colors indicates the respective input and output pairs.
