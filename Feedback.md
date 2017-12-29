@@ -14,7 +14,7 @@ There is substantial feedback which severely limits the possible amplification a
 We are currently running systematic measurements of feedback paths.
 The data will soon be provided here. 
 
-## Measure the feedback with on-board tools
+## Measure the feedback path with on-board tools
 An simple possibility for measuring feedback is to play back a white noise signal and simultaneously record the signal from the microphones.
 Tools to generate the signal, to play it back and record simultaneously, and to evaluate the recorded signals are provided in this repository: https://github.com/m-r-s/hearingaid-prototype/tree/master/tools
 
@@ -27,12 +27,20 @@ They are intended to be used as follows:
 6. Place the headphones at least some 10cm away from each other and from any surfaces (dangeling from a chair?).
 7. Run the playback and record script and wait about 20 seconds until it finishes: `./record_feedback.sh /tmp/whitenoise_2ch.wav 22 /tmp/feedback.wav`
 8. Check the output for errors that indicate that some ports could not be connected an repeat the last step if you see that error.
-9. Copy the feedback.wav to your tools directory: `cp /tmp/feedback.wav ~/hearingaid-prototype/tools/`
+9. Copy the recorded "feedback.wav" to your tools directory: `cp /tmp/feedback.wav ~/hearingaid-prototype/tools/`
 10. Run the evaluation script: `./evaluate_feedback.m`
-11. Copy the resulting "feedback.eps" (e.g. using scp) to you local PC to see the results
+11. Copy the resulting "feedback.eps" (e.g., using scp) to you local PC to see the results. The file "feedback.wav" contains the first 100 ms of the feedback impulse response.
 
-Here is an example output (generated on my local PC, the Octave version on Raspbian generates an even uglier one).
+Here is an example output for a pair of Roland CS-10EM earphones:
 ![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/feedback.jpg)
+You can see the impulse responses of both channels in the upper panel, and the corresponding frequency responses in the lower panel.
+The delay from from playback to recording, i.e., the latency, is about 5 ms.
+The feedback paths are very different for both channels.
+At 3kHz, much more energy (about 15 dB) is registered at the microphone in channel 2, compared to channel 1.
+
+
+
+
 
 
 
