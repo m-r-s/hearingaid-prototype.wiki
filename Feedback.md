@@ -24,12 +24,13 @@ They are intended to be used as follows:
 3. Generate the white noise signal: `./generate_whitenoise.m`
 4. Copy the signal to /tmp/: `cp whitenoise_2ch.wav /tmp/`
 5. Be sure that JACK is running. If unsure open another terminal via SSH and run `cd ~/hearingaid-prototype && ./start.sh` and leave that window open.
-6. Place the headphones at least some 10cm away from each other and from any surfaces (dangeling from a chair?).
-7. Run the playback and record script and wait about 20 seconds until it finishes: `./record_feedback.sh /tmp/whitenoise_2ch.wav 22 /tmp/feedback.wav`
-8. Check the output for errors that indicate that some ports could not be connected an repeat the last step if you see that error.
-9. Copy the recorded "feedback.wav" to your tools directory: `cp /tmp/feedback.wav ~/hearingaid-prototype/tools/`
-10. Run the evaluation script: `./evaluate_feedback.m`
-11. Copy the resulting "feedback.eps" (e.g., using scp) to you local PC to see the results. The file "feedback.wav" contains the first 100 ms of the feedback impulse response.
+6. Open `njconnect`, press "a" to see all audio connections, navigate to the "Audio Connections" panel pressing "tabulator", disconnect everything using "backspace", and close njconnect "q".
+7. Place the headphones at least some 10cm away from each other and from any surfaces (dangeling from a chair?).
+8. Run the playback and record script and wait about 20 seconds until it finishes: `./record_feedback.sh /tmp/whitenoise_2ch.wav 22 /tmp/feedback.wav`
+9. Check the output for errors that indicate that some ports could not be connected an repeat the last step if you see that error.
+10. Copy the recorded "feedback.wav" to your tools directory: `cp /tmp/feedback.wav ~/hearingaid-prototype/tools/`
+11. Run the evaluation script: `./evaluate_feedback.m`
+12. Copy the resulting "feedback.eps" (e.g., using scp) to you local PC to see the results. The file "feedback.wav" contains the first 100 ms of the feedback impulse response.
 
 Here is an example output for a pair of Roland CS-10EM earphones:
 ![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/feedback.jpg)
