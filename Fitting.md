@@ -10,3 +10,28 @@ OpenMHA comes with a graphical configuration tool which can be used to fit the h
 5. Add the java library: <code>javaaddpath 'mhactl_java.jar'</code>
 6. Run mhacontrol: <code>mhacontrol</code>
 7. Read the openMHA manual for further instructions: https://github.com/HoerTech-gGmbH/openMHA/blob/master/openMHA_gui_manual.pdf
+
+
+# Measure the input output (IO) function of the current MHA configuration
+A very simple possibility to measure the level and frequency dependent gain of the current configuration is to feed signals with a defined level and frequency into the MHA and analyses the corresponding output.
+This signal can be a frequency sweep that is repeated at different levels.
+Tools to generate such a signal, to feed it into MHA and record simultaneously, and to evaluate the recorded signals are provided in this repository: https://github.com/m-r-s/hearingaid-prototype/tree/master/tools
+
+They are intended to be used as follows:
+1. [Calibrate your setup](Calibrate)
+2. Log-in via SSH and go to the tools directory: `cd ~/hearingaid-prototype/tools`.
+3. Generate the sweep signals: `./generate_sinesweeps.m`.
+4. Copy the generated file to /tmp/: `cp sinesweeps_2ch.wav /tmp/`.
+5. Be sure that JACK and MHA are running. If unsure open another terminal via SSH and run `cd ~/hearingaid-prototype && ./start.sh` and leave that window open.
+6. Apply the desired fitting.
+7. Open `njconnect`, press "a" to see all audio connections, navigate to the "Audio Connections" panel pressing "tabulator", disconnect everything using "backspace", and close njconnect "q".
+8. Run the playback and record script and wait about 50 seconds until it finishes: `./record_MHAIO.sh /tmp/sinesweeps_2ch.wav 50 /tmp/inout.wav`.
+9. Check the output for errors that indicate that some ports could not be connected an repeat the last step if you see that error.
+10. Copy the recorded "inout.wav" to your tools directory: `cp /tmp/inout.wav ~/hearingaid-prototype/tools/`.
+11. Run the evaluation script: `./evaluate_inout.m`. (this can take several minutes)
+12. Copy the resulting "inout.eps" (e.g., using scp) to you local PC to see the results.
+
+
+Here is an example output for a "first fit" the "camfit_compr" gainrule with 40dB hearing loss at all frequencies on one side and no hearing loss at the other side:
+![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/inout.jpg)
+
