@@ -22,7 +22,7 @@ They are intended to be used as follows:
 1. [Calibrate your setup](Calibrate)
 2. Log-in via SSH and go to the tools directory: `cd ~/hearingaid-prototype/tools`
 3. Generate the white noise signal: `./generate_whitenoise.m`
-4. Copy the signal to /tmp/: `cp whitenoise_2ch.wav /tmp/`
+4. Copy the generated file to /tmp/: `cp whitenoise_2ch.wav /tmp/`
 5. Be sure that JACK is running. If unsure open another terminal via SSH and run `cd ~/hearingaid-prototype && ./start.sh` and leave that window open.
 6. Open `njconnect`, press "a" to see all audio connections, navigate to the "Audio Connections" panel pressing "tabulator", disconnect everything using "backspace", and close njconnect "q".
 7. Place the headphones at least some 10cm away from each other and from any surfaces (dangeling from a chair?).
