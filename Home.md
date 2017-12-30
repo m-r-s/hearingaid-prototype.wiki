@@ -54,7 +54,7 @@ The [default openMHA configuration](https://github.com/m-r-s/hearingaid-prototyp
 
 The default calibration assumes a pre-amplification of 36 dB.
 The sound card is by default limited to -25 dB full scale (FS) which should be roughly 100 dB SPL.
-The openMHA configuration is a modified version of the [2017 openMHA prerelease configuration for offline audio file processing](https://github.com/HoerTech-gGmbH/openMHA/blob/v4.5.2/mha/configurations/prerelease_combination.cfg#L978), where the adaptive differential microphones (ADM) plugin has been removed and the default gain table (amplification scheme) has been set to "no amplification" (starting from SD card image version 0.2; to be released soon).
+The openMHA configuration is a modified version of the [2017 openMHA prerelease configuration for offline audio file processing](https://github.com/HoerTech-gGmbH/openMHA/blob/v4.5.2/mha/configurations/prerelease_combination.cfg#L978), where the adaptive differential microphones (ADM) plugin has been removed and the default gain table (amplification scheme) has been set to "no amplification" (starting from SD card image version 0.2).
 In earlier versions, the default gain table was taken unmodified from the prerelease configuration, which applied high gains at some frequencies.
 
 # The long route
