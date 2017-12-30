@@ -19,17 +19,17 @@ Tools to generate such a signal, to feed it into MHA and record simultaneously, 
 
 They are intended to be used as follows:
 1. [Calibrate your setup](Calibrate)
-2. Log-in via SSH and go to the tools directory: `cd ~/hearingaid-prototype/tools`.
-3. Generate the sweep signals: `./generate_sinesweeps.m`.
-4. Copy the generated file to /tmp/: `cp sinesweeps_2ch.wav /tmp/`.
+2. Log-in via SSH and go to the tools directory: `cd ~/hearingaid-prototype/tools`
+3. Generate the sweep signals: `./generate_sinesweeps.m`
+4. Copy the generated file to /tmp/: `cp sinesweeps_2ch.wav /tmp/`
 5. Be sure that JACK and MHA are running. If unsure open another terminal via SSH and run `cd ~/hearingaid-prototype && ./start.sh` and leave that window open.
-6. Apply the desired fitting.
-7. Open `njconnect`, press "a" to see all audio connections, navigate to the "Audio Connections" panel pressing "tabulator", disconnect everything using "backspace", and close njconnect "q".
-8. Run the playback and record script and wait about 50 seconds until it finishes: `./record_MHAIO.sh /tmp/sinesweeps_2ch.wav 50 /tmp/inout.wav`.
-9. Check the output for errors that indicate that some ports could not be connected an repeat the last step if you see that error.
-10. Copy the recorded "inout.wav" to your tools directory: `cp /tmp/inout.wav ~/hearingaid-prototype/tools/`.
-11. Run the evaluation script: `./evaluate_inout.m`. (this can take several minutes)
-12. Copy the resulting "inout.eps" (e.g., using scp) to you local PC to see the results.
+6. Apply the desired fitting
+7. Open `njconnect`, press "a" to see all audio connections, navigate to the "Audio Connections" panel pressing "tabulator", disconnect everything using "backspace", and close njconnect "q"
+8. Run the playback and record script and wait about 50 seconds until it finishes: `./record_MHAIO.sh /tmp/sinesweeps_2ch.wav 50 /tmp/inout.wav`
+9. Check the output for errors that indicate that some ports could not be connected an repeat the last step if you see that error
+10. Copy the recorded "inout.wav" to your tools directory: `cp /tmp/inout.wav ~/hearingaid-prototype/tools/`
+11. Run the evaluation script: `./evaluate_inout.m` (this can take several minutes)
+12. Copy the resulting "inout.eps" (e.g., using scp) to you local PC to see the results
 
 
 Here is an example output for a "first fit" the "camfit_compr" gainrule with 40dB hearing loss at all frequencies on one side and no hearing loss at the other side:
