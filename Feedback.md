@@ -20,14 +20,14 @@ Tools to generate the signal, to play it back and record simultaneously, and to 
 
 They are intended to be used as follows:
 1. [Calibrate your setup](Calibrate)
-2. Log-in via SSH and go to the tools directory: `cd ~/hearingaid-prototype/tools`.
-3. Generate the white noise signal: `./generate_whitenoise.m`.
-4. Copy the generated file to /tmp/: `cp whitenoise_2ch.wav /tmp/`.
-5. Be sure that JACK is running. If unsure open another terminal via SSH and run `cd ~/hearingaid-prototype && ./start.sh` and leave that window open.
-6. Open `njconnect`, press "a" to see all audio connections, navigate to the "Audio Connections" panel pressing "tabulator", disconnect everything using "backspace", and close njconnect "q".
-7. Place the headphones at least some 10cm away from each other and from any surfaces (dangeling from a chair?).
-8. Run the playback and record script and wait about 20 seconds until it finishes: `./record_feedback.sh /tmp/whitenoise_2ch.wav 22 /tmp/feedback.wav`.
-9. Check the output for errors that indicate that some ports could not be connected an repeat the last step if you see that error.
+2. Log-in via SSH and go to the tools directory: `cd ~/hearingaid-prototype/tools`
+3. Generate the white noise signal: `./generate_whitenoise.m`
+4. Copy the generated file to /tmp/: `cp whitenoise_2ch.wav /tmp/`
+5. Be sure that JACK is running. If unsure, open another terminal via SSH and run `cd ~/hearingaid-prototype && ./start.sh` and leave that window open.
+6. Open `njconnect`, press "a" to see all audio connections, navigate to the "Audio Connections" panel pressing "tabulator", disconnect everything using "backspace", and close njconnect "q"
+7. Place the headphones at least some 10cm away from each other and from any surfaces (dangeling from a chair?)
+8. Run the playback and record script and wait about 20 seconds until it finishes: `./record_feedback.sh /tmp/whitenoise_2ch.wav 22 /tmp/feedback.wav`
+9. Check the output for errors that indicate that some ports could not be connected an repeat the last step if you see that error
 10. Copy the recorded "feedback.wav" to your tools directory: `cp /tmp/feedback.wav ~/hearingaid-prototype/tools/`
 11. Run the evaluation script: `./evaluate_feedback.m`.
 12. Copy the resulting "feedback.eps" (e.g., using scp) to you local PC to see the results. The file "feedback.wav" contains the first 100 ms of the feedback impulse response.
