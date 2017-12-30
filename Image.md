@@ -1,5 +1,13 @@
 # Download
-* [SD-card image (version 0.1)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.1.img.xz)
+**Version 0.1**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.1.img.xz) | [GPG-signature](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/signatures/raspbian-openMHA-0.1.img.xz.asc)
+- Initial release
+
+**Version 0.2**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.2.img.xz) | [GPG-signature](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/signatures/raspbian-openMHA-0.2.img.xz.asc)
+- Updated openMHA to version 4.5.3
+- Updated Raspbian
+- Changed default gain table to no amplification. You will probably want to [change the gain table](Fitting) in order to hear an effect.
+- Added tools to measure [feedback](Feedback) and [IO-functions](Fitting)
+
 
 # Creation
 To create the images that are available for download the following steps are performed.:
