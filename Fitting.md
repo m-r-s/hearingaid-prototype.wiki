@@ -22,7 +22,7 @@ They are intended to be used as follows:
 2. Log-in via SSH and go to the tools directory: `cd ~/hearingaid-prototype/tools`
 3. Generate the sweep signals: `./generate_sinesweeps.m`
 4. Copy the generated file to /tmp/: `cp sinesweeps_2ch.wav /tmp/`
-5. Be sure that JACK and MHA are running. If unsure open another terminal via SSH and run `cd ~/hearingaid-prototype && ./start.sh` and leave that window open.
+5. Be sure that JACK and MHA are running. If unsure, open another terminal via SSH and run `cd ~/hearingaid-prototype && ./start.sh` and leave that window open.
 6. Apply the desired fitting
 7. Open `njconnect`, press "a" to see all audio connections, navigate to the "Audio Connections" panel pressing "tabulator", disconnect everything using "backspace", and close njconnect "q"
 8. Run the playback and record script and wait about 50 seconds until it finishes: `./record_MHAIO.sh /tmp/sinesweeps_2ch.wav 50 /tmp/inout.wav`
