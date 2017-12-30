@@ -1,8 +1,8 @@
 # Download
-**Version 0.1**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.1.img.xz) | [GPG-signature](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/signatures/raspbian-openMHA-0.1.img.xz.asc)
+**Version 0.1**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.1.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Initial release
 
-**Version 0.2**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.2.img.xz) | [GPG-signature](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/signatures/raspbian-openMHA-0.2.img.xz.asc)
+**Version 0.2**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.2.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Updated openMHA to version 4.5.3
 - Updated Raspbian
 - Changed default gain table to no amplification. You will probably want to [change the gain table](Fitting) in order to hear an effect.
