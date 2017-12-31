@@ -35,7 +35,7 @@ They are intended to be used as follows:
 Here is an example output for a pair of Roland CS-10EM earphones:
 ![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/feedback.jpg)
 You can see the impulse responses of both channels in the upper panel, and the corresponding frequency responses in the lower panel.
-The delay from from playback to recording, i.e., the latency, is about 5 ms.
+The delay from playback to recording, i.e., the latency, is about 5 ms.
 The feedback paths are very different for both channels.
 At 3kHz, much more energy (about 15 dB) is registered at the microphone in channel 2, compared to channel 1.
 
