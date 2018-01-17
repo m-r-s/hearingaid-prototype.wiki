@@ -1,7 +1,7 @@
 # Hardware list
 ![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/hardware.jpg)
 
-1. [Roland CS-10EM Binaural Microphones/Earphones](http://my.roland.com/products/cs-10em/) ~100€
+1. [Roland CS-10EM Binaural Microphones/Earphones](http://my.roland.com/products/cs-10em/) ~100€ (not produced anymore) 
 2. [Semi-custom pre-amplifier design](https://github.com/m-r-s/hearingaid-prototype/wiki/Pre-amplifier) based on [ELV circuit](https://www.elv.de/smd-mikrofonvorverstaerker-komplettbausatz.html) with 36dB amplification ~35€
 3. [Audioinjector.net](http://www.audioinjector.net/rpi-hat) (stereo) £17.50(w/o shipping) [~20€](http://shop.audioinjector.net/detail/sound_card/Stereo+Raspberry+pi+sound+card)
 4. [Raspberry Pi 3 model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) ~35€
