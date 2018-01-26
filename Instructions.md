@@ -79,7 +79,7 @@ It can be difficult to connect and disconnect jack clients in the terminal. You 
    1. Change the default password
    2. Enable SSH access (interfacing options)
 2. Connect the Raspberry Pi to a local area network
-3. Check if it got an IP address: <code>ifconfig</code>
+3. Check if it got an IP address: <code>ifconfig</code> (default 172.24.1.1)
 4. Try to connect to that IP address (or the hostname) from a remote PC with ssh
 5. Use the -L option of SSH to enable port-forwarding of the MHA-control port: <code> ssh -L33337:localhost:33337 pi@HOSTNAME</code>
 
