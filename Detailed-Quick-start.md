@@ -1,6 +1,6 @@
 ---------------- page still under construction ------------------
 
-This page is supposed to give a more detailed Quick start instruction than given in "Home"-Wiki. At first it will be explained how to get the hearing aid device working, then there will be a explanation on how to calibrate the device.
+This page is supposed to give a more detailed Quick start instruction than given in "Home"-Wiki. At first it will be explained how to get the hearing aid device working. Then there will be an explanation on how to calibrate the device.
 
 # Setup:
 1.	At first download the image in “Home”-Wiki.
