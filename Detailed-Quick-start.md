@@ -35,4 +35,5 @@ After you have done the general setup of the hearing aid prototype, you are supp
 5.	Now use the remote access of putty. Type `cd hearingaid-prototype` to open this folder. Here do `nano openMHA.cfg` to open the configuration of openMHA with a text editor.
 6.	Scroll to the entry "mha.calib_in.peaklevel" and add in this row the Difference calculated to the given values (i.e. thos 10 dB). Save with Ctrl-O and close with Ctrl-X.
 7.	After doing this, reboot the Pi with `sudo reboot`.
-8.	To improve the calibration further find now a noisy environment, like a hair dryer, microwave oven or a vacuum cleaner.   
+8.	To improve the calibration further find now a noisy environment, like a hair dryer, microwave oven or a vacuum cleaner. 
+... To be continued ...
