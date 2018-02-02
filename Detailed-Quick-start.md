@@ -4,7 +4,7 @@
 This page is supposed to give a more detailed Quick start instruction than given in "Home"-Wiki. At first it will be explained how to get the hearing aid device working. Then there will be an explanation on how to calibrate the device.
 
 # Setup:
-1.	At first download the image in “Home”-Wiki.
+1.	At first download the image in “Home”-Wiki "Image download".
 2.	Use i.e. the program “Etcher” to put the image to your SD-card. Then put the SD-card in your Raspberry-Pi.
 3.	Turn fully to the right all knobs of the sound card.
 4.	Connect the hardware according to the image in “Home”-Wiki. Make sure that you are not wearing the headphones!
