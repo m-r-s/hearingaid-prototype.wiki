@@ -1,5 +1,5 @@
 ---------------- this page is still under construction ------------------
-
+# Setup:
 1.	At first download the image in “Home”-Wiki.
 2.	Use i.e. the program “Etcher” to put the image to your SD-card. Then put the SD-card in your Raspberry-Pi.
 3.	Turn fully to the right all knobs of the sound card.
@@ -10,7 +10,7 @@
 8.	Take out the headphones immediately of you feel uncomfortable
 9.	Experience an altered perception of sound
 
-Calibration:
+# Calibration:
 After you have done the general setup of the hearing aid prototype, you are supposed to hear basically what you hear without the device. To do a precise calibration, OpenMHA comes with a graphical configuration tool which can be used to fit the hearing aid to your individual purpose. Also you can use this graphical user interface to change the hearing aid algorithm. In the following I will explain the installation of that user interface:
 1.	First download the github repository “HoerTech-gGmbH / openMHA”
 2.	Connect to the wifi-network “openMHA-wifi” with wifi-password “openmha-wifi”.
