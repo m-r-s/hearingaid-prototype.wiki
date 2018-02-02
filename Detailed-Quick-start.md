@@ -1,4 +1,7 @@
----------------- this page is still under construction ------------------
+---------------- page still under construction ------------------
+
+This page is supposed to give a more detailed Quick start instruction than given in "Home"-Wiki. At first it will be explained how to get the hearing aid device working, then there will be a explanation on how to calibrate the device.
+
 # Setup:
 1.	At first download the image in “Home”-Wiki.
 2.	Use i.e. the program “Etcher” to put the image to your SD-card. Then put the SD-card in your Raspberry-Pi.
