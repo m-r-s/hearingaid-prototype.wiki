@@ -14,7 +14,7 @@ Ask someone to talk normally and continously in a quiet environment and read out
 To "calibrate" the input, configure <code>mha.calib_in.peaklevel</code> such that the internal value is about 65 dB in that situation.
 
 Then, find a noisy environment with a constant level, e.g., switch on a hair dryer, microwave oven, or vacuum cleaner.
-To calibrate the output, configure <code>mha.calib_in.peaklevel</code> such that the perceived loudness is similar when hearing with the hearing aid prototype and without it.
+To calibrate the output, configure <code>mha.calib_out.peaklevel</code> such that the perceived loudness is similar when hearing with the hearing aid prototype and without it.
 
 
 # Calibration with a level meter
