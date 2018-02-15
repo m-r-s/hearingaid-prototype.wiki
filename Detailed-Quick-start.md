@@ -15,7 +15,7 @@ This page is supposed to give a more detailed Quick start instruction than given
 9.	Experience an altered perception of sound
 
 # Calibration:
-After you have done the general setup of the hearing aid prototype, you are supposed to hear basically what you hear without the device. To do a precise calibration, OpenMHA comes with a graphical configuration tool which can be used to fit the hearing aid to your individual purpose. Also you can use this graphical user interface to change the hearing aid algorithm. In the following the installation of that user interface will be explained the installation:
+After you have done the general setup of the hearing aid prototype, you are supposed to hear basically what you hear without the device. To do a precise calibration, OpenMHA comes with a graphical configuration tool which can be used to fit the hearing aid to your individual purpose. Also you can use this graphical user interface to change the hearing aid algorithm. In the following the installation of that user interface will be explained:
 
 1.	First download the github repository "HoerTech-gGmbH / openMHA"
 2.	Connect to the wifi-network "openMHA-wifi" with default wifi-password "openmha-wifi".
