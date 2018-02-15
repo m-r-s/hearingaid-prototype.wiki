@@ -19,9 +19,9 @@ After you have done the general setup of the hearing aid prototype, you are supp
 
 1.	First download the github repository "HoerTech-gGmbH / openMHA"
 2.	Connect to the wifi-network "openMHA-wifi" with default wifi-password "openmha-wifi".
-3.	Download the program "PuTTY" to connect with the prototype. Start Putty and set "Hostname" to "172.24.1.1" and "Port" to "22". Then open the category "SSH" in the Putty configuration window. There choose the category "Tunnels". Hear set the "Source port" to "33337" and the "Destination" to "localhost:33337".
+3.	Download the program "PuTTY" to connect with the prototype. Start Putty and set "Hostname" to "172.24.1.1" and "Port" to "22". Then open the category "SSH" in the Putty configuration window. There choose the category "Tunnels". Here set the "Source port" to "33337" and the "Destination" to "localhost:33337".
 4.	Putty opens a terminal window. There use the username "pi" and the default password "openmha". Now you are in remote control to the Raspberry-Pi.
-5.	Now using GNU/Octave (or Matlab) enter the subdirectory of the downloaded openMHA-master/mha/tools/mfiles.
+5.	Using GNU/Octave (or Matlab) enter the subdirectory of the downloaded openMHA-master/mha/tools/mfiles.
 6.	Edit the file "mhacontrol.m" and comment out the lines 55-57 adding " % " to the beginning of those lines. (this will prevent mhacontrol from resetting your calibration, only needs to be performed once)
 7.	Add the java library with `javaaddpath mhactl_java.jar`.
 8.	Now run mhacontrol with `mhacontrol`.
