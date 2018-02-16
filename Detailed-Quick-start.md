@@ -11,7 +11,7 @@ This page is supposed to give a more detailed Quick start instruction than given
 5.	As soon as you connect the Raspberry-Pi to the Battery, it will start to boot. The first boot takes a bit longer.
 6.	Try carefully if the loudspeakers of the headphones produce sound.
 7.	Carefully plug-in the in-ear headphones
-8.	Take out the headphones immediately of you feel uncomfortable
+8.	Take out the headphones immediately if you feel uncomfortable
 9.	Experience an altered perception of sound
 
 # Calibration:
