@@ -31,7 +31,7 @@ The gain is computed by G = (1+R6/R5) * R11/R10 = 11 * R11/1kΩ
 * Internal connections:
    * Battery: ST1 / ST2, both amplifiers in parallel
    * Connection to microphones: Tip: Microphone 1 signal (-> ST4, Amp 1), Ring: Channel 2 (-> ST4, Amp 2), Sleeve: Masse (-> ST5 Amp 1 + Amp 2), 
-   * Connection to Soundcard: white cinch cable: Signal to ST7, Ground to ST7 (both Amp 1). red cinch cable: Signal to ST7, Ground to ST7 (both Amp 2). A length of 50 cm is usually sufficient.
+   * Connection to Soundcard: white cinch cable: Signal to ST6, Ground to ST7 (both Amp 1). red cinch cable: Signal to ST6, Ground to ST7 (both Amp 2). A length of 50 cm is usually sufficient.
 * Voltage supply (between ST2 and ST 3)
 * 1x 9V Block battery. Capacity is 500-700 mAh, should last about 20 h
 * It is handy to use an operation LED parallel to the voltage supply
