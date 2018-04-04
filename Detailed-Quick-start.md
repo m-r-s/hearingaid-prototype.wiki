@@ -1,6 +1,3 @@
---------------------------------------- page still under construction -------------------------------------
-
-
 This page is supposed to give a more detailed start instruction than given in ["Home-Wiki"](https://github.com/m-r-s/hearingaid-prototype/wiki). At first it will be explained how to get the hearing aid device working. Then there will be an explanation on how to calibrate the device.
 
 # Setup:
