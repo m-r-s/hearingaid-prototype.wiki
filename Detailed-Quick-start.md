@@ -1,25 +1,25 @@
 --------------------------------------- page still under construction -------------------------------------
 
 
-This page is supposed to give a more detailed start instruction than given in "Home"-Wiki. At first it will be explained how to get the hearing aid device working. Then there will be an explanation on how to calibrate the device.
+This page is supposed to give a more detailed start instruction than given in ["Home-Wiki"](https://github.com/m-r-s/hearingaid-prototype/wiki). At first it will be explained how to get the hearing aid device working. Then there will be an explanation on how to calibrate the device.
 
 # Setup:
-1.	At first download the image in "Home"-Wiki in "Image download".
-2.	Use i.e. the program "Etcher" to put the image to your SD-card. Then put the SD-card in your Raspberry-Pi.
+1.	At first download the image in ["Home-Wiki"](https://github.com/m-r-s/hearingaid-prototype/wiki) under "Image download".
+2.	Use i.e. the program ["Etcher"](https://etcher.io/) to put the image to your SD-card. Then put the SD-card in your Raspberry-Pi.
 3.	Turn fully to the right all knobs of the sound card.
-4.	Connect the hardware according to the image in "Home"-Wiki. Make sure that you are not wearing the headphones!
+4.	Connect the hardware according to the image in ["Home-Wiki"](https://github.com/m-r-s/hearingaid-prototype/wiki). Make sure that you are not wearing the headphones!
 5.	As soon as you connect the Raspberry-Pi to the Battery, it will start to boot. The first boot takes a bit longer.
 6.	Try carefully if the loudspeakers of the headphones produce sound.
 7.	Carefully plug-in the in-ear headphones
 8.	Take out the headphones immediately if you feel uncomfortable
 9.	Experience an altered perception of sound
 
-# Calibration:
+# Prepare calibration:
 After you have done the general setup of the hearing aid prototype, you are supposed to hear basically what you hear without the device. To do a precise calibration, OpenMHA comes with a graphical configuration tool which can be used to fit the hearing aid to your individual purpose. Also you can use this graphical user interface to change the hearing aid algorithm. In the following the installation of that user interface will be explained:
 
-1.	First download the github repository "HoerTech-gGmbH / openMHA"
+1.	First download the github repository ["HoerTech-gGmbH / openMHA"](https://github.com/HoerTech-gGmbH/openMHA)
 2.	Connect to the wifi-network "openMHA-wifi" with default wifi-password "openmha-wifi".
-3.	Download the program "PuTTY" to connect with the prototype. Start Putty and set "Hostname" to "172.24.1.1" and "Port" to "22". Then open the category "SSH" in the Putty configuration window. There choose the category "Tunnels". Here set the "Source port" to "33337" and the "Destination" to "localhost:33337" and click "Add". You can store your PuTTY session to be able to reload it the next time. 
+3.	Download the program ["PuTTY"](http://www.chip.de/downloads/PuTTY_12997392.html) to connect with the prototype. Start Putty and set "Hostname" to "172.24.1.1" and "Port" to "22". Then open the category "SSH" in the Putty configuration window. There choose the category "Tunnels". Here set the "Source port" to "33337" and the "Destination" to "localhost:33337" and click "Add". You can store your PuTTY session to be able to reload it the next time. 
 4.	Putty opens a terminal window. There use the username "pi" and the default password "openmha". Now you are in remote control to the Raspberry-Pi.     
 5.	Using GNU/Octave (or Matlab) enter the subdirectory of the downloaded openMHA-master/mha/tools/mfiles.  
 a) Using GNU/Octave, make sure you have a working Java Runtime Environment (JRE). For example, on Windows 10 the combination of Java SE Runtime Environment 8u161 (http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html -> jre-8u161-windows-x64.exe) and Octave 4.2.1 works fine.   
