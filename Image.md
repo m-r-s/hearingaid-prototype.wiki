@@ -8,6 +8,15 @@
 - Changed default gain table to no amplification. You will probably want to [change the gain table](Fitting) in order to hear an effect.
 - Added tools to measure [feedback](Feedback) and [IO-functions](Fitting)
 
+**Version 0.3**:
+- Update openMHA to version 4.5.8
+- Updated Raspbian (should now work with Raspberry Pi 3 Model B+)
+- Reduced period/fragment size to 48 samples to reduce latency (now approx 3.7 ms w/o algorithms) 
+- Added preliminary compensation filters to get closer to a "transparent" perception
+- Added a simple static feedback cancellation (WARNING: this will cause the playback of a white noise with high level at boot time to measure the feedback path)
+- Removed coherence filters and frequency shifter
+- Stripped comments and default values from openMHA.cfg
+- Added the possibility to play a continuous threshold simulating noise for demonstration purposes (disabled by default)
 
 # Creation
 To create the images that are available for download the following steps are performed.:
