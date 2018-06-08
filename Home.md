@@ -38,7 +38,7 @@ https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
 4. **Make sure that you don't wear the headphones!**
 5. Boot the hardware
 6. Wait a minute (the first boot takes a bit longer)
-7. The new default configuration (starting from version 0.3) will measure the feedback path with a loud noise on every boot (cf. [Feedback])
+7. The new default configuration (starting from version 0.3) will measure the feedback path with a loud noise on every boot (cf. [Feedback](feedback))
 8. Wait 30 seconds after the noise stopped. 
 9. Try carefully if the loudspeakers of the headphones produce sound
 10. Carefully plug-in the in-ear headphones
