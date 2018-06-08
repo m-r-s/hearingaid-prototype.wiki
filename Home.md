@@ -25,7 +25,7 @@ Please read about the consequences of noise induced hearing loss before proceedi
 
 
 # Image download
-* [Latest SD-card image (version 0.2)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.2.img.xz)
+* [Latest SD-card image (version 0.3)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.3.img.xz)
 
 I (Marc René Schädler) sign the released images with GPG.
 The signatures can be found in the repository:
@@ -38,24 +38,22 @@ https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
 4. **Make sure that you don't wear the headphones!**
 5. Boot the hardware
 6. Wait a minute (the first boot takes a bit longer)
-7. Try carefully if the loudspeakers of the headphones produce sound
-8. Carefully plug-in the in-ear headphones
-9. Take out the headphones immediately if you feel uncomfortable
-10. Experience an altered perception of sound
+7. The new default configuration (starting from version 0.3) will measure the feedback path with a loud noise on every boot (cf. [Feedback])
+8. Wait 30 seconds after the noise stopped. 
+9. Try carefully if the loudspeakers of the headphones produce sound
+10. Carefully plug-in the in-ear headphones
+11. Take out the headphones immediately if you feel uncomfortable
+12. Experience an altered perception of sound
 
 ## Defaults
 The default wifi-password is "openmha-wifi".
 The default ssh user name is "pi" and the default password is "openmha".
 The [default openMHA configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/openMHA.cfg) includes:
-* Soft clipping
-* Binaural coherence filter
 * Multi-band dynamic compression
-* Frequency shifter
 
 The default calibration assumes a pre-amplification of 36 dB.
 The sound card is by default limited to -25 dB full scale (FS) which should be roughly 100 dB SPL.
-The openMHA configuration is a modified version of the [2017 openMHA prerelease configuration for offline audio file processing](https://github.com/HoerTech-gGmbH/openMHA/blob/v4.5.2/mha/configurations/prerelease_combination.cfg#L978), where the adaptive differential microphones (ADM) plugin has been removed and the default gain table (amplification scheme) has been set to "no amplification" (starting from SD card image version 0.2).
-In earlier versions, the default gain table was taken unmodified from the prerelease configuration, which applied high gains at some frequencies.
+The openMHA configuration is a strongly modified version of the [openMHA configuration for live dynamic range compression](https://github.com/HoerTech-gGmbH/openMHA/blob/master/mha/examples/01-dynamic-compression/dynamiccompression_live.cfg), where the default gain table (amplification scheme) is set to "no amplification".
 
 # The long route
 Please read the [Instructions](Instructions).
