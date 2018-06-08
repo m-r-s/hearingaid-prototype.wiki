@@ -8,7 +8,7 @@
 - Changed default gain table to no amplification. You will probably want to [change the gain table](Fitting) in order to hear an effect.
 - Added tools to measure [feedback](Feedback) and [IO-functions](Fitting)
 
-**Version 0.3**:
+**Version 0.3**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.3.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Update openMHA to version 4.5.8
 - Updated Raspbian (should now work with Raspberry Pi 3 Model B+)
 - Reduced period/fragment size to 48 samples to reduce latency (now approx 3.7 ms w/o algorithms) 
