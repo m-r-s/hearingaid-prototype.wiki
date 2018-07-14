@@ -1,8 +1,12 @@
 The goal of calibrating the setup is to achieve an agreement between physical values and internal values of sound pressure level (SPL).
 In other words, if the current sound pressure is, e.g., 70 dB SPL, the internal measure of the sound pressure should be 70 dB SPL as well; and for the output vice versa. False calibration can be harmful, since the device may generate very high sound pressures if the internal levels are estimated too low.
 
+**The preset values have been adjusted (since version 0.5 of the SD-card image) based on measurements with professional equipment with one representative prototype and should work fine for the described hardware with correct settings.
+Only change these if you know what you are doing and/or the settings do not work as expected.
+You can, however, use the described methods to check the calibration of your setup.
+We used the methods described at the bottom of this page.**
+
 In openMHA this is achieved by setting the values of <code>mha.calib_in.peaklevel</code> and <code>mha.calib_out.peaklevel</code>.
-<b>The preset values have been adjusted (in version 0.5 of the SD-card image) based on measurements with professional equipment with one representative prototype and should work fine for the described hardware with correct settings. Only change these if you know what you are doing and/or the settings do not work as expected. We used the methods described at the bottom of this page. </b>
 
 You can read out the current internal levels with the Octave-based openMHA GUI using the "levels" tool.
 There, it can help to select the 2 second averaging.
