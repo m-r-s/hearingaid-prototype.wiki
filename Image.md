@@ -1,4 +1,7 @@
 # Download
+**Version 0.5**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.5.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
+- Set calibration values according to [Calibration#output-level-calibration-professional-equipment-required]
+
 **Version 0.4**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.4.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Updated openMHA to version 4.6.0
 - Updated Raspbian
