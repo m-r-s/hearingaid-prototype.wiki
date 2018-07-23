@@ -14,7 +14,15 @@ There is substantial feedback which severely limits the possible amplification a
 We are currently running systematic measurements of feedback paths.
 The data will soon be provided here. 
 
-## Measure the feedback path with on-board tools
+## Static feedback cancellation
+There are many strategies to mitigate the effect of feedback.
+A very simple one is to measure the average portion of the playback signal that is recorded by the microphone (feedback path) once, and then continuously subtract the expected portion due to feedback from the recorded signal.
+
+This approach is implemented since version 0.3 of the SD-card image, where the measurement is performed when booting the device.
+Since version 0.6 of the SD-card image the estimation of the feedback path is more robust.
+Less estimation artifacts should result in better compensation and allow higher gains.
+
+## Measure the feedback path with on-board tools (outdated **needs update**)
 An simple possibility for measuring feedback is to play back a white noise signal and simultaneously record the signal from the microphones.
 Tools to generate the signal, to play it back and record simultaneously, and to evaluate the recorded signals are provided in this repository: https://github.com/m-r-s/hearingaid-prototype/tree/master/tools
 
@@ -37,8 +45,7 @@ Here is an example output for a pair of Roland CS-10EM earphones:
 You can see the impulse responses of both channels in the upper panel, and the corresponding frequency responses in the lower panel.
 The delay from playback to recording is about 5 ms.
 The feedback paths are very different for both channels.
-At 3kHz, much more energy (about 15 dB) is registered at the microphone in channel 2, compared to channel 1.
-
+At 3kHz, much more energy (about 15 dB) is registered at the microphone in channel 2, compared to channel 
 
 
 
