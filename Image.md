@@ -1,10 +1,4 @@
 # Download
-**Version 0.6**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.6.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
-- Improved robustness of feedback path estimation ([update_configuration.m](https://github.com/m-r-s/hearingaid-prototype/blob/master/tools/feedback/update_configuration.m))
-- Adjusted microphone recording level by 1.5 dB to better match the average sensitivity
-- Updated openMHA to version 4.6.1
-- Updated Raspbian
-
 **Version 0.5**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.5.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Set calibration values according to [Calibration](Calibration#output-level-calibration-professional-equipment-required)
 
