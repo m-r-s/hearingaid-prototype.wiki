@@ -21,8 +21,8 @@
    7. Try to log in again
 3. Deactivate frequency-scaling: Add a new line with <code>force_turbo=1</code> at the end of <code>/boot/config.txt</code>
 4. Disable on-board audio: Comment out dtparam=audio=on in <code>/boot/config.txt"</code>
-6. Configure wifi with hostapd ([example hostapd.conf](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/etc/hostapd/hostapd.conf)) to enable wireless remote access via ssh: https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/
-5. Resource for further low latency audio suggestions: https://wiki.linuxaudio.org/wiki/raspberrypi?&
+5. Configure wifi with hostapd ([example hostapd.conf](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/etc/hostapd/hostapd.conf)) to enable wireless remote access via ssh: https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/
+6. Resource for further low latency audio suggestions: https://wiki.linuxaudio.org/wiki/raspberrypi?&
 
 ## Sound card setup
 1. Add a new line with <code>dtoverlay=audioinjector-wm8731-audio</code> at the end of <code>/boot/config.txt</code>
@@ -37,6 +37,9 @@ Once you are happy with your configuration you can use <code>sudo alsactl store<
 It will be loaded the next time you boot.
 Here is an [example configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/var/lib/alsa/asound.state).
 Place it in /var/lib/alsa and it will be loaded on the next reboot or with  <code>sudo alsactl restore</code>
+
+## Bluetooth setup
+Pair [Bluetooth](Bluetooth) controller: http://samtuke.com/2014/10/manually-pair-bluetooth-devices-on-linux-via-cli-nfc-workaround/
 
 
 # Software
