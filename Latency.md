@@ -20,5 +20,12 @@ There are several different ways to measure the processing latency.
 
 Please note, that the value here only includes the recording and playback with jack, but not the signal processing time of openMHA and hence denotes a lower limit.
 
+# Measure the feedback path
+The [feedback](Feedback) path contains the information about the time that the signal needs for a whole cycle though the device (including the acoustic delay which is negligible with about 0.03 ms/cm).
+
+It can be [measured and visualized](Feedback#measure-and-visualize-the-feedback-path) with on-board tools.
+Here is an example:
+![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/feedback-example.jpg)
+
 ## Examples measures
 feel free to add your measurements
