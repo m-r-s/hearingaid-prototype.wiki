@@ -38,7 +38,7 @@ It will be loaded the next time you boot.
 Here is an [example configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/var/lib/alsa/asound.state).
 Place it in /var/lib/alsa and it will be loaded on the next reboot or with  <code>sudo alsactl restore</code>
 
-## Bluetooth setup
+## Bluetooth controller
 Pair [Bluetooth](Bluetooth) controller: http://samtuke.com/2014/10/manually-pair-bluetooth-devices-on-linux-via-cli-nfc-workaround/
 
 
