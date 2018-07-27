@@ -11,7 +11,7 @@
 8. Belt bag ~15€
 
 
-Total: approximately 240€ plus shipping
+Total: approximately 250€ plus shipping
 
 
 # Warning and disclaimer
