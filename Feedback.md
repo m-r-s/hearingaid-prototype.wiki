@@ -33,12 +33,14 @@ This approach is implemented since version 0.3 of the SD-card image, where the m
 Since version 0.6 of the SD-card image the estimation of the feedback path is more robust.
 Less estimation artifacts should result in better compensation and allow higher gains.
 
-Here are the measured feedback paths before and after enabling the static feedback cancellation for a pair of Roland CS-10EM earphones which were re-positioned between the measurements:
+Here are the measured feedback paths (in-situ, i.e., when wearing the earphones) before and after enabling the static feedback cancellation for a pair of Roland CS-10EM earphones which were re-positioned between the measurements:
 ![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/feedback-compensation.jpg)
+The feedback could be reduced by about 20 dB in the important frequency range from 1.0 to 4.0 kHz on both sides even when the earphones were re-positioned.
+Above 4.0 kHz, the reduction seems to be more dependent on the exact positioning and may not effective after re-positioning.
 
 
 # Measure and visualize the feedback path
-An simple possibility to measure the feedback path is playing back a noise signal and simultaneously recording the signal from the microphones.
+A simple possibility to measure the feedback path is playing back a noise signal and simultaneously recording the signal from the microphones.
 
 Since version 0.7 of the SD-card image, the script [measure_feedback.sh](https://github.com/m-r-s/hearingaid-prototype/blob/0.7/measure_feedback.sh) does this job.
 After an initial measurement of the feedback path, the feedback cancellation is set up and started (similar to the [start.sh](https://github.com/m-r-s/hearingaid-prototype/blob/0.7/start.sh) script).
@@ -46,5 +48,6 @@ But instead of starting the [openMHA](https://openMHA.org), the script subsequen
 The recordings are saved to `/tmp/feedback*.wav`
 
 The data can be visualized using the [tools/plot_feedback.sh](https://github.com/m-r-s/hearingaid-prototype/blob/master/tools/plot_feedback.m) script, which was also used (with very minor modifications) to generate the images above.
-By default, the first path (usually "/tmp/feedback.wav") is plotted in black.
-If there are further feedback recordings (usually "/tmp/feedback_*.wav") these are plotted on top in red.
+It generates a plot which shows the estimated feedback paths in the time domain and the corresponding spectra for each side separately.
+By default, the first path (usually `/tmp/feedback.wav`) is plotted in black.
+If there are further feedback recordings (usually `/tmp/feedback_*.wav`) these are plotted on top in red.
