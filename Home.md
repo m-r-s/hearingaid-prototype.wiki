@@ -7,7 +7,9 @@
 4. [Raspberry Pi 3 model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) ~35€
 5. [SanDisk Ultra 32Gb microSDHC UHS-I](https://www.sandisk.com/home/memory-cards/microsd-cards/ultra-microsd) card ~20€
 6. [Intenso Powerbank Q10000](http://intenso.de/produkte_en.php?kategorie=32&&produkt=1481791802) ~15€
-7. Belt bag ~15€
+7. [Bluetooth controller 8BitDo ZERO](http://www.8bitdo.com/zero/) ~10€
+8. Belt bag ~15€
+
 
 Total: approximately 240€ plus shipping
 
