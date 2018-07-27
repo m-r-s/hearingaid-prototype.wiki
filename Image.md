@@ -1,8 +1,8 @@
 # Download
 **Version 0.7**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.7.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
-- Added proof of concept code for bluetooth remote control (tested with "8bitdo zero")
+- Added proof of concept code for [bluetooth remote control](Bluetooth) (tested with "8bitdo zero")
 - Refactored feedback measurement/visualization/cancellation code for better re-use
-- Added script to measure remaining feedback after compensation
+- Added [script](https://github.com/m-r-s/hearingaid-prototype/blob/0.7/measure_feedback.sh) to measure remaining feedback after compensation
 
 **Version 0.6**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.6.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Improved robustness of feedback path estimation ([update_configuration.m](https://github.com/m-r-s/hearingaid-prototype/blob/master/tools/feedback/update_configuration.m))
