@@ -50,4 +50,9 @@ The recordings are saved to `/tmp/feedback*.wav`
 The data can be visualized using the [tools/plot_feedback.sh](https://github.com/m-r-s/hearingaid-prototype/blob/master/tools/plot_feedback.m) script, which was also used (with very minor modifications) to generate the images above.
 It generates a plot which shows the estimated feedback paths in the time domain and the corresponding spectra for each side separately.
 By default, the first path (usually `/tmp/feedback.wav`) is plotted in black.
-If there are further feedback recordings (usually `/tmp/feedback_*.wav`) these are plotted on top in red.
+
+Here is an example:
+![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/feedback-example.jpg)
+The black part of the waveform is considered for feedback cancellation (here 3 ms).
+
+If there are further feedback recordings (usually `/tmp/feedback_*.wav`) these are plotted on top in red like in the images obove.
