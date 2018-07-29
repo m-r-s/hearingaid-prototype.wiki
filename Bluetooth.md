@@ -8,6 +8,7 @@ Since version 0.7 of the [SD-card image](Image), a script which tries to connect
 3. Power the Bluetooth device and put it into pairing mode
 4. Wait until it is detected
 5. Pair the device `pair XX:XX:XX:XX:XX:XX` (substituting the Xs by the MAC)
+6. Trust the device `trust XX:XX:XX:XX:XX:XX`
 6. Connect the device `connect XX:XX:XX:XX:XX:XX`
 7. If this does not work power off and remove the paired device `remove XX:XX:XX:XX:XX:XX` and start over
 8. Leave the menu `exit`
