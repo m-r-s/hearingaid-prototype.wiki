@@ -39,7 +39,7 @@ Here is an [example configuration](https://github.com/m-r-s/hearingaid-prototype
 Place it in /var/lib/alsa and it will be loaded on the next reboot or with  <code>sudo alsactl restore</code>
 
 ## Bluetooth controller
-Pair [Bluetooth](Bluetooth) controller: http://samtuke.com/2014/10/manually-pair-bluetooth-devices-on-linux-via-cli-nfc-workaround/
+Pair [Bluetooth](Bluetooth) controller: https://www.cnet.com/how-to/how-to-setup-bluetooth-on-a-raspberry-pi-3/
 
 
 # Software
