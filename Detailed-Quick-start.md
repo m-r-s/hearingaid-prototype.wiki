@@ -13,7 +13,7 @@ There is also an explanation on how to perform or check the calibration of your 
 8.	Take out the headphones immediately if you feel uncomfortable
 9.	Experience an altered perception of sound
 
-# Connect the mhacontrol GUI via an SSH tunnel
+# Connect the mhacontrol GUI
 After you have done the general setup of the hearing aid prototype, you are supposed to hear basically what you hear without the device.
 In the best case the device would be acoustically transparent.
 OpenMHA comes with a graphical configuration tool which can also be used for fitting and calibration.
