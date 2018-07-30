@@ -1,6 +1,8 @@
-This page is supposed to give a more detailed start instruction than given in ["Home-Wiki"](https://github.com/m-r-s/hearingaid-prototype/wiki). At first it will be explained how to get the hearing aid device working. Then there will be an explanation on how to calibrate the device.
+This page is supposed to give a more detailed start instruction than given in ["Home-Wiki"](https://github.com/m-r-s/hearingaid-prototype/wiki).
+Here, we explain how connect the graphical user interface (mhacontrol) to the hearing device.
+There is also an explanation on how to perform or check the calibration of your device.
 
-# Setup:
+# Setup
 1.	At first download the image in ["Home-Wiki"](https://github.com/m-r-s/hearingaid-prototype/wiki) under "Image download".
 2.	Use i.e. the program ["Etcher"](https://etcher.io/) to put the image to your SD-card. Then put the SD-card in your Raspberry-Pi.
 3.	Turn fully to the right all knobs of the sound card.
@@ -11,9 +13,12 @@ This page is supposed to give a more detailed start instruction than given in ["
 8.	Take out the headphones immediately if you feel uncomfortable
 9.	Experience an altered perception of sound
 
-# Prepare calibration:
-After you have done the general setup of the hearing aid prototype, you are supposed to hear basically what you hear without the device. To do a precise calibration, OpenMHA comes with a graphical configuration tool which can be used to fit the hearing aid to your individual purpose. Also you can use this graphical user interface to change the hearing aid algorithm. In the following the installation of that user interface will be explained:
+# Connect the mhacontrol GUI via an SSH tunnel
+After you have done the general setup of the hearing aid prototype, you are supposed to hear basically what you hear without the device.
+In the best case the device would be acoustically transparent.
+OpenMHA comes with a graphical configuration tool which can also be used for fitting and calibration.
 
+In the following the installation of that user interface will be explained:
 1.	First download the github repository ["HoerTech-gGmbH / openMHA"](https://github.com/HoerTech-gGmbH/openMHA)
 2.	Connect to the wifi-network "openMHA-wifi" with default wifi-password "openmha-wifi".
 3.	Download the program ["PuTTY"](http://www.chip.de/downloads/PuTTY_12997392.html) to connect with the prototype. Start Putty and set "Hostname" to "172.24.1.1" and "Port" to "22". Then open the category "SSH" in the Putty configuration window. There choose the category "Tunnels". Here set the "Source port" to "33337" and the "Destination" to "localhost:33337" and click "Add". You can store your PuTTY session to be able to reload it the next time. 
@@ -25,14 +30,16 @@ b) Using Matlab, a JRE is already included.
 7.	Add the java library with `javaaddpath mhactl_java.jar`.
 8.	Now run mhacontrol with `mhacontrol`.
 
-## Actual calibration:
+# Calibration
+Please read [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration) before proceeding.
+The software on the SD-card image in the latest version provides a good calibration for the reference hardware.
 
 1.	To do the calibration now, press actionbar "Fitting" in the MHA control GUI, which just opened through GNU/Octave (or Matlab). Here select "flat 40" an press "OK".
 2.	In the upcoming window "MHA fitting tool" select "nogain" in "Gain prescription rule" and in "Presets". This setting is needed to do the calibration, because with nogain no frequencies are applified. Later you can select other hearing aid algorithms here, which you should recognize in a different sound perception. The change of hearing aid algorithm will not be saved after rebooting.
 3.	Now open "Levels" in the MHA control. Ask someone to talk normally and continuously in a quiet environment and read out the internal levels at a distance of 1 meter. Here it can help to select the 2 second averaging.
 4.	The internal levels in this situation are supposed to be around 65 dB. Calculate the difference of the internal levels sown in the GUI to 65 dB. I.e.: While somebody is speaking in that 1 m distance, the internal levels are around 55 dB. So the difference to 65 db is 10 dB. 
 5.	Now use the remote access of putty. Type `cd hearingaid-prototype` to open this folder. Here do `nano openMHA.cfg` to open the configuration of openMHA with a text editor.
-6.	Scroll to the entry "mha.calib_in.peaklevel" and add in this row the difference calculated to the given values (i.e. thos 10 dB). Save with Ctrl-O and close with Ctrl-X.
+6.	Scroll to the entry "mha.calib_in.peaklevel" and add in this row the difference calculated to the given values (i.e. those 10 dB). Save with Ctrl-O and close with Ctrl-X.
 7.	After doing this, reboot the Pi with `sudo reboot`.
 8.	To improve the calibration further find now a noisy environment, like a hair dryer, microwave oven or a vacuum cleaner. 
 9. To calibrate the output, configure now "mha.calib_out.peaklevel" in the same folder such that the perceived loudness is similar when hearing with the hearing aid prototype and without it.
