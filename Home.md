@@ -57,11 +57,16 @@ The default calibration assumes a pre-amplification of 36 dB.
 The sound card is by default limited to -25 dB full scale (FS) which should be roughly 100 dB SPL.
 The openMHA configuration is a strongly modified version of the [openMHA configuration for live dynamic range compression](https://github.com/HoerTech-gGmbH/openMHA/blob/master/mha/examples/01-dynamic-compression/dynamiccompression_live.cfg), where the default gain table (amplification scheme) is set to "no amplification".
 
-# The long route
-Please read the [Instructions](Instructions).
+
+# Detailed quick start
+For more details about how to set up and connect to the device, please refer to the [Detailed-Quick-start](Detailed-Quick-start) page.
 
 
-# Configuration
+# Set everything up from scratch
+If you **don't want to use the pre-configured SD-card image** or if you want to know what has been done to create it, please read the [Instructions](Instructions).
+
+
+# Configuration of the hearing aid
 *Welcome to the world of hearing aids!*
 
 We will have to solve (or should recognize) some very typical problems before you can really "use" the device.
