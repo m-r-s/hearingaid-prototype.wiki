@@ -87,6 +87,11 @@ It can be difficult to connect and disconnect jack clients in the terminal. You 
 5. Use the -L option of SSH to enable port-forwarding of the MHA-control port: <code> ssh -L33337:localhost:33337 pi@HOSTNAME</code>
 
 
+## Text to speech
+1. Install flite: `sudo apt install flite`
+2. See [actions.sh](https://github.com/m-r-s/hearingaid-prototype/blob/master/tools/control/actions.sh) for example usage
+
+
 ## Autostart
 To run openMHA automatically when booting the Raspberry Pi: Add the [autostart example](https://github.com/m-r-s/hearingaid-prototype/blob/master/example-configuration/home/pi/add_to_.bashrc) to the end of "~/.bashrc"
 
