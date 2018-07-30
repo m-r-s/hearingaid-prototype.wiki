@@ -55,9 +55,9 @@ https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
 The [default openMHA configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/openMHA.cfg) includes:
 * Multi-band dynamic compression
 
-The default calibration assumes a pre-amplification of 36 dB.
-The sound card is by default limited to -25 dB full scale (FS) which should be roughly 100 dB SPL.
-The openMHA configuration is a strongly modified version of the [openMHA configuration for live dynamic range compression](https://github.com/HoerTech-gGmbH/openMHA/blob/master/mha/examples/01-dynamic-compression/dynamiccompression_live.cfg), where the default gain table (amplification scheme) is set to "no amplification".
+The default [calibration](Calibration) assumes a pre-amplification of 36 dB.
+The sound card is by default limited to -25 dB full scale (FS) which is roughly 95 dB SPL.
+The simple [default openMHA configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/openMHA.cfg) loads a plugin for double buffering, calibration, dynamic compression, and sound file playback, where the default gain table (amplification scheme) is set to "no amplification".
 
 
 # Detailed quick start
