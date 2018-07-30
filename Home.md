@@ -48,8 +48,10 @@ https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
 12. Experience an altered perception of sound
 
 ## Defaults
-The default wifi-password is "openmha-wifi".
-The default ssh user name is "pi" and the default password is "openmha".
+**The default wifi-password is "openmha-wifi".**
+
+**The default ssh user name is "pi" and the default password is "openmha".**
+
 The [default openMHA configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/openMHA.cfg) includes:
 * Multi-band dynamic compression
 
