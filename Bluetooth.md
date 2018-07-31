@@ -19,6 +19,6 @@ This image shows the [default controller configuration](https://github.com/m-r-s
 
 Amplification can be turned on (Up) and off (Down) (default on).
 In addition a (threshold simulating) noise can be turned on (Right) and off (Left) (default off).
-[Four different gain tables](https://github.com/m-r-s/hearingaid-prototype/tree/master/fittings) for an assumed flat hearing loss of 45 dB can be loaded with the buttons A (no gain), B (linear amplification by 40% of the hearing loss), X (compressive amplification according to Plack 2004), Y (compressive amplification according to Plack 2004 reduced by 10 dB).
+[Four different gain tables](https://github.com/m-r-s/hearingaid-prototype/tree/master/fittings) for an assumed flat hearing loss of 45 dB which were generated with the [openMHA GUI](Quick-start#connect-the-mhacontrol-gui) can be loaded with the buttons A (no gain), B (linear amplification by 40% of the hearing loss), X (compressive amplification according to Plack 2004), Y (compressive amplification according to Plack 2004 reduced by 10 dB).
 The feedback path can be re-estimated, where the "long" option (RT) should be used in noisy environments.
 The device can be powered off (Start) and openMHA can be muted (Select).
