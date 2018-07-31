@@ -14,5 +14,5 @@ Since version 0.7 of the [SD-card image](Image), a script which tries to connect
 9. Leave the menu `exit`
 
 # Configuration
-The [current configuration](https://github.com/m-r-s/hearingaid-prototype/blob/0.7/tools/control/actions.sh) is that the button "A" powers off the device.
-All other buttons only result in a message that the corresponding button has been pressed.
+The [current configuration](https://github.com/m-r-s/hearingaid-prototype/blob/0.7/tools/control/actions.sh) is as depicted:
+![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/controllerlayout.jpg)
