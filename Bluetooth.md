@@ -1,6 +1,6 @@
 The Raspberry Pi 3 sports Bluetooth connectivity which can be used to control the prototype.
 
-Since version 0.7 of the [SD-card image](Image), a script which tries to connect to a connected device (tested with the 8BitDo ZERO) is started on boot.
+Since version 0.7 of the [SD-card image](Image), a [script](https://github.com/m-r-s/hearingaid-prototype/blob/master/tools/control/actions.sh) which handles input from a Bluetooth controller (tested with the 8BitDo ZERO) is started on boot.
 
 # Pairing a Bluetooth device
 1. Start `bluetoothctl`
@@ -15,4 +15,10 @@ Since version 0.7 of the [SD-card image](Image), a script which tries to connect
 
 # Configuration
 ![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/controllerlayout.jpg)
-This image shows the [default controller configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/tools/control/actions.sh).
+This image shows the [default controller configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/tools/control/actions.sh) since version 0.8 of the SD-card image.
+
+Amplification can be turned on (Up) and off (Down) (default on).
+In addition a (threshold simulating) noise can be turned on (Right) and off (Left) (default off).
+[Four different gain tables](https://github.com/m-r-s/hearingaid-prototype/tree/master/fittings) for an assumed flat hearing loss of 45 dB can be loaded with the buttons A (no gain), B (linear amplification by 40% of the hearing loss), X (compressive amplification according to Plack 2004), Y (compressive amplification according to Plack 2004 reduced by 10 dB).
+The feedback path can be re-estimated, where the "long" option (RT) should be used in noisy environments.
+The device can be powered off (Start) and openMHA can be muted (Select).
