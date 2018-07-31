@@ -1,6 +1,6 @@
 # Download
 **Version 0.8**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.8.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures) (still not uploaded)
-- Added [four exemplary gaintables](https://github.com/m-r-s/hearingaid-prototype/tree/0.8/fittings) generated with the [openMHA GUI](https://github.com/m-r-s/hearingaid-prototype/wiki/Detailed-Quick-start#connect-the-mhacontrol-gui)
+- Added [four exemplary gaintables](https://github.com/m-r-s/hearingaid-prototype/tree/0.8/fittings) generated with the [openMHA fitting GUI](Fitting#fitting-with-openmhas-graphical-user-interface)
 - Refactored feedback cancellation initialization ([init_feedbackcancellation.sh](https://github.com/m-r-s/hearingaid-prototype/blob/0.8/init_feedbackcancellation.sh))
 - New default [key bindings for Bluetooth remote control](Bluetooth#configuration) with many useful options, including: **turn a threshold simulating noise on/off, turn amplification on/of, load pre-configured gain tables, power off the device, and re-estimate feedback path**
 - Text to speech feedback on remote control input (with flite)
