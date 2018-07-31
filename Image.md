@@ -1,4 +1,12 @@
 # Download
+**Version 0.8**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.8.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures) (still not uploaded)
+- Added [four exemplary gaintables](https://github.com/m-r-s/hearingaid-prototype/tree/0.8/fittings) generated with the [openMHA GUI](https://github.com/m-r-s/hearingaid-prototype/wiki/Detailed-Quick-start#connect-the-mhacontrol-gui)
+- Refactored feedback cancellation initialization ([init_feedbackcancellation.sh](https://github.com/m-r-s/hearingaid-prototype/blob/0.8/init_feedbackcancellation.sh))
+- New default [key bindings for Bluetooth remote control](Bluetooth#configuration) with many useful options, including: **turn a threshold simulating noise on/off, turn amplification on/of, load pre-configured gain tables, power off the device, and re-estimate feedback path**
+- Text to speech feedback on remote control input (with flite)
+- Reduced level of noise used for feedback estimation by 6 dB
+- Remove some unneeded files from the system to reduce the download size
+
 **Version 0.7**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.7.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Added proof of concept code for [bluetooth remote control](Bluetooth) (tested with "8bitdo zero")
 - Refactored feedback measurement/visualization/cancellation code for better re-use
@@ -40,7 +48,7 @@
 # Creation
 To create the images that are available for download the following steps are performed.:
 1. Mount the two partitions of the SD card
-2. Add <code> init=/usr/lib/raspi-config/init_resize.sh</code> to the first line of the file 'cmdline.txt' on the boot partition
+2. Add <code>init=/usr/lib/raspi-config/init_resize.sh</code> to the first line of the file 'cmdline.txt' on the boot partition
 3. Remove any private or unneeded data from the root partition, e.g. '/home/pi/.bash_history'
 4. Unmount the two partitions
 5. Run <code>zerofree</code> on the root partition
