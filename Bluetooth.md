@@ -14,5 +14,5 @@ Since version 0.7 of the [SD-card image](Image), a script which tries to connect
 9. Leave the menu `exit`
 
 # Configuration
-The [current configuration](https://github.com/m-r-s/hearingaid-prototype/blob/0.7/tools/control/actions.sh) is as depicted:
 ![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/controllerlayout.jpg)
+This image shows the [default controller configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/tools/control/actions.sh).
