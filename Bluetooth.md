@@ -6,15 +6,17 @@ Since version 0.7 of the [SD-card image](Image), a [script](https://github.com/m
 0. Connect via SSH to the device or use the local terminal 
 1. Start `bluetoothctl`
 2. Enable scanning with `scan on`
-3. Power the Bluetooth device and put it into pairing mode
-4. Wait until it is detected
-5. Pair the device `pair XX:XX:XX:XX:XX:XX` (substituting the Xs by the MAC)
-6. Trust the device `trust XX:XX:XX:XX:XX:XX`
-7. Connect the device `connect XX:XX:XX:XX:XX:XX`
-8. If this does not work power off and remove the paired device `remove XX:XX:XX:XX:XX:XX` and start over
-9. Leave the menu `exit`
+3. Power the Bluetooth device 
+4. Put it into pairing mode by pressing the select button
+5. Wait until it is detected (shows on terminal, may take quite some time)
+6. Pair the device `pair XX:XX:XX:XX:XX:XX` (substituting the Xs by the MAC), wait for success message
+7. Trust the device `trust XX:XX:XX:XX:XX:XX`
+8. Connect the device `connect XX:XX:XX:XX:XX:XX`
+9. If connecting is successful, the controller LED lights blue continuously.
+10. If this does not work power off and remove the paired device `remove XX:XX:XX:XX:XX:XX` and start over
+11. Leave the menu `exit`
 
-The next time, the controller should connect automatically.
+The next time, the controller should connect automatically. This is shown by rapid blue flashing on the controller LED. 
 
 # Configuration
 ![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/controllerlayout.jpg)
