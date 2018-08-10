@@ -18,10 +18,10 @@ The gain is computed by G = (1+R6/R5) * R11/R10 = 11 * R11/1kΩ
 | ------------- | ----- | ----- | ----- | ----- | ----- |
 | R11 / kΩ      | 0.901 | 1.617 | 2.875 | 5.112 | 9.091 |
 
-![Pre-amplifier circuit](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/images/pre-amplifier-circuit.png)
+<!--- ![Pre-amplifier circuit](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/images/pre-amplifier-circuit.png) --->
 
 ## Assembly
-
+* See the supplied manual. For correct configuration, the bridges BR1 should be closed and BR2 left open.
 * For a stereo amplifier, two amplifiers can be placed in one housing
    * Recommended: https://www.reichelt.de/Kunststoff-Kleingehaeuse/GEH-KSB-01B/3/index.html?ACTION=3&LA=2&ARTICLE=73220&GROUPID=7715&artnr=GEH+KSB+01B&SEARCH=%252A
 * External Connections:
