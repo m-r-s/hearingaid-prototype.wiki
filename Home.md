@@ -34,6 +34,7 @@ The signatures can be found in the repository:
 https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
 
 # Quick start
+(see also [Detailed Quick Start](Detailed Quick Start))
 1. Connect the hardware according to the image
 2. Turn fully to the right all knobs of the sound card
 3. Download, extract, and copy the image to the SD card
