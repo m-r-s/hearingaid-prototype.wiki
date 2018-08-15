@@ -1,6 +1,6 @@
 Feedback is the portion of an emitted signal which is recorded by the microphones.
 It mainly depends on the acoustical paths from the loudspeaker to the microphone, i.e., on the physical connection between both.
-In other words, the sound waves that travel from the loudspeakers though the air and the enclosure of the headset to the microphones.
+In other words, the sound waves that travel from the loudspeakers through the air and the enclosure of the headset to the microphones.
 If feedback-times-amplification exceeds 100% for any frequency (and certain phase conditions are met) the amplitude diverges which results in a loud and unpleasant howling tone.
 Hence, feedback limits the maximum amplification.
 Different strategies exist to mitigate the effect of feedback and allow increased maximum amplification.
