@@ -39,7 +39,7 @@ The software on the SD-card image in the latest version provides a good calibrat
 3.	Now open "Levels" in the MHA control. Ask someone to talk normally and continuously in a quiet environment and read out the internal levels at a distance of 1 meter. Here it can help to select the 2 second averaging.
 4.	The internal levels in this situation are supposed to be around 65 dB. Calculate the difference of the internal levels shown in the GUI to 65 dB. I.e.: While somebody is speaking in that 1 m distance, the internal levels are around 55 dB. So the difference to 65 db is 10 dB. 
 5.	Now use the remote access of putty. Type `cd hearingaid-prototype` to open this folder. Here do `nano openMHA.cfg` to open the configuration of openMHA with a text editor.
-6.	Scroll to the entry "mha.calib_in.peaklevel" and add in this row the difference calculated to the given values (i.e. those 10 dB). Save with Ctrl-O and close with Ctrl-X.
+6.	Scroll to the entry "mha.calib_in.peaklevel" and change the given values by adding the calculated difference (i.e. those 10 dB). Save with Ctrl-O and close with Ctrl-X.
 7.	After doing this, reboot the Pi with `sudo reboot`.
 8.	To improve the calibration further find now a noisy environment, like a hair dryer, microwave oven or a vacuum cleaner. 
 9. To calibrate the output, configure now "mha.calib_out.peaklevel" in the same folder such that the perceived loudness is similar when hearing with the hearing aid prototype and without it.
