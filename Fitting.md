@@ -18,7 +18,7 @@ This signal can be a frequency sweep that is repeated at different levels.
 Tools to generate such a signal, to feed it into MHA and record simultaneously, and to evaluate the recorded signals are provided in this repository: https://github.com/m-r-s/hearingaid-prototype/tree/master/tools
 
 They are intended to be used as follows:
-1. [Calibrate your setup](Calibrate)
+1. Make sure your set up is calibrated. The software on the SD-card image in the latest version provides a good calibration for the reference hardware. 
 2. Log-in via SSH and go to the tools directory: `cd ~/hearingaid-prototype/tools`
 3. Generate the sweep signals: `./generate_sinesweeps.m`
 4. Copy the generated file to /tmp/: `cp sinesweeps_2ch.wav /tmp/`
