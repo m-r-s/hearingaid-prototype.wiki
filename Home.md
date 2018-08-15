@@ -34,7 +34,7 @@ The signatures can be found in the repository:
 https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
 
 # Quick start
-(see also [Detailed Quick Start](https://github.com/m-r-s/hearingaid-prototype/wiki/Detailed-Quick-start))
+(see also [Detailed Quick Start](Detailed-Quick-start))
 1. Connect the hardware according to the image
 2. Turn fully to the right all knobs of the sound card
 3. Download, extract, and copy the image to the SD card
@@ -60,9 +60,6 @@ The default [calibration](Calibration) assumes a pre-amplification of 36 dB.
 The sound card is by default limited to -25 dB full scale (FS) which is roughly 95 dB SPL.
 The simple [default openMHA configuration](https://github.com/m-r-s/hearingaid-prototype/blob/master/openMHA.cfg) loads a plugin for double buffering, calibration, dynamic compression, and sound file playback, where the default gain table (amplification scheme) is set to "no amplification".
 
-
-# Detailed quick start
-For more details about how to set up and connect to the device, please refer to the [Detailed-Quick-start](Detailed-Quick-start) page.
 
 
 # Set everything up from scratch
