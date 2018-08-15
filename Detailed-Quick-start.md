@@ -30,7 +30,7 @@ b) Using Matlab, a JRE is already included.
 7.	Add the java library with `javaaddpath mhactl_java.jar`.
 8.	Now run mhacontrol with `mhacontrol`.
 
-# Calibration
+# Ad-hoc calibration
 Please read [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration) before proceeding.
 The software on the SD-card image in the latest version provides a good calibration for the reference hardware.
 
