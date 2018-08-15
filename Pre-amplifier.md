@@ -1,6 +1,6 @@
 The electret microphones require a supply voltage of 2 to 10 volts, and the signals they output need to be amplified in order to match the dynamic range of the analog-to-digital converter.
 Unfortunately, we did not find a sufficiently mobile and affordable consumer product for this purpose.
-This instructions describe our own semi-custom solution, which you can build up based on a commercially available kit, or put together yourself from scratch. We provide the ordering information for the parts we used, which were delivered by stores located in Germany.
+These instructions describe our own semi-custom solution, which you can build up based on a commercially available kit, or put together yourself from scratch. We provide the ordering information for the parts we used, which were delivered by stores located in Germany.
 
 Corresponding author: [Florian Denk](mailto:florian.denk@uni-oldenburg.de) 
 
