@@ -34,7 +34,7 @@ b) Using Matlab, a JRE is already included.
 Please read [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration) before proceeding.
 The software on the SD-card image in the latest version provides a good calibration for the reference hardware.
 
-1.	To do the calibration now, press actionbar "Fitting" in the MHA control GUI, which just opened through GNU/Octave (or Matlab). Here select "flat 40" an press "OK".
+1.	To do the calibration now, press actionbar "Fitting" in the MHA control GUI, which just opened through GNU/Octave (or Matlab). Here select "flat 40" and press "OK".
 2.	In the upcoming window "MHA fitting tool" select "nogain" in "Gain prescription rule" and in "Presets". This setting is needed to do the calibration, because with nogain no frequencies are amplified. Later you can select other hearing aid algorithms here, which you should recognize in a different sound perception. The change of hearing aid algorithm will not be saved after rebooting.
 3.	Now open "Levels" in the MHA control. Ask someone to talk normally and continuously in a quiet environment and read out the internal levels at a distance of 1 meter. Here it can help to select the 2 second averaging.
 4.	The internal levels in this situation are supposed to be around 65 dB. Calculate the difference of the internal levels shown in the GUI to 65 dB. I.e.: While somebody is speaking in that 1 m distance, the internal levels are around 55 dB. So the difference to 65 db is 10 dB. 
