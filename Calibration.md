@@ -26,7 +26,7 @@ To calibrate the output, configure <code>mha.calib_out.peaklevel</code> such tha
 
 
 # Input level calibration with a level meter/measurement microphone
-These are the steps required for calibrating the microphone of the prototype, i.e. it makes sure that the internal levels equal the physical sound pressure. An input filter equalizing the mean frequency response of the prototypes' microphones is indcluded in the distribution (<code>mha.calib_in.fir</code>) and compensates for most frequency-dependent variations.
+These are the steps required for calibrating the microphone of the prototype, i.e. it makes sure that the internal levels are equal the physical sound pressure. An input filter equalizing the mean frequency response of the prototypes' microphones is indcluded in the distribution (<code>mha.calib_in.fir</code>) and compensates for most frequency-dependent variations.
 * Place the microphone of the prototype close to a calibrated microphone or level meter, ideally avoiding larger objects nearby. Set the level meter to Z-weighting, if not available use C instead of A-weighting, and a long averaging time.
 * Activate a sound source with constant level (e.g., connect your phone to a loudspeaker and generate noise using an appropriate app)
 * Read out the current internal levels with the Octave-based openMHA GUI using the "levels" tool and adjust <code>mha.calib_in.peaklevel</code> such that the internal level and the level displayed by the level meter is equal (Add the difference between the level meeter and internal reading to <code>mha.calib_in.peaklevel</code>).
