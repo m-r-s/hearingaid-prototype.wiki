@@ -7,9 +7,10 @@ Also we want to point up how we figured a certain length and the delay of the fi
 
 # Papertheory
 
-The calculation of the filters follows Kirkeby and Nelson's work, where a given impulse response is used to calculate an inversion filter [1]. To determine the inversion filter they minimize a cost function. This cost function is a weighted sum of a performance error, measuring the accuracy of the inversion.
-
+The calculation of the filters follows Kirkeby and Nelson's work, where a given impulse response is used to calculate an inversion filter [1]. To determine the inversion filter they minimize a cost function. This cost function is a weighted sum of a performance error, measuring the accuracy of the inversion. The compromising of performance is called regularization. They are using a time-domain filter design method that returns a vector of optimal finite impulse response (FIR) filters calculated using frequendy-dependent regularization.
 Theorie
+
+
 
 Dann kurzer Hinweis wie implementiert (vl. schon in Ergebnisskapitel)
 
