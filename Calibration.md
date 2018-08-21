@@ -14,7 +14,7 @@ There, it can help to select the 2 second averaging.
 There are several ways of calibrating the device:
 
 # Ad-hoc "calibration" without special equipment
-(See also bottom of [Detailed Quick Start](Detailed-quick-start))
+(See also bottom of [Detailed quick start](Detailed-quick-start))
 
 Configure the hearing aid prototype with the "nogain" fitting (using the openMHA GUI).
 
