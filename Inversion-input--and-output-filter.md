@@ -2,7 +2,7 @@
 
 ***
 
-As mentioned in [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration#input-level-calibration-with-a-level-metermeasurement-microphone) we are using inversion filters for calibration purposes. In _Papertheory_ we refer how they work and we give an idea of _Implementation_ of the calculation using GNU/Octave or Matlab. Also we demonstrate a possibility how to figure a certain length and delay of the filters for best performance. _Results_ are illustrated. 
+As mentioned in [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration#input-level-calibration-with-a-level-metermeasurement-microphone) we are using inversion filters for calibration purposes. In _Papertheory_ we refer how they work and we give an idea of _Implementation_ of the calculation using GNU Octave/MATLAB. Also we demonstrate a possibility how to figure a certain length and delay of the filters for best performance. _Results_ are illustrated. 
 
 The inversion filters are the earliest used in Version 0.3 and since then integrated in the updated SD-card images. All skripts can be found in the repository.
 
