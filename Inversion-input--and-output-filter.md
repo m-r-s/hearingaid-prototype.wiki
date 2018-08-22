@@ -16,7 +16,7 @@ You can also check the paper for further infomation then here given.
 # Implementation
 
 * gemessene Impulsantworten finden sich im repository
-* Impelentierung (with translation repository)
+* Impelentierung (with translation in repository and Octave suit)
 
 # Results
 
