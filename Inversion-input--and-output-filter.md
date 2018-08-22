@@ -2,7 +2,9 @@
 
 ***
 
-As mentioned in [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration#input-level-calibration-with-a-level-metermeasurement-microphone) we are using inversion filters for calibration purposes. In _Papertheory_ we refer how they work and we give an idea of _Implementation_ of the calculation using GNU Octave/MATLAB. Also we demonstrate a possibility how to figure a certain length and delay of the filters for best performance. _Results_ are illustrated. 
+As already mentioned in [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration#input-level-calibration-with-a-level-metermeasurement-microphone) we are using inversion filters for calibration purposes. After calibration they enable us to determine the sound pressure level (SPL) of the sound field. Furthermore as the output inversion filter leads to an acoustic transparent device, we know the SPL at the eardrum, as there would not be a device in the ear canal. With this knowledge we can then measure the hearing threshold level and then all together calculate how much gain is needed making to certain sound audible.
+
+Here in the _Papertheory_ we explain how the used inversion filters work. In _Implementation_ we introduce to our uploaded skripts and point up possible modifications i.e. using other frequency responses. Moreover we demonstrate a possibility how to figure length and delay of the filters for best performance. _Results_ are illustrated. 
 
 The inversion filters are the earliest used in Version 0.3 and since then integrated in the updated SD-card images. All skripts can be found in the repository.
 
