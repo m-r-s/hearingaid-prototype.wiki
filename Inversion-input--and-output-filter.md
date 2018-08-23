@@ -4,13 +4,22 @@
 
 As already mentioned in [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration#input-level-calibration-with-a-level-metermeasurement-microphone) we are using inversion filters for calibration purposes. In this chapter, we want to show how we chose the inversion filters. After calibration is done these filters enable us to determine the sound pressure level (SPL) of the sound field. Furthermore, as the output inversion filter leads to an acoustic transparent device, we know the SPL at the eardrum, as there would not be a device in the ear canal. With this knowledge we can then measure the hearing threshold level and then all together calculate how much gain is needed making a certain sound audible.
 
-Here in the _Papertheory_ we summarize how the used inversion filters are calculated. In the following we introduce the _Implementation_ of the theory along our uploaded skripts. In an example it will be shown how to work with different frequency responses to the ones we measured. Finally we demonstrate a possibility to figure length and delay of the filters for best performance. _Results_ are illustrated. 
+Here in the _Papertheory_ we summarize how the used inversion filters are calculated. In the following we introduce the _Implementation_ of the theory along our uploaded skripts. In an example it will be shown how to work with different impulse responses to the ones we measured. Finally we demonstrate a possibility to figure length and delay of the filters for best performance. _Results_ are illustrated. 
 
 The inversion filters are the earliest used in Version 0.3 and since then integrated in the updated SD-card images. All skripts can be found in the repository.
 
 # Papertheory
 
-The calculation of the filters follows Kirkeby and Nelson's work, where a given impulse response is used to calculate an inversion filter. To determine the inversion filter they minimize a cost function. This cost function is a weighted sum of a performance error, measuring the accuracy of the inversion. The compromising of performance is called regularization. They are using a time-domain filter design method that returns a vector of optimal finite impulse response (FIR) filters calculated using frequendy-dependent regularization. [1]
+The calculation of the filters follows Kirkeby and Nelson's work, where a given impulse response is used to calculate an inversion filter. To determine the inversion filter they minimize a cost function. This cost function is a weighted sum of a performance error, measuring the accuracy of the inversion. The compromising of performance is called regularization. They are using a time-domain filter design method that returns a vector of optimal finite impulse response (FIR) filters calculated using frequendy-dependent regularization. 
+
+In the following we will use the same notation as in the mentioned paper [1]. The desired inversion filter is there called _h(n)_, where _n_ denotes the _n_ th position of the filter coefficients in vector _h_.
+
+
+
+
+
+
+[1]
 
 You can also check the paper for further infomation then here given.
 
@@ -22,7 +31,7 @@ You can also check the paper for further infomation then here given.
 
 # Results
 
-
+* Fehlerdiskussion
 
 
 
