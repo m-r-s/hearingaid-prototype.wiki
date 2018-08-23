@@ -12,7 +12,9 @@ The inversion filters are the earliest used in Version 0.3 and since then integr
 
 The calculation of the filters follows Kirkeby and Nelson's work, where a given impulse response is used to calculate an inversion filter. To determine the inversion filter they minimize a cost function. This cost function is a weighted sum of a performance error, measuring the accuracy of the inversion. The compromising of performance is called regularization. They are using a time-domain filter design method that returns a vector of optimal finite impulse response (FIR) filters calculated using frequendy-dependent regularization. 
 
-In the following we will use the same notation as in the mentioned paper [1]. The desired inversion filter is there called _h(n)_, where _n_ denotes the _n_ th position of the filter coefficients in vector _h_. In order to design _h_ that it is not depending on a specific input signal _u_, Kirkeby and Nelson solve a deterministic least squares problem. [1]
+In the following we will use the same notation as in the mentioned paper [1]. The desired inversion filter is there called _h(n)_, where _n_ denotes the _n_ th position of the filter coefficients in vector _h_.
+
+In order to design _h_ that it is not depending on a specific input signal _u_, Kirkeby and Nelson solve a deterministic least squares problem. [1]
 
 (weiter Seite 585 links unten)
 (Vielleicht entlang Kostenfunktion J = E + bV arbeiten/strukturieren oder nur mit Formel (9) und ausführlicher Erklärung der Bestandteile)
