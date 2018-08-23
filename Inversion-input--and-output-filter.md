@@ -32,6 +32,7 @@ You can also check the paper for further infomation then here given.
 # Results
 
 * Fehlerdiskussion
+* Mit welchen Daten Ergebnissen sind wir zu welcher Entscheidung gekommen
 
 
 
