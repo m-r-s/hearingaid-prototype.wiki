@@ -1,11 +1,11 @@
 # Download
 **Version 0.9**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.9.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Refactored and extended [Bluetooth game pad user interface](Bluetooth)
-- - Menu for individualization including measurement of hearing thresholds
+- - [Menu for individualization](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/userinterface.m#L91) including [measurement of hearing thresholds with sweeps](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/measure_sweep.m)
 - - Start binaural recordings (of 10s duration) 
-- - Ask for confirmation
 - - [Dynamic gain table generation](https://github.com/m-r-s/hearingaid-prototype/0.9/master/tools/prescription_minimalistic.m) with three parameters for self fitting
-- Changed [openMHA config](https://github.com/m-r-s/hearingaid-prototype/commit/e560984d11a98f2d949d2c0880cecd424821f3c5) to reduce temporal aliasing
+- - Improved (text2speech based) dialogs with confirmations
+- [Changed openMHA config](https://github.com/m-r-s/hearingaid-prototype/commit/e560984d11a98f2d949d2c0880cecd424821f3c5) to reduce temporal aliasing
 - Lowered level of threshold simulating noise
 
 **Version 0.8**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.8.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
