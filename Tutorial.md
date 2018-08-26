@@ -5,6 +5,8 @@ You will need the [hardware](Home#hardware-list) and you need to [pair the Bluet
 Most importantly, you will need a [calibrated setup](Calibration).
 
 # Default controller layout
+![Image](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/images/controllerlayout.jpg)
+This image shows the [controller configuration](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/userinterface.m#L23) with version 0.9 of the SD-card image.
 
 # Individualization
 
