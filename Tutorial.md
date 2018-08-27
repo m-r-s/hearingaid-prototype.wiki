@@ -69,12 +69,17 @@ The device will read out the [possible options](https://github.com/m-r-s/hearing
 Button A will start the measurement of the individual hearing thresholds at four frequencies (500, 1000, 2000, 4000 Hz) for both ears.
 After confirming the brief explanation by pressing the START button, you will be played a series of sweeps (tones that change in frequency over time) and you are asked to answer of you heard a sweep or not.
 Pressing the A button means "I heard a sweep" and pressing the X button means "I heard no sweep".
-Once the process is finished, which might take 10 to 15 minutes depending on your speed, an initial gain table is created.
+Once the process is finished, which might take 10 to 15 minutes depending on your speed, an initial gain table is created with the prescription rule explained in the following.
 You may skip each measurement with the B button.
 In this case, however, the gain table generation will fail.
 
-The gain table generation has three parameters.
+### Prescription rule
+The simple prescription rule has three parameters besides the individual hearing thresholds which determine the final gain table.
+![Image](https://github.com/m-r-s/hearingaid-prototype/raw/master/images/gaintable.jpg)
+A classic broken stick non-linearity is used.
 
 
+
+https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m#L5
 
 
