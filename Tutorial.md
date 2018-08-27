@@ -88,10 +88,14 @@ With the described prescription rule the reduction of the gain always begins exa
 However, if the low level gain (LLG) is low, it might be desirable to maintain it for higher input levels and only start reducing it above the hearing threshold (HT).
 Also, if the low level gain (LLG) is high, it might be desirable to start reducing the gain already below the hearing threshold HT.
 This behavior is implemented with an additional parameter, as depicted in the right panel.
-The margin (M) between the hearing threshold and 70 dB output level (an arbitrary choice) is determined, it can be positive or negative (in this example it is positive).
-Then, the low level gain is applied for input levels lower than R+M*B, where B is a factor less than one.
-For B=0 it has no effect, for B=1 the low level gain 
+The margin (M) between the hearing threshold (HT) and 70 dB output level (an arbitrary choice assumed to be acceptable) is determined, it can be positive or negative (in this example it is positive).
+Then, the low level gain (LLG) is applied for input levels lower than R+M*B, where B is a factor less than one.
+For B=0 the gain is reduced starting at the hearing threshold, for B=1 the gain is reduced starting at 70dB, and for any value in-between, in-between.
+The low level gain (LLG) itself and compression is not affected by the factor B.
+Hence, the frequency dependent IO-functions are shifted towards 70dB with increasing values of B.
+
  
+
 
 
 
