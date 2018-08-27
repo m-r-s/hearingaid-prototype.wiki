@@ -77,11 +77,11 @@ In this case, however, the gain table generation will fail.
 The [toy prescription rule](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m) has three parameters besides the individual hearing thresholds which determine the final gain table.
 ![Image](https://github.com/m-r-s/hearingaid-prototype/raw/master/images/gaintable.jpg)
 A classic broken stick non-linearity is used, as depicted in the left panel.
-For each [frequency](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m#L2), a [reference level](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m#L5) (R) is mapped to the hearing threshold (HT).
+For each [frequency](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m#L2), a [reference level](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m#L5) (R) is mapped to the hearing threshold (HT) if the hearing threshold (HT) exceeds the reference level (R).
 The gain required to achieve this mapping is applied for lower input levels as well, which is why we call it the low level gain (LLG).
 Because the gain is constant for lower input levels than the reference level R, the amplification is linear in this input level range.
 The gain is then steadily reduced to zero for an input level which is R+LLG*F, where F is a factor greater or equal to one which determines the compression.
-in the example 1.25 is uses which results in a compression ratio of 1/4.
+in the example 1.25 is uses which results in a compression ratio of 1/5.
 Above this level the gain remains zero, i.e., the mapping is linear again.
 
 With the described prescription rule the reduction of the gain always begins exactly at the hearing threshold.
@@ -92,10 +92,15 @@ The margin (M) between the hearing threshold (HT) and 70 dB output level (an arb
 Then, the low level gain (LLG) is applied for input levels lower than R+M*B, where B is a factor less than one.
 For B=0 the gain is reduced starting at the hearing threshold, for B=1 the gain is reduced starting at 70dB, and for any value in-between, in-between.
 The low level gain (LLG) itself and compression is not affected by the factor B.
-Hence, the frequency dependent IO-functions are shifted towards 70dB with increasing values of B.
+Hence, the frequency dependent IO-functions are shifted in parallel to the diagonal towards 70dB with increasing values of B.
 
- 
+Based on this toy fitting rule the initial gain table is derived with the following parameter values:
+The reference level R, which strongly influences the low level gain (LLG), is set to 30 dB SPL in the frequency range between 500 and 2000 Hz and higher at lower and higher frequencies (cf. [reference_levels](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m#L5)).
+The factor F is set to 1.25, resulting in a compression ratio of 0.25/1.25=1/5.
+The factor B is set to 0.33, resulting in a moderate shift of compressive regions towards 70 dB SPL. 
 
+### Self adjustment of fitting
+As 
 
 
 
