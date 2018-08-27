@@ -100,13 +100,43 @@ The factor F is set to 1.25, resulting in a compression ratio of 0.25/1.25=1/5.
 The factor B is set to 0.33, resulting in a moderate shift of compressive regions towards 70 dB SPL. 
 
 ### Self adjustment of fitting
-As 
+Alternative values for the three main parameters which influence the gain table can be switched using the A, B, and X button when the individualization was successful, i.e. when the measurement of the individual hearing thresholds was successfully finished.
 
+The A (Gain) button controls an offset for the reference levels (R).
+The default offset is 0 and the alternatives are -10 dB, resulting in higher low level gains (LLG), and +10dB, resulting in lower low level gains (LLG).
 
+The B (Compression) button controls the factor F.
+The default value is 1.25, resulting in a compression ratio of 0.25/1.25=1/5.
+Alternative values are 1.125 (compression ratio 0.125/1.125=1/9) and 1.5 (compression ratio 0.5/1.5=1/3).
+Lower compression means higher gains because the low level gain (LLG) is not affected by the factor F.
 
+The X (Boost) button controls the factor B.
+The default value is 0.33, resulting in a moderate shift of compressive regions towards 70 dB SPL.
+Alternative values are 0.66 and 0.00, resulting in a strong and no shift of compressive regions towards 70 dB SPL, respectively.
+The effect of B can be different for each frequency.
+Generally the low gains (above the hearing threshold) are increased (boosted) while high gains are reduced, which might result in more consistent gains across frequencies.
 
+Hence, the fitting based on the toy prescription rule can be modified by three parameters with each three options during runtime to experiment with different settings in different acoustic environments.
+(TODO: Save gaintable/parameters when recording sound) 
 
+# Individualization with threshold simulating noise
+You can measure your hearing thresholds with the threshold simulating noise turned on (preferably in a quiet place).
+The resulting gain table should then compensate the reduced audibility due to the threshold simulating noise.
+You may use the A, B, and X button to play with the parameters in different acoustic environments.
 
-
-
+## Acoustic environments
+An incomplete list of everyday situations which could serve for testing different parameters:
+* Train passing when waiting at the railway level crossing
+* Ability to hear the signs for the blind at street crossings 
+* Ability to hear if a door opens/closes or a coin drop
+* Street noise when it is raining
+* Having a conversation in a quiet environment, e.g., whispering at the library
+* Having a conversation in a noisy environment, e.g., in a crowded cafeteria
+* Following conversations of multiple participants in a quiet environment
+* Following conversations of multiple participants in an noisy environment
+* Playing board games
+* Talking on the phone
+* Listening to music at home
+* Listening to music at concerts
+* Playing an instrument
 
