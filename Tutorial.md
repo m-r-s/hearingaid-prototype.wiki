@@ -23,22 +23,28 @@ If it everything would be perfect, you should not hear a difference to when not 
 The button DPAD UP (Amplification ON) enables the use of the multi-band compressor plugin.
 In this mode the amplification depends on the selection of the gaintable which can be selected/changed with the A, B, and X button.
 
-The A button loads a [gain table](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/gaintables/nogain.cfg) which is filled with zeros, i.e., it provides no gain.
+The A (None) button loads a [gain table](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/gaintables/nogain.cfg) which is filled with zeros, i.e., it provides no gain.
 Switching between "Amplification OFF" (identitiy plugin) and "Amplification ON" (multi-band compressor plugin) with this setting one can notice a faint difference in the spectral coloring.
 This is due to the additional latency of the multi-band compressor which makes the playback and direct sound interfere differently.
 The effect is also known as the [comb filter](https://en.wikipedia.org/wiki/Comb_filter) effect.
 
-The B button loads a [gain table](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/gaintables/linear40.cfg) which was generated with the [openMHA fitting GUI](https://github.com/m-r-s/hearingaid-prototype/wiki/Fitting#fitting-with-openmhas-graphical-user-interface) using the prescription rule Linear40 for a frequency-independent hearing loss of approximately 45 dB.
+The B (Linear) button loads a [gain table](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/gaintables/linear40.cfg) which was generated with the [openMHA fitting GUI](https://github.com/m-r-s/hearingaid-prototype/wiki/Fitting#fitting-with-openmhas-graphical-user-interface) using the prescription rule Linear40 for a frequency-independent hearing loss of approximately 45 dB.
 This amplification scheme preserves the differences in level between soft and loud sounds, i.e. soft and loud sounds are amplified equally.
 Hence, loud sounds are also amplified and can be perceived as too loud.
 
-The X button loads a [gain table](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/gaintables/plack2004low.cfg) which was generated with the [openMHA fitting GUI](https://github.com/m-r-s/hearingaid-prototype/wiki/Fitting#fitting-with-openmhas-graphical-user-interface) using the prescription rule Plack2004 for a frequency-independent hearing loss of approximately 45 dB and afterwards reducing the gains by 10 dB.
+The X (Compressive) button loads a [gain table](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/gaintables/plack2004low.cfg) which was generated with the [openMHA fitting GUI](https://github.com/m-r-s/hearingaid-prototype/wiki/Fitting#fitting-with-openmhas-graphical-user-interface) using the prescription rule Plack2004 for a frequency-independent hearing loss of approximately 45 dB and afterwards reducing the gains by 10 dB.
 This amplification scheme strongly compresses the input dynamic, i.e., soft sounds are amplified while loud sounds are even attenuated.
 This makes the distinction of soft and loud sounds difficult but prevents the amplification of already loud sounds.
 
 You can switch back and forth between the two settings in a loud environment to notice the difference.
 As the origin of soft sounds usually is further away from the listener as the origin of loud sounds, this amplification scheme seems to bring closer distant sound sources.
  
+With the DPAD RIGHT (Noise ON) and DPAD LEFT (Noise OFF) buttons a threshold simulating noise can be enabled and disabled.
+The purpose of this function is to provide listeners with normal hearing with a reduced dynamic range similar to the remaining dynamic range of a (very specific) listener with impaired hearing.
+The effect is, that conversation partners don't know that you hear a noise and they will talk normally to you, which you might find difficult to understand.
+If you want to have a successful conversation in that situation you may ask you conversation partner to speak up or try to enable one of the amplification schemes with the buttons B and X.
+
+
 
 
 
