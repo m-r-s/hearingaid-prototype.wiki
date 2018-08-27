@@ -70,9 +70,11 @@ Button A will start the measurement of the individual hearing thresholds at four
 After confirming the brief explanation by pressing the START button, you will be played a series of sweeps (tones that change in frequency over time) and you are asked to answer of you heard a sweep or not.
 Pressing the A button means "I heard a sweep" and pressing the X button means "I heard no sweep".
 Once the process is finished, which might take 10 to 15 minutes depending on your speed, an initial gain table is created.
-
-
-
 You may skip each measurement with the B button.
+In this case, however, the gain table generation will fail.
+
+The gain table generation has three parameters.
+
+
 
 
