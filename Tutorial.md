@@ -33,9 +33,11 @@ This amplification scheme preserves the differences in level between soft and lo
 Hence, loud sounds are also amplified and can be perceived as too loud.
 
 The X button loads a [gain table](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/gaintables/plack2004low.cfg) which was generated with the [openMHA fitting GUI](https://github.com/m-r-s/hearingaid-prototype/wiki/Fitting#fitting-with-openmhas-graphical-user-interface) using the prescription rule Plack2004 for a frequency-independent hearing loss of approximately 45 dB and afterwards reducing the gains by 10 dB.
-This amplification scheme strongly compresses the input dynamic, i.e., soft sounds are amplified and loud sounds are even attenuated.
+This amplification scheme strongly compresses the input dynamic, i.e., soft sounds are amplified while loud sounds are even attenuated.
 This makes the distinction of soft and loud sounds difficult but prevents the amplification of already loud sounds.
 
+You can switch back and forth between the two settings in a loud environment to notice the difference.
+As the origin of soft sounds usually is further away from the listener as the origin of loud sounds, this amplification scheme seems to bring closer distant sound sources.
  
 
 
