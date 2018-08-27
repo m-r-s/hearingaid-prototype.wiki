@@ -54,10 +54,17 @@ The effect is, that conversation partners don't know that you hear a noise and t
 If you want to have a successful conversation in that situation you may ask you conversation partner to speak up or try to enable one of the amplification schemes with the buttons B and X.
 Hence, the noise function helps listeners with normal hearing to experience the effect of amplification in the context of reduced audibility of speech signals. 
 
-
-
-
+The LT (Individualization) button starts a menu which allows to individualize the device by measuring your hearing thresholds.
 
 # Individualization
+The gain tables which can be loaded with the B and X button are very generic and not really suitable for compensation of individual hearing loss.
+
+There is no consensus on how to derive the best individual amplification scheme, which is why hearing aid users often have to return to their hearing care professional several times to let them tune their devices.
+Many so called prescription rules exist which take as an input the individual hearing thresholds at different frequencies and output a gain table.
+Two of these rules where named earlier: "Linear40" and "Plack2004".
+Since version 0.9 of the SD-card image, the prototype can be used to measure the individual hearing thresholds and derive a gain table.
+
+
+
 
 # Controller layout with individualization
