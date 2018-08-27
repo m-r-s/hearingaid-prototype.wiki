@@ -19,7 +19,7 @@ Since version 0.9 of the [SD-card image](Image), a [script](https://github.com/m
 The next time, the controller should connect automatically. This is shown by rapid blue flashing on the controller LED. 
 
 # Configuration
-![Image](https://github.com/m-r-s/hearingaid-prototype/blob/0.8/images/controllerlayout.jpg)
+![Image](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/images/controllerlayout.jpg)
 This image shows the [default controller configuration](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/control/actions.sh) since version 0.9 of the SD-card image.
 
 Amplification can be turned on (Up) and off (Down) (default on).
