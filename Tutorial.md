@@ -57,7 +57,7 @@ Hence, the noise function helps listeners with normal hearing to experience the 
 The LT (Individualization) button starts a menu which allows to individualize the device by measuring your hearing thresholds.
 
 # Individualization
-The gain tables which can be loaded with the B and X button are very generic and not really suitable for compensation of individual hearing loss.
+The gain tables which can be loaded with the B and X buttons are very generic and not really suitable for compensation of individual hearing loss.
 
 There is no consensus on how to derive the best individual amplification scheme, which is why hearing aid users often have to return to their hearing care professional several times to let them tune their devices.
 Many so called prescription rules exist which take as an input the individual hearing thresholds at different frequencies and output a gain table.
@@ -81,7 +81,7 @@ For each [frequency](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tool
 The gain required to achieve this mapping is applied for lower input levels as well, which is why we call it the low level gain (LLG).
 Because the gain is constant for lower input levels than the reference level R, the amplification is linear in this input level range.
 The gain is then steadily reduced to zero for an input level which is R+LLG*F, where F is a factor greater or equal to one which determines the compression.
-in the example 1.25 is uses which results in a compression ratio of 1/5.
+in the example 1.25 is uses which results in a compression ratio of 1:5.
 Above this level the gain remains zero, i.e., the mapping is linear again.
 
 With the described prescription rule the reduction of the gain always begins exactly at the hearing threshold.
@@ -96,7 +96,7 @@ Hence, the frequency dependent IO-functions are shifted in parallel to the diago
 
 Based on this toy fitting rule the initial gain table is derived with the following parameter values:
 The reference level R, which strongly influences the low level gain (LLG), is set to 30 dB SPL in the frequency range between 500 and 2000 Hz and higher at lower and higher frequencies (cf. [reference_levels](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m#L5)).
-The factor F is set to 1.25, resulting in a compression ratio of 0.25/1.25=1/5.
+The factor F is set to 1.25, resulting in a compression ratio of 0.25/1.25=1:5.
 The factor B is set to 0.33, resulting in a moderate shift of compressive regions towards 70 dB SPL. 
 
 ### Self adjustment of fitting
@@ -106,8 +106,8 @@ The A (Gain) button controls an offset for the reference levels (R).
 The default offset is 0 and the alternatives are -10 dB, resulting in higher low level gains (LLG), and +10dB, resulting in lower low level gains (LLG).
 
 The B (Compression) button controls the factor F.
-The default value is 1.25, resulting in a compression ratio of 0.25/1.25=1/5.
-Alternative values are 1.125 (compression ratio 0.125/1.125=1/9) and 1.5 (compression ratio 0.5/1.5=1/3).
+The default value is 1.25, resulting in a compression ratio of 0.25/1.25=1:5.
+Alternative values are 1.125 (compression ratio 0.125/1.125=1:9) and 1.5 (compression ratio 0.5/1.5=1:3).
 Lower compression means higher gains because the low level gain (LLG) is not affected by the factor F.
 
 The X (Boost) button controls the factor B.
