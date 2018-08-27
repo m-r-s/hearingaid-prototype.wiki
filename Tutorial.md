@@ -11,7 +11,7 @@ The image shows the [controller configuration](https://github.com/m-r-s/hearinga
 ## Default layout
 The _default_ game pad layout already provides many functions.
 
-The prototype can be power off by pressing the START (Power OFF) button, which is intuitive for Windows users ;). 
+The device can be powered off by pressing the START (Power OFF) button, which is intuitive for Windows users ;). 
 
 The output of the openMHA can be switched off using the SELECT (Mute MHA) button.
 This feature can be used to only hear the direct sound.
@@ -23,6 +23,10 @@ If it everything would be perfect, you should not hear a difference to when not 
 The button DPAD UP (Amplification ON) enables the use of the multi-band compressor plugin.
 In this mode the amplification depends on the selection of the gaintable which can be selected/changed with the A, B, and X button.
 
+The A button loads a gain table which is filled with zeros, i.e., it provides no gain.
+Switching between "Amplification OFF" (identitiy plugin) and "Amplification ON" (multi-band compressor plugin) with this setting one can notice a faint difference in the spectral coloring.
+This is due to the additional latency of the multi-band compressor which makes the playback and direct sound interfere differently.
+The effect is also known as the [comb filter](https://en.wikipedia.org/wiki/Comb_filter) effect.
 
 
 
