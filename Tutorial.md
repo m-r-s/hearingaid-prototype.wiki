@@ -11,6 +11,15 @@ The image shows the [controller configuration](https://github.com/m-r-s/hearinga
 ## Default layout
 The _default_ game pad layout already provides many functions.
 
+The [static feedback cancellation](https://github.com/m-r-s/hearingaid-prototype/wiki/Feedback#static-feedback-cancellation) is measured once when the device boots.
+If the earplugs are moved afterwards, the feedback path might change and need to be re-measured.
+The RT button (Feedback) initiates a feedback path measurement with a noise signal that is played back three seconds.
+For a good result use this feature in a (relatively) quiet place, don't move, and don't touch the ear plugs.
+A bad feedback path estimation might result in audible feedback. 
+
+The Y (Record 10s) button can be used to start a binaural recording for the duration of 10 seconds.
+This function can be used capture soundscapes which might be used to create test signals for better hearing aid fitting.  
+
 The device can be powered off by pressing the START (Power OFF) button, which is intuitive for Windows users ;). 
 
 The output of the openMHA can be switched off using the SELECT (Mute MHA) button.
@@ -43,6 +52,7 @@ With the DPAD RIGHT (Noise ON) and DPAD LEFT (Noise OFF) buttons a threshold sim
 The purpose of this function is to provide listeners with normal hearing with a reduced dynamic range similar to the remaining dynamic range of a (very specific) listener with impaired hearing.
 The effect is, that conversation partners don't know that you hear a noise and they will talk normally to you, which you might find difficult to understand.
 If you want to have a successful conversation in that situation you may ask you conversation partner to speak up or try to enable one of the amplification schemes with the buttons B and X.
+Hence, the noise function helps listeners with normal hearing to experience the effect of amplification in the context of reduced audibility of speech signals. 
 
 
 
