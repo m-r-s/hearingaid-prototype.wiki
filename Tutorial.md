@@ -62,24 +62,42 @@ The gain tables which can be loaded with the B and X button are very generic and
 There is no consensus on how to derive the best individual amplification scheme, which is why hearing aid users often have to return to their hearing care professional several times to let them tune their devices.
 Many so called prescription rules exist which take as an input the individual hearing thresholds at different frequencies and output a gain table.
 Two of these rules where named earlier: "Linear40" and "Plack2004".
-Since version 0.9 of the SD-card image, the prototype can be used to measure the individual hearing thresholds and derive a gain table.
+Since version 0.9 of the SD-card image, the prototype can be used to measure the individual hearing thresholds and derive a gain table with a toy prescription rule.
 
 Therefore, press the LT (Individualization) button.
 The device will read out the [possible options](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/userinterface.m#L93): "Individualization menu: A) Fitting, X) Reset, Y) Test sound, B) Return".
 Button A will start the measurement of the individual hearing thresholds at four frequencies (500, 1000, 2000, 4000 Hz) for both ears.
-After confirming the brief explanation by pressing the START button, you will be played a series of sweeps (tones that change in frequency over time) and you are asked to answer of you heard a sweep or not.
+After confirming the brief explanation by pressing the START button, a series of sweeps (tones that change in frequency over time) will be played and you are asked to answer of you heard a sweep or not.
 Pressing the A button means "I heard a sweep" and pressing the X button means "I heard no sweep".
-Once the process is finished, which might take 10 to 15 minutes depending on your speed, an initial gain table is created with the prescription rule explained in the following.
+Once the process is finished, which might take 10 to 15 minutes depending on your speed, an initial gain table is created with the toy prescription rule explained in the following.
 You may skip each measurement with the B button.
 In this case, however, the gain table generation will fail.
 
-### Prescription rule
-The simple prescription rule has three parameters besides the individual hearing thresholds which determine the final gain table.
+### Toy prescription rule
+The [toy prescription rule](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m) has three parameters besides the individual hearing thresholds which determine the final gain table.
 ![Image](https://github.com/m-r-s/hearingaid-prototype/raw/master/images/gaintable.jpg)
-A classic broken stick non-linearity is used.
+A classic broken stick non-linearity is used, as depicted in the left panel.
+For each [frequency](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m#L2), a [reference level](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m#L5) (R) is mapped to the hearing threshold (HT).
+The gain required to achieve this mapping is applied for lower input levels as well, which is why we call it the low level gain (LLG).
+Because the gain is constant for lower input levels than the reference level R, the amplification is linear in this input level range.
+The gain is then steadily reduced to zero for an input level which is R+LLG*F, where F is a factor greater or equal to one which determines the compression.
+in the example 1.25 is uses which results in a compression ratio of 1/4.
+Above this level the gain remains zero, i.e., the mapping is linear again.
+
+With the described prescription rule the reduction of the gain always begins exactly at the hearing threshold.
+However, if the low level gain (LLG) is low, it might be desirable to maintain it for higher input levels and only start reducing it above the hearing threshold (HT).
+Also, if the low level gain (LLG) is high, it might be desirable to start reducing the gain already below the hearing threshold HT.
+This behavior is implemented with an additional parameter, as depicted in the right panel.
+The margin (M) between the hearing threshold and 70 dB output level (an arbitrary choice) is determined, it can be positive or negative (in this example it is positive).
+Then, the low level gain is applied for input levels lower than R+M*B, where B is a factor less than one.
+For B=0 it has no effect, for B=1 the low level gain 
+ 
 
 
 
-https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m#L5
+
+
+
+
 
 
