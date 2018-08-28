@@ -7,6 +7,7 @@
 - - Improved (text2speech based) dialogs with confirmations
 - [Changed openMHA config](https://github.com/m-r-s/hearingaid-prototype/commit/e560984d11a98f2d949d2c0880cecd424821f3c5) to reduce temporal aliasing
 - Lowered level of threshold simulating noise
+- Updated Raspbian
 
 **Version 0.8**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.8.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Added [four exemplary gaintables](https://github.com/m-r-s/hearingaid-prototype/tree/0.8/fittings) generated with the [openMHA fitting GUI](Fitting#fitting-with-openmhas-graphical-user-interface)
