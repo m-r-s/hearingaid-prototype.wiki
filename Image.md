@@ -1,6 +1,6 @@
 # Download
 **Version 0.9**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-0.9.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
-- Refactored and extended [Bluetooth game pad user interface](Bluetooth) (cf. [Tutorial](Tutorial)
+- Refactored and extended [Bluetooth game pad user interface](Bluetooth) (cf. [Tutorial](Tutorial))
 - - [Menu for individualization](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/userinterface.m#L91) including [measurement of hearing thresholds with sweeps](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/measure_sweep.m)
 - - Start binaural recordings (of 10s duration) 
 - - [Dynamic gain table generation](https://github.com/m-r-s/hearingaid-prototype/0.9/master/tools/prescription_minimalistic.m) with three parameters for self fitting
