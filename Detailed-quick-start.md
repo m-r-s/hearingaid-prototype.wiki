@@ -32,7 +32,7 @@ b) Using Matlab, a JRE is already included.
 
 # Ad-hoc calibration
 Please read [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration) before proceeding.
-The software on the SD-card image in the latest version provides a good calibration for the reference hardware.
+**The software on the SD-card image in the latest version (since 0.5) provides a good calibration for the reference hardware.**
 
 1.	To do the calibration now, press actionbar "Fitting" in the MHA control GUI, which just opened through GNU/Octave (or Matlab). Here select "flat 40" and press "OK".
 2.	In the upcoming window "MHA fitting tool" select "nogain" in "Gain prescription rule" and in "Presets". This setting is needed to do the calibration, because with nogain no frequencies are amplified. Later you can select other hearing aid algorithms here, which you should recognize in a different sound perception. The change of hearing aid algorithm will not be saved after rebooting.
