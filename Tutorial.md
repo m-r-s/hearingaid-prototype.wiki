@@ -81,7 +81,7 @@ For each [frequency](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tool
 The gain required to achieve this mapping is applied for lower input levels as well, which is why we call it the low level gain (LLG).
 Because the gain is constant for lower input levels than the reference level R, the amplification is linear in this input level range.
 The gain is then steadily reduced to zero for an input level which is R+LLG*F, where F is a factor greater or equal to one which determines the compression.
-In the example 1.25 is uses which results in a compression ratio of 1:5.
+In the example 1.25 is used, which results in a compression ratio of 1:5.
 Above this level the gain remains zero, i.e., the mapping is linear again.
 
 With the described prescription rule the reduction of the gain always begins exactly at the hearing threshold.
