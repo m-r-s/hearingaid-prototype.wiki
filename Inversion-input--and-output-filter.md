@@ -2,9 +2,9 @@
 
 ***
 
-As already mentioned in [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration#input-level-calibration-with-a-level-metermeasurement-microphone) we are using inversion filters for calibration purposes. In this chapter, we want to show how we chose the inversion filters. After calibration is done these filters enable us to determine the sound pressure level (SPL) of the sound field. Furthermore, as the output inversion filter leads to an acoustic transparent device, we know the SPL at the eardrum, as there would not be a device in the ear canal. With this knowledge we can then measure the hearing threshold level and then all together calculate how much gain is needed making a certain sound audible.
+As already mentioned in [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration#input-level-calibration-with-a-level-metermeasurement-microphone) we are using inversion filters for calibration purposes. In this chapter, we want to show how we choose the inversion filters. After calibration is done these filters enable us to determine the sound pressure level (SPL) of the sound field. Furthermore, as the output inversion filter leads to an acoustic transparent device, we know the SPL at the eardrum, as there would not be a device in the ear canal. With this knowledge we can then measure the hearing threshold level and then all together calculate how much gain is needed making a certain sound audible.
 
-Here in the _Papertheory_ we summarize how the used inversion filters are calculated. In the following we introduce the _Implementation_ of the theory along our uploaded skripts. In an example it will be shown how to work with different impulse responses to the ones we measured. Finally we demonstrate a possibility to figure length and delay of the filters for best performance. _Results_ are illustrated. 
+Here in the _Papertheory_ we summarize how the inversion filters are calculated. In the following we introduce the _Implementation_ of the theory along our uploaded skripts. In an example it will be shown how to work with different impulse responses to the ones we measured. Finally we demonstrate a possibility to figure length and delay of the filters for best performance. _Results_ are illustrated. 
 
 The inversion filters are the earliest used in Version 0.3 and since then integrated in the updated SD-card images. All skripts can be found in the repository.
 
@@ -16,7 +16,7 @@ In the following we will use the same notation as in the mentioned paper [1]. Th
 
 In order to design _h_ that it is not depending on a specific input signal _u_, Kirkeby and Nelson solve a deterministic least squares problem. They determine the recorded signal _u_ to be a delta function, so _h_ will give the optimal perfomance for an ensemble of white noise inputs. This is appropriate since audio signals generally contain energy over a wide frequency range.
 
-It can be shown that the cost function minimize as follows:
+It can be shown that the cost function minimizes as follows:
  
  _h = [C^T * C + Beta * B^T * B]^-1 * C^T * a_m_
 
@@ -29,7 +29,7 @@ For further Information check the corresponding paper.
 
 # Implementation
 
- At first we demonstrate how we determined _h_ for the microphones of the headphones, afterwords we consider the speakers. Using the given formula we need the impulse response of the mircophones. They were measured using a calibrated ear simulator and the impulse responses of 12 microphones can be found in the repository. With those measurements all decisions have been made.
+ At first we demonstrate how we determine _h_ for the microphones of the headphones, afterwords we consider the speakers. Using the given formula we need the impulse response of the mircophones. They were measured using an ear simulator and the exponential sweep method. 12 impulse responds of the microphones can be found in the repository. 
 
 * gemessene Impulsantworten finden sich im repository
 * Impelentierung (with translation in repository and Octave suit)
