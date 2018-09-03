@@ -25,8 +25,11 @@ Here _C_ ist the convolution matrix of _c(n)_, which is the Electro-acoustic tra
 
 For further Information check the corresponding paper.
 
+* Bild einfügen
 
 # Implementation
+
+ At first we demonstrate how we determined _h_ for the microphones of the headphones, afterwords we consider the speakers. Using the given formula we need the impulse response of the mircophones. They were measured using a calibrated ear simulator and the impulse responses of 12 microphones can be found in the repository. With those measurements all decisions have been made.
 
 * gemessene Impulsantworten finden sich im repository
 * Impelentierung (with translation in repository and Octave suit)
