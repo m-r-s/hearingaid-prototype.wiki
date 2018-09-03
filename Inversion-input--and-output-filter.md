@@ -23,7 +23,7 @@ It can be shown that the cost function minimize as follows:
 Here _C_ ist the convolution matrix of _c(n)_, which is the Electro-acoustic transfer function (see figure 1). _C^T_ is the transpose of _C_. _B_ is similar to _C_ and is the convolution matrix of _b(n)_. Together _C^T * C_ and _B^T * B_ are square symmetric _N-by-N_ matrices, where _N_ is the length of _h_. The target function _a(n)_ is delayed by _m_ samples and accordingly called _a_m_. [1]
 
 
-For detailed Information please check the corresponding paper.
+For further Information check the corresponding paper.
 
 
 # Implementation
