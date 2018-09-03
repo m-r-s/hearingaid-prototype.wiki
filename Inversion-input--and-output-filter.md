@@ -18,9 +18,9 @@ In order to design _h_ that it is not depending on a specific input signal _u_, 
 
 It can be shown that the cost function minimize as follows:
  
- h = [C^T * C + Beta * B^T * B]^-1 * C^T * a_m
+ _h = [C^T * C + Beta * B^T * B]^-1 * C^T * a_m_
 
-Here C ist the convolution matrix of _c(n)_, which is the Electro-acoustic transfer function (see figure 1). C^T is the transpose of C. B is similar to C and is the convolution matrix of _b(n)_. Together C^T * C and B^T * B are square symmetric N-by-N matrices, where N is the length of _h_. The target function _a(n)_ is delayed by _m_ samples and then calles a_m.
+Here _C_ ist the convolution matrix of _c(n)_, which is the Electro-acoustic transfer function (see figure 1). _C^T_ is the transpose of _C. B is similar to C and is the convolution matrix of _b(n)_. Together C^T * C and B^T * B are square symmetric N-by-N matrices, where N is the length of _h_. The target function _a(n)_ is delayed by _m_ samples and then calles a_m.
 
 
 
