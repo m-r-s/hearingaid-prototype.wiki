@@ -14,7 +14,7 @@ The calculation of the filters follows Kirkeby and Nelson's work, where a given 
 
 In the following we will use the same notation as in the mentioned paper [1]. The desired inversion filter is there called _h(n)_, where _n_ denotes the _n_ th position of the filter coefficients in vector _h_.
 
-In order to design _h_ that it is not depending on a specific input signal _u_, Kirkeby and Nelson solve a deterministic least squares problem. Here they use _u_ to be a delta function, so _h_ will give the optimal perfomance for an ensemble of white noise inputs. This is appropriate since audio signals generally contain energy over a wide frequency range.
+In order to design _h_ that it is not depending on a specific input signal _u_, Kirkeby and Nelson solve a deterministic least squares problem. Here they determine the recorded signal _u_ to be a delta function, so _h_ will give the optimal perfomance for an ensemble of white noise inputs. This is appropriate since audio signals generally contain energy over a wide frequency range.
 
 It can be shown that the cost function minimize as follows:
  
