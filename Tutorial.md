@@ -73,6 +73,9 @@ Once the process is finished, which might take 10 to 15 minutes depending on you
 You may skip each measurement with the B button.
 In this case, however, the gain table generation will fail.
 
+If the hearing thresholds were successfully measured they can be read out pressing the A (Fitting) button in the individualization menu (since version 1.0 of the SD-card image).
+To re-measure the hearing thresholds, reset them first pressing the X (Reset) button in the individualization menu.
+
 ### Toy prescription rule
 The [toy prescription rule](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/prescription_minimalistic.m) has three parameters besides the individual hearing thresholds which determine the final gain table.
 ![Image](https://github.com/m-r-s/hearingaid-prototype/raw/master/images/gaintable.jpg)
@@ -117,7 +120,6 @@ The effect of B can be different for each frequency.
 Generally the low gains (above the hearing threshold) are increased (boosted) while high gains are reduced, which might result in more consistent gains across frequencies.
 
 Hence, the fitting based on the toy prescription rule can be modified by three parameters with each three options during runtime to experiment with different settings in different acoustic environments.
-(TODO: Save gaintable/parameters when recording sound) 
 
 # Individualization with threshold simulating noise
 You can measure your hearing thresholds with the threshold simulating noise turned on (preferably in a quiet place).
