@@ -8,15 +8,16 @@
 
 ## Feedback cancellation
 * Adaptive
-* Static (measured once when booting the device) **DONE**
-* Static, included in MHA distribution
+* Static (measured once when booting the device and can be triggered via Bluetooth gamepad) **DONE**
+* Static, included in MHA distribution **wont implement** (waiting for adaptive solution in MHA)
 
 ## Remote control
 * Test and document the link to a USB remote control **DONE**
 * Add basic functionality like
-** Change overall gain
-** Save settings
+** Change overall gain **DONE** (included in individualization parameters)
+** Save settings (update: not really needed)
 ** Reset settings **DONE**
+** Save gaintable/parameters when recording sound
 
 ## Helpful measurement scripts
 * Evaluation scripts to derive feedback path **DONE**
