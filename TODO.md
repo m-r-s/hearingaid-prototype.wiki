@@ -12,11 +12,11 @@
 * Static, included in MHA distribution
 
 ## Remote control
-* Test and document the link to a USB remote control
+* Test and document the link to a USB remote control **DONE**
 * Add basic functionality like
 ** Change overall gain
 ** Save settings
-** Reset settings
+** Reset settings **DONE**
 
 ## Helpful measurement scripts
 * Evaluation scripts to derive feedback path **DONE**
