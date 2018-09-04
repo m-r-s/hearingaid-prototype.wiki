@@ -1,7 +1,8 @@
 # Download
-**Version 1.1**: SD-card image (re-upload of 1.0)
+**Version 1.1**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-1.1.img.xz) (re-upload of version 1.0) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
+- Reupload
 
-**Version 1.0**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-1.0.img.xz) (**image corrupt/will re-upload soon**) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
+**Version 1.0**: [SD-card image (**corrupt image removed**) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Reduce gain of compressive default gain table by 10dB
 - Added license information to many files (GPL)
 - Fixed issues when Bluetooth game pad switched off
