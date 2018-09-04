@@ -12,7 +12,7 @@ The inversion filters are the earliest used in Version 0.3 and since then integr
 
 The calculation of the filters follows Kirkeby and Nelson's work _Digital filter design for inversion problems in sound reproduction_, where a given impulse response is used to calculate an inversion filter. To determine the inversion filter they minimize a cost function. This cost function is a weighted sum of a performance error, measuring the accuracy of the inversion. The compromising of performance is called regularization. They are using a time-domain filter design method that returns a vector of optimal finite impulse response (FIR) filters calculated using frequendy-dependent regularization. 
 
-In the following we will use the same notation as in the mentioned paper [1]. The desired inversion filter is there called _h(n)_, where _n_ denotes the _n_ th position of the filter coefficients in vector _h_.
+In the following we will use the same notation as in the mentioned paper. The desired inversion filter is there called _h(n)_, where _n_ denotes the _n_ th position of the filter coefficients in vector _h_.
 
 In order to design _h_ that it is not depending on a specific input signal _u_, Kirkeby and Nelson solve a deterministic least squares problem. They determine the recorded signal _u_ to be a delta function, so _h_ will give the optimal perfomance for an ensemble of white noise inputs. This is appropriate since audio signals generally contain energy over a wide frequency range.
 
@@ -28,7 +28,10 @@ For further information check the corresponding paper.
 
 # Implementation
 
- At first we demonstrate how we determine _h_ for the microphones of the headphones, afterwords we consider the receivers. Using the given formula we need the impulse response of the mircophones and receivers. They were measured using an ear simulator and the exponential sweep method. 12 impulse responds of the microphones can be found in the repository. 
+ At first we demonstrate how we determine _h_ for the microphones of the headphones, afterwords we consider the receivers. Using the given formula we need the impulse response of the mircophones and receivers. They were measured using an ear simulator and the exponential sweep method. 12 impulse responses of the microphones and 12 measurements for the receivers can be found in the repository. 
+
+## Microphones
+In the repository folder _Inversion input and output filter/Microphones_ you can finde the m-file `Inversion_Mic_Parameter`
 
 * gemessene Impulsantworten finden sich im repository
 * Impelentierung (with translation in repository and Octave suit)
