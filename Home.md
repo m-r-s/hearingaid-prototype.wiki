@@ -27,7 +27,7 @@ Please read about the consequences of noise induced hearing loss before proceedi
 
 
 # Image download
-* [Latest SD-card image (version 1.0)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-1.0.img.xz)
+* [Latest SD-card image (version 1.1)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-1.1.img.xz)
 
 I (Marc René Schädler) sign the released images with GPG.
 The signatures can be found in the repository:
@@ -42,7 +42,7 @@ https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures
 5. Boot the hardware
 6. Wait a minute (the first boot takes a bit longer)
 7. The new default configuration (starting from version 0.3) will measure the feedback path with a loud noise on every boot (cf. [Feedback](feedback))
-8. Wait 30 seconds after the noise stopped. 
+8. Wait 30 seconds after the noise stopped
 9. Try carefully if the loudspeakers of the headphones produce sound
 10. Carefully plug-in the in-ear headphones
 11. Take out the headphones immediately if you feel uncomfortable
