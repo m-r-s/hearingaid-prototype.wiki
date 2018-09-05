@@ -30,12 +30,14 @@ For further information check the corresponding paper.
 At first we present the implementation of the calculation of the inversion filter. Afterwords we show why we chose a specific length and delay for best performance.
 
 You can find the implementation using GNU/Octave (or Matlab) in the repository _tools_. The function `kn_inversion` is well described and calculates along the given forumal the inversion filter `v_h` and `v_tot`, which is the convolution of `v_h` and `v_c`. In this function `v_c` is the to be inverted impuls response.
- To calculate `v_h` of the headphones we need the impulse responses of their mircophones and receivers. We measured them using an ear simulator and the exponential sweep method. 12 impulse responses of the microphones and 12 measurements of the receivers are uploaded in the repositors _inversionfilters_. 
+ To calculate `v_h` of the headphones we need the impulse responses of their mircophones and receivers. We measured them using an ear simulator and the exponential sweep method. 12 impulse responses of the microphones and 12 measurements of the receivers are uploaded in the repository _inversionfilters_. 
 
 ## Microphones
-To figure the best length and delay of the inversion filter of the microphones, we are using skript `Inversion_mic_parameter_plots`. This skript can also be found in _inversionfilters_ . Here you can chose a number of different filter lengths and delays. Also you can set the sampling rate and a frequency range in between which we try to optimize our filter. We set `f_min` and `f_max` to be from 500 to 4000 Hz as this frequency range is supposed to be most important for speech.
+To figure the best length and delay of the inversion filter of the microphones, we are using skript `Inversion_mic_parameter_plots`. This skript can also be found in _inversionfilters_ . You can chose a number of different filter lengths and delays. Also you can set the sampling rate and a frequency range in between which we try to optimize our filter. We set `f_min` and `f_max` to be from 500 to 4000 Hz as this frequency range is supposed to be most important for speech.
 
-What the skript does is to calculate an error, which describes the difference 
+Lets see what the function `Calculation_inversion_mic` in the skript does (see also _inversionfilters_). First of all it loads the measured impuls responses. Here you can add other measured impuls responses for i.e. more individualized calculation. The measured impuls responses are then used to calculate a mean microphone impuls response. This mean impuls response will be set for the calculation of the inversion filter `v_h` in `kn_inversion`, so `v_h`is a mean inversion filter. In `Calculation_inversion_mic` the calculation of `v_h` will be done for all values of length and delay. For every single impuls response we also calculate `v_tot` for further interests.
+
+Beside `v_h`  
 
 
 
