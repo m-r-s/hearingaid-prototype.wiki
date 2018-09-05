@@ -34,6 +34,7 @@ You can find the implementation using GNU/Octave (or Matlab) in the repository _
 
 ## Microphones
 To figure the best length and delay of the inversion filter of the microphones, we are using skript `Inversion_mic_parameter_plots`. This skript can be found in ........ . Here you can chose a number of different filter lengths and delays. Also you can set the sampling rate and a frequency range in between which we try to optimize our filter. We set `f_min` and `f_max` to be from 500 to 4000 Hz as this range is supposed to be most important for speech.
+What the skript does is to calculate an error, which describes the difference 
 
 
 
