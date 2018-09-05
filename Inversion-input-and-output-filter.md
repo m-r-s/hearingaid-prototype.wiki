@@ -27,7 +27,7 @@ For further information check the corresponding paper.
 
 
 # Implementation
-At first we present the implementation of the calculation of the inversion filter. Afterwords we show how we chose the filter parameters length and delay for best performance.
+At first we present the implementation of the calculation of the inversion filter. Afterwords we show why we chose a specific length and delay for best performance.
 
 You can find the implementation using GNU/Octave (or Matlab) in the repository _tools_. The function `kn_inversion` is well described and calculates along the given forumal the inversion filter `v_h` and `v_tot`, which is the convolution of `v_h` and `v_c`. In this function `v_c` is the to be inverted impuls response.
  To calculate `v_h` of the headphones we need the impulse responses of their mircophones and receivers. We measured them using an ear simulator and the exponential sweep method. 12 impulse responses of the microphones and 12 measurements for the receivers are uploaded in ............................... 
