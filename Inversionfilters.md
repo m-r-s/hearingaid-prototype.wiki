@@ -45,7 +45,9 @@ Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For t
 
 
 # Results
-BLA
+At first the measured impuls responses are illustrated. Afterwords plots for choosing filter length and delay are shown. All results for both microphones and receivers.
+
+## Impuls responses
 
 ## Microphones
 Skript ... deliver 3 different plots for different insights in the choice of filter parameters
