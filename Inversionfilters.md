@@ -2,9 +2,9 @@
 
 ***
 
-As already mentioned in [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration#input-level-calibration-with-a-level-metermeasurement-microphone) we are using inversion filters for calibration purposes. In this chapter, we want to show how we choose the inversion filters. After calibration is done these filters enable us to determine the sound pressure level (SPL) of the sound field. Furthermore, as the output inversion filter leads to an acoustic transparent device, we know the SPL at the eardrum, as there would not be a device in the ear canal. With this knowledge we can then measure the hearing threshold level and then all together calculate how much gain is needed making a certain sound audible.
+As already mentioned in [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration#input-level-calibration-with-a-level-metermeasurement-microphone) we are using inversion filters for calibration purposes. In this chapter, we want to show how we calculate them and why we choose a specific length and delay for them. After calibration is done these filters enable us to determine the sound pressure level (SPL) of the sound field. Furthermore, as the output inversion filter leads to an acoustic transparent device, we know the SPL at the eardrum, as there would not be a device in the ear canal. With this knowledge we can then measure the hearing threshold level and then all together calculate how much gain is needed making a certain sound audible.
 
-Here in the _Papertheory_ we summarize how the inversion filters are calculated. In the following we introduce the _Implementation_ of the theory along our uploaded skripts. Finally we demonstrate how we chose length and delay of the filters for best performance. _Results_ are illustrated and the filter of choice presented in the _Conclusion_. 
+In the _Papertheory_ we summarize how the inversion filters are calculated. In the following we introduce the _Implementation_ of the theory along our uploaded skripts. Finally we demonstrate how we choose length and delay of the filters for best performance. _Results_ are illustrated and the filter of choice presented in the _Conclusion_. 
 
 The inversion filters are the earliest used in Version 0.3 and since then integrated in the updated SD-card images. All skripts can be found in the repository.
 
@@ -45,12 +45,16 @@ Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For t
 
 
 # Results
+BLA
 
+## Microphones
+Skript ... deliver 3 different plots for different insights in the choice of filter parameters
 * Ergebnisse Diskussion Fehlerdiskussion
 
 
 # Conclusion
 * Mit welchen Daten Ergebnissen sind wir zu welcher Entscheidung gekommen
+* Diese Filterkoeffizienten finden sich auch in der config....
 
 
 
