@@ -27,7 +27,7 @@ For further information check the corresponding paper.
 
 
 # Implementation
-At first we present the implementation of the calculation of the inversion filter. Afterwords we show why we chose a specific length and delay for best performance.
+At first we present the implementation of the calculation of the inversion filter. Afterwords we show why we chose a specific length and delay for best performance using a `max_error_´-calculation.
 
 You can find the implementation using GNU/Octave (or Matlab) in the repository _tools_. The function `kn_inversion` is well described and calculates along the given forumal the inversion filter `v_h` and `v_tot`, which is the convolution of `v_h` and `v_c`. In this function `v_c` is the to be inverted impuls response.
  To calculate `v_h` of the headphones we need the impulse responses of their mircophones and receivers. We measured them using an ear simulator and the exponential sweep method. 12 impulse responses of the microphones and 12 measurements of the receivers are uploaded in the repository _inversionfilters_. 
@@ -35,10 +35,9 @@ You can find the implementation using GNU/Octave (or Matlab) in the repository _
 ## Microphones
 To figure the best length and delay of the inversion filter of the microphones, we are using skript `Inversion_mic_parameter_plots`. This skript can also be found in _inversionfilters_ . You can chose a number of different filter lengths and delays. Also you can set the sampling rate and a frequency range in between which we try to optimize our filter. We set `f_min` and `f_max` to be from 500 to 4000 Hz as this frequency range is supposed to be most important for speech.
 
-Lets see what the function `Calculation_inversion_mic` in the skript does (see also _inversionfilters_). First of all it loads the measured impuls responses. Here you can add other measured impuls responses for i.e. more individualized calculation. The measured impuls responses are then used to calculate a mean microphone impuls response. This mean impuls response will be set for the calculation of the inversion filter `v_h` in `kn_inversion`, so `v_h`is a mean inversion filter over all measured microphones. In `Calculation_inversion_mic` the calculation of `v_h` will be done for all values of length and delay. For every single impuls response we also calculate `v_tot` for further interests.
+Lets see what the function `Calculation_inversion_mic` in the skript does (see also _inversionfilters_). First of all it loads the measured impuls responses. Here you can add other measured impuls responses for i.e. more individualized calculation. The measured impuls responses are then used to calculate a mean microphone impuls response. This mean impuls response will be set for the calculation of the inversion filter `v_h` in `kn_inversion`, so `v_h`is a mean inversion filter for all measured microphones. In `Calculation_inversion_mic` the calculation of `v_h` will be done for all values of filter length and delay. 
 
-Beside `v_h`  
-
+Beside `v_h`  we are calculating `max_error_mic`. For the microphones we wish to have a flat frequency response in the mentioned frequency range, so that all frequencies are equally represented. This can be achieved by using the calculated inversion filter `v_h`. The effect of `v_h` to a specific microphone impuls response is given with `v_tot`. To see if `v_tot` is of flat frequency response we fourier transform `v_tot` and calculate the energy value, namely `y_energy`. As `y_energy` is not perfectly flat, we choose the mean value of it to be the flat reference. In the end we define 'max_error_mic' to be the relation between the maximum of 'y_energy' and its flat reference.
 
 
 
