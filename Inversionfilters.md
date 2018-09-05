@@ -39,6 +39,8 @@ Lets see what the function `Calculation_inversion_mic` in the skript does (see a
 
 Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For the microphones we desire a flat frequency response in the mentioned frequency range, so that all frequencies are equally represented. This can be achieved by using the calculated inversion filter `v_h`. The effect of `v_h` to every single microphone impuls response is given with `v_tot`. To see if `v_tot` is of flat frequency response we fourier transform `v_tot` and calculate the energy, namely `y_energy`. As `y_energy` is not perfectly flat, we choose the mean value of it to be the flat reference. In the end we define `max_error_mic` to be the relation between the maximum of 'y_energy' and the value of its flat reference.
 
+## Receivers
+
 
 
 
@@ -50,6 +52,8 @@ At first the measured impuls responses are illustrated. Afterwords plots for cho
 ## Impuls responses
 
 ## Microphones
+
+## Receivers
 Skript ... deliver 3 different plots for different insights in the choice of filter parameters
 * Ergebnisse Diskussion Fehlerdiskussion
 
