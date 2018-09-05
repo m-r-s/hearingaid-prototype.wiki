@@ -33,22 +33,9 @@ You can find the implementation using GNU/Octave (or Matlab) in the repository _
  To calculate `v_h` of the headphones we need the impulse responses of their mircophones and receivers. We measured them using an ear simulator and the exponential sweep method. 12 impulse responses of the microphones and 12 measurements for the receivers are uploaded in ............................... 
 
 ## Microphones
+To figure the best length and delay of the inversion filter of the microphones, we are using skript `Inversion_mic_parameter_plots`. This skript can be found in ........ . Here you can chose a number of different filter lengths and delays. Also you can set the sampling rate and a frequency range in between which we try to optimize our filter. We set `f_min` and `f_max` to be from 500 to 4000 Hz as this range is supposed to be most important for speech.
 
 
-
-
-
-
-
-
-
-
-
-
-
-In _...\Microphones_ you can find the GNU/Octave (or Matlab) skript `Inversion_Mic_Parameter`. Here you can choose the filter length, the delay of the the filter and the sampling rate.
-
-This skript's default setting is a calculatioon of various lengths and delays, which gives you the opportunity to figure the best filter parameters. Therefor we are also using `f_min` and `f_max` from 500 to 4000 Hz as a frequency range, which is supposed to be most important for speech.
 
 
 
