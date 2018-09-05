@@ -20,21 +20,39 @@ It can be shown that the cost function minimizes as follows:
  
  _h = [C^T * C + Beta * B^T * B]^-1 * C^T * a_m_
 
-Here _C_ ist the convolution matrix of _c(n)_, which is the Electro-acoustic transfer function (see figure 1 in [1]). _C^T_ is the transpose of _C_. _B_ is similar to _C_ the convolution matrix of _b(n)_. Together _C^T * C_ and _B^T * B_ are square symmetric _N-by-N_ matrices, where _N_ is the length of _h_. The target function _a(n)_ is delayed by _m_ samples and accordingly called _a_m_. [1]
+Here _C_ ist the convolution matrix of _c(n)_, which is the Electro-acoustic transfer function (see figure 1 in [1]). _C^T_ is the transpose of _C_. _B_ is similar to _C_ the convolution matrix of _b(n)_, the regularization filter . Together _C^T * C_ and _B^T * B_ are square symmetric _N-by-N_ matrices, where _N_ is the length of _h_. _Beta_ is a positiv real number and works as a regularization parameter, who assigns weight to the effort term of the cost function. The target function _a(n)_ is delayed by _m_ samples and accordingly called _a_m_. [1]
 
 For further information check the corresponding paper.
 
 
 
 # Implementation
+Here we present the implementation of the calculation of the inversion filter using the given formula. Afterwords we show how we chose the filter parameters length and delay for best performance.
 
- At first we demonstrate how we determine _h_ for the microphones of the headphones, afterwords we consider the receivers. Using the given formula we need the impulse response of the mircophones and receivers. They were measured using an ear simulator and the exponential sweep method. 12 impulse responses of the microphones and 12 measurements for the receivers can be found in the repository. 
+You can find the implementation using GNU/Octave (or Matlab) in the repository _tools_. The function `kn_inversion` is well described and calculates the inversion filter `v_h` and `v_tot`, which is the convolution of `v_h` and `v_c`. In this function `v_c` is the to be inverted impuls response.
+ To calculate `v_h` for our headphones we need the impulse responses of their mircophones and receivers. We measured them using an ear simulator and the exponential sweep method. 12 impulse responses of the microphones and 12 measurements for the receivers are uploaded in the repository folder _Inversion input and output filter_. 
+
+In the following description of the skripts the inversion filter _h_ will be called `v_h`.
 
 ## Microphones
-In the repository folder _Inversion input and output filter/Microphones_ you can finde the m-file `Inversion_Mic_Parameter`
 
-* gemessene Impulsantworten finden sich im repository
-* Impelentierung (with translation in repository and Octave suit)
+
+
+
+
+
+
+
+
+
+
+
+
+In _...\Microphones_ you can find the GNU/Octave (or Matlab) skript `Inversion_Mic_Parameter`. Here you can choose the filter length, the delay of the the filter and the sampling rate.
+
+This skript's default setting is a calculatioon of various lengths and delays, which gives you the opportunity to figure the best filter parameters. Therefor we are also using `f_min` and `f_max` from 500 to 4000 Hz as a frequency range, which is supposed to be most important for speech.
+
+
 
 # Results
 
