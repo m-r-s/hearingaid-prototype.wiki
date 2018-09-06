@@ -55,7 +55,14 @@ Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For t
 At first the measured impuls responses are illustrated. Afterwords plots for choosing filter length and delay are shown. All results for both microphones and receivers.
 
 ## Impuls responses
-![Image](https://cloudstorage.elearning.uni-oldenburg.de/s/pssJg7k5XQEy3d9)
+The following figure shows the impuls responses of 10 different microphone impuls responses. The measurment was done to a time where the microphones were not good calibrated. This explains, why the amplitude of the impuls responses is different. Still between the relevant range from 500 to 4000 Hz the measurements show similar behaviour.
+On this basis we assert that the mean of these impuls responses `v_irsens_mean` is a good representation of any [Roland CS-10EM Binaural Microphones'](http://my.roland.com/products/cs-10em/) impuls response. That is why our inversion filters are supposed to work decent on every Roland CS-10EM Binaural Microphone.
+
+On the other hand the usage of `v_irsens_mean` can cause errors as the calculated inversion filter is not indivualized for a specific microphone. But using the skripts you can calculate individualized inversion filters, if you measure the microphone impuls responses of your setup. 
+
+
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/pssJg7k5XQEy3d9/preview" width="600">
+
 ## Microphones
 
 ## Receivers
