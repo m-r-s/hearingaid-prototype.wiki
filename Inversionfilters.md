@@ -61,7 +61,10 @@ On this basis we assert that the mean of these impuls responses `v_irsens_mean` 
 On the other hand the usage of `v_irsens_mean` can cause errors as the calculated inversion filter is not indivualized for a specific microphone. But using the skripts you can calculate individualized inversion filters, if you measure the microphone impuls responses of your setup. 
 
 
-<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/pssJg7k5XQEy3d9/preview" width="600">
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/fqL9wBc8ZHYs6A7/preview" width="600">
+
+
+
 
 ## Microphones
 
