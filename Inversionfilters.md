@@ -35,7 +35,7 @@ In the beginning we present the implementationf of the calculation of the invers
 You can find the implementation using GNU/Octave (or Matlab) in the repository _tools_. The function `kn_inversion` is well described and calculates along the given forumal the inversion filter `v_h` and `v_tot`, which is the convolution of `v_h` and `v_c`. In this function `v_c` is the to be inverted impuls response.
  To calculate `v_h` of the headphones we need the impulse responses of their mircophones and receivers. We measured them using an ear simulator and the exponential sweep method. 12 impulse responses of the microphones and 12 measurements of the receivers are uploaded in the repository _inversionfilters_. 
 
-For the following skripts you will also need `auditory_distance`, `average_imp`, `average_resp`, `fftR` and `ifftR`. They are all described in their skripts. Make sure that you are using them all in the same folder. You can find them in _tools_.
+To run the following skripts you will also need `auditory_distance`, `average_imp`, `average_resp`, `fftR` and `ifftR`, which you can find in _tools_. Make sure that you are using them all in the same folder.
 
 ## Microphones
 To figure the best length and delay of the inversion filter of the microphones, we are using skript `Inversion_mic_parameter_plots`. This skript can also be found in _inversionfilters_ . You can chose a number of different filter lengths and delays. Also you can set the sampling rate and a frequency range in between which we try to optimize our filter. We set `f_min` and `f_max` to be from 500 to 4000 Hz as this frequency range is supposed to be most important for speech.
