@@ -8,7 +8,10 @@ Corresponding author: [Florian Denk](mailto:florian.denk@uni-oldenburg.de)
 # Stereo-preamp for 2-Pin electret condenser microphones
 The device is optimized for the Roland CS-10EM Binaural Microphones/Earphones, however it can be operated with any two-pin electret microphone that is functional with 9V supply voltage.
 
-The amplifiers are modified from a [complete kit available at ELV.](http://www.elv.de/smd-mikrofonvorverstaerker-komplettbausatz.html)
+The amplifiers are modified from a [complete kit available at ELV](http://www.elv.de/smd-mikrofonvorverstaerker-komplettbausatz.html) as shown in the Figure below ((C) ELV, published with kind permission based on https://www.elv.de/controller.aspx?cid=726&detail=33818)
+
+![Pre-amplifier circuit](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/images/pre-amplifier-circuit.png)
+
 We recommend to replace the delivered IC by a Texas Instruments OPA 2134, which has the same layout but provides superior noise levels and THD.
 The gain of the 2-stage amplifier can be adjusted by the resistor R11.
 
@@ -18,7 +21,6 @@ The gain is computed by G = (1+R6/R5) * R11/R10 = 11 * R11/1kΩ
 | ------------- | ----- | ----- | ----- | ----- | ----- |
 | R11 / kΩ      | 0.901 | 1.617 | 2.875 | 5.112 | 9.091 |
 
-<!--- ![Pre-amplifier circuit](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/images/pre-amplifier-circuit.png) --->
 
 ## Assembly
 * See the supplied manual. For correct configuration, the bridges BR1 should be closed and BR2 left open.
