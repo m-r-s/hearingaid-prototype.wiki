@@ -32,7 +32,7 @@ For further information check the corresponding paper.
 # Implementation
 In the beginning we present the implementationf of the calculation of the inversion filter. Afterwords we show how we determine a length and delay for first the microphones and second the receivers using a `max_error_`-calculation for best performance.
 
-You can find the implementation using GNU/Octave (or Matlab) in the repository _tools_. The function `kn_inversion` is well described and calculates along the given forumal the inversion filter `v_h` and `v_tot`, which is the convolution of `v_h` and `v_c`. In this function `v_c` is the to be inverted impuls response.
+You can find the implementation using GNU/Octave (or Matlab) in the repository _tools_. The function `kn_inversion` is well described and calculates along the given forumal the inversion filter `v_h` and `v_tot`, which is the convolution of `v_h` and `v_c`. In this function `v_c` is the to be inverted impulse response.
  To calculate `v_h` of the headphones we need the impulse responses of their mircophones and receivers. We measured them using an ear simulator and the exponential sweep method. 12 impulse responses of the microphones and 12 measurements of the receivers are uploaded in the repository _inversionfilters_. 
 
 To run the following skripts you will also need `auditory_distance`, `average_imp`, `average_resp`, `fftR` and `ifftR`, which you can find in _tools_. Make sure that you are using them all in the same folder.
@@ -40,9 +40,9 @@ To run the following skripts you will also need `auditory_distance`, `average_im
 ## Microphones
 To figure the best length and delay of the inversion filter of the microphones, we are using skript `Inversion_mic_parameter_plots`. This skript can also be found in _inversionfilters_ . You can chose a number of different filter lengths and delays. Also you can set the sampling rate and a frequency range in between which we try to optimize our filter. We set `f_min` and `f_max` to be from 500 to 4000 Hz as this frequency range is supposed to be most important for speech.
 
-Lets see what the function `Calculation_inversion_mic` in the skript does (see also _inversionfilters_). First of all it loads the measured impuls responses. Here you can add other measured impuls responses i.e. for more individualized calculation. The measured impuls responses are then used to calculate a mean microphone impuls response. This mean impuls response will be set for the calculation of the inversion filter `v_h` in `kn_inversion`, so `v_h`is a mean inversion filter for all measured microphones. In `Calculation_inversion_mic` the calculation of `v_h` will be done for all values of filter length and delay. 
+Lets see what the function `Calculation_inversion_mic` in the skript does (see also _inversionfilters_). First of all it loads the measured impulse responses. Here you can add other measured impulse responses i.e. for more individualized calculation. The measured impulse responses are then used to calculate a mean microphone impulse response. This mean impulse response will be set for the calculation of the inversion filter `v_h` in `kn_inversion`, so `v_h`is a mean inversion filter for all measured microphones. In `Calculation_inversion_mic` the calculation of `v_h` will be done for all values of filter length and delay. 
 
-Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For the microphones we desire a flat frequency response in the mentioned frequency range, so that all frequencies are equally represented. This can be achieved by using the calculated inversion filter `v_h`. The effect of `v_h` to every single microphone impuls response is given with `v_tot`. To see if `v_tot` is of flat frequency response we fourier transform `v_tot` and calculate the energy, namely `y_energy`. As `y_energy` is not perfectly flat, we choose the mean value of it to be the flat reference. In the end we define `max_error_mic` to be the relation between the maximum of 'y_energy' and the value of its flat reference.
+Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For the microphones we desire a flat frequency response in the mentioned frequency range, so that all frequencies are equally represented. This can be achieved by using the calculated inversion filter `v_h`. The effect of `v_h` to every single microphone impulse response is given with `v_tot`. To see if `v_tot` is of flat frequency response we fourier transform `v_tot` and calculate the energy, namely `y_energy`. As `y_energy` is not perfectly flat, we choose the mean value of it to be the flat reference. In the end we define `max_error_mic` to be the relation between the maximum of 'y_energy' and the value of its flat reference.
 
 ## Receivers
 
@@ -52,13 +52,13 @@ Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For t
 
 
 # Results and Discussion
-At first the measured impuls responses are illustrated. Afterwords plots for choosing filter length and delay are shown. All results for both microphones and receivers will be discussed.
+At first the measured impulse responses are illustrated. Afterwords plots for choosing filter length and delay are shown. All results for both microphones and receivers will be discussed.
 
-## Impuls responses
-The following figure shows the impuls responses of 10 different microphones. The measurment was done to a time where the microphones were not precisely calibrated. This explains, why the amplitude of the impuls responses is different. Still between the relevant range from 500 to 4000 Hz the measurements show similar behaviour.
-On this basis we assert that the mean of these impuls responses `v_irsens_mean` is a good representation of any [Roland CS-10EM Binaural Microphone's](http://my.roland.com/products/cs-10em/) impuls response. That is why our therewith calculated inversion filters are supposed to work decent on every Roland CS-10EM Binaural Microphone.
+## Impulse responses
+The following figure shows the impulse responses of 10 different microphones. The measurment was done to a time where the microphones were not precisely calibrated. This explains, why the amplitude of the impulse responses is different. Still between the relevant range from 500 to 4000 Hz the measurements show similar behaviour.
+On this basis we assert that the mean of these impulse responses `v_irsens_mean` is a good representation of any [Roland CS-10EM Binaural Microphone's](http://my.roland.com/products/cs-10em/) impulse response. That is why our therewith calculated inversion filters are supposed to work decent on every Roland CS-10EM Binaural Microphone.
 
-On the other hand the usage of `v_irsens_mean` can cause errors as the calculated inversion filter is not indivualized for a specific microphone. But using the skripts you can calculate individualized inversion filters, if you measure the microphone impuls responses of your setup. 
+On the other hand the usage of `v_irsens_mean` can cause errors as the calculated inversion filter is not indivualized for a specific microphone. But using the skripts you can calculate individualized inversion filters, if you measure the microphone impulse responses of your setup. 
 
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/fqL9wBc8ZHYs6A7/preview" width="600">
