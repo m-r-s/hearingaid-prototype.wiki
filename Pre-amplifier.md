@@ -9,8 +9,7 @@ Corresponding author: [Florian Denk](mailto:florian.denk@uni-oldenburg.de)
 The device is optimized for the Roland CS-10EM Binaural Microphones/Earphones, however it can be operated with any two-pin electret microphone that is functional with 9V supply voltage.
 
 The amplifiers are modified from a [complete kit available at ELV](http://www.elv.de/smd-mikrofonvorverstaerker-komplettbausatz.html) as shown in the Figure below ((C) ELV, published with kind permission based on https://www.elv.de/controller.aspx?cid=726&detail=33818)
-
-![Pre-amplifier circuit](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/images/pre-amplifier-circuit.png)
+![](https://raw.githubusercontent.com/m-r-s/hearingaid-prototype/master/images/pre-amplifier-circuit.png)
 
 We recommend to replace the delivered IC by a Texas Instruments OPA 2134, which has the same layout but provides superior noise levels and THD.
 The gain of the 2-stage amplifier can be adjusted by the resistor R11.
