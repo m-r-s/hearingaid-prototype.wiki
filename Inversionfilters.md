@@ -55,7 +55,9 @@ Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For t
 At first the measured frequency responses are illustrated. Afterwords plots for choosing filter length and delay are shown. All results for both microphones and receivers will be discussed.
 
 ## Impulse responses
-The following figure shows the frequency responses of 10 different microphones. The measurment was done to a time where the microphones were not precisely calibrated. This explains, why the amplitude of the frequency responses is different. Still between the relevant range from 500 to 4000 Hz the measurements show similar behaviour.
+The following figure shows the frequency responses of 10 different microphones. The amplitude of the frequency responses is not the same for each microphone, but between the relevant range from 500 to 4000 Hz they show similar behaviour. The spectral shape of the frequency responses is very similar to each other and the microphones 
+
+
 On this basis we assert that the mean of these frequency responses `v_irsens_mean` is a good representation of any [Roland CS-10EM Binaural Microphone's](http://my.roland.com/products/cs-10em/) frequency response. That is why our therewith calculated inversion filters are supposed to work decent on every Roland CS-10EM Binaural Microphone.
 
 On the other hand the usage of `v_irsens_mean` can cause errors as the calculated inversion filter is not indivualized for a specific microphone. But using the skripts you can calculate individualized inversion filters, if you measure the microphone frequency responses of your setup. 
