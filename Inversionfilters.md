@@ -61,6 +61,9 @@ Increasing accuracy with i.e. microphone individualized inversion filter calcula
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/fqL9wBc8ZHYs6A7/preview" width="600">
 
+The second figure shows the frequency responses of ... receivers. For low frequencies there are big difference between the measurements. They are caused because the headphones were differently good linked to the ear canal. But for the relevant frequency range the different receivers show similar behavior so that we can use the same arguments for the usage of an mean frequency response as for the microphones.
+
+
 
 
 
