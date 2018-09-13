@@ -63,9 +63,7 @@ There is no consensus on how to derive the best individual amplification scheme,
 Many so called prescription rules exist which take as an input the individual hearing thresholds at different frequencies and output a gain table.
 Two of these rules where named earlier: "Linear40" and "Plack2004".
 Since version 0.9 of the SD-card image, the prototype can be used to measure the individual hearing thresholds and derive a gain table with a toy prescription rule.
-
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/peMd6ZQdH8BTjB6/preview">
-
 Therefore, press the LT (Individualization) button.
 The device will read out the [possible options](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/userinterface.m#L93): "Individualization menu: A) Fitting, X) Reset, Y) Test sound, B) Return".
 Button A will start the measurement of the individual hearing thresholds at four frequencies (500, 1000, 2000, 4000 Hz) for both ears.
@@ -74,9 +72,7 @@ Pressing the A button means "I heard a sweep" and pressing the X button means "I
 Once the process is finished, which might take 10 to 15 minutes depending on your speed, an initial gain table is created with the toy prescription rule explained in the following.
 You may skip each measurement with the B button.
 In this case, however, the gain table generation will fail.
-
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/SL4LMixmgQi2qYy/preview">
-
 If the hearing thresholds were successfully measured they can be read out pressing the A (Fitting) button in the individualization menu (since version 1.0 of the SD-card image).
 To re-measure the hearing thresholds, reset them first pressing the X (Reset) button in the individualization menu.
 
