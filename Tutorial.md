@@ -64,7 +64,7 @@ Many so called prescription rules exist which take as an input the individual he
 Two of these rules where named earlier: "Linear40" and "Plack2004".
 Since version 0.9 of the SD-card image, the prototype can be used to measure the individual hearing thresholds and derive a gain table with a toy prescription rule.
 
-<img src="https://cs.uol.de/s/HD5KqsGCPeHKHCj" width="600">
+<img src="https://cs.uol.de/apps/files/?dir=/hap_github&fileid=430341448#" width="600">
 
 Therefore, press the LT (Individualization) button.
 The device will read out the [possible options](https://github.com/m-r-s/hearingaid-prototype/blob/0.9/tools/userinterface.m#L93): "Individualization menu: A) Fitting, X) Reset, Y) Test sound, B) Return".
