@@ -75,6 +75,8 @@ Once the process is finished, which might take 10 to 15 minutes depending on you
 You may skip each measurement with the B button.
 In this case, however, the gain table generation will fail.
 
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/SL4LMixmgQi2qYy/preview">
+
 If the hearing thresholds were successfully measured they can be read out pressing the A (Fitting) button in the individualization menu (since version 1.0 of the SD-card image).
 To re-measure the hearing thresholds, reset them first pressing the X (Reset) button in the individualization menu.
 
