@@ -46,6 +46,8 @@ Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For t
 
 ## Receivers
 
+To figure the best length and delay for the receivers' inversion filter, we are using skript `Inversion_receivers_paramters_plots`. The skript can be found in _inversionfilters_.
+
 
 
 
