@@ -82,7 +82,7 @@ We also want to show, that the worst impulse response can be inverted appropriat
 
 We also considered the mean + 2*Std in the thrid figure, where Std is the standard deviation. Here we get little `max_error` for `N=16` and `D=3`. Longer filters also perform good again.
 
-What the three figures tell us is, that we do not need long filters for good inversion. As we have to consider latency for the hearing aid prototyp we want to have short filters. Also the differences between the different delays are very small for `N=8`. That is why we choose `N=8` and `D`=3` to be the best inversion filter parameters for the microphones of the hearing aid prototype.
+What the three figures tell us is, that there are various parameter combinations that work good. We do not necessarily need long filters for good inversion. This is nice to know, as we have to consider latency for the hearing aid prototype. We choose a short filter with `N=8`. The differences between the different delays for this filter length are very small. In the end the best inversion filter parameters for the microphones of our hearing aid prototype are  `N=8` and `D`=3`.
 
 
 
