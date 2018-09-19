@@ -72,17 +72,17 @@ The skript `Inversion_mic_parameter_plots` gives you three plots as shown below.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/FJM5z8K9apRtRaG/preview" width="550">
 
-The first figure uses the mean value of all `max_error_mic`. If we consider just this mean value, filter parameters of length `N=8` and Delay `D=3` would be a good choice. Filters with morge length do perform similar.
+The first figure uses the mean value of all `max_error_mic`. What the figure does is, it shows that there are parameter combinations performing good and others performing not so good. If we consider just this mean value, filter parameters of length `N=8` and Delay `D=3` would be a good choice. Filters with morge length do perform similar.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/JicwoqRTfeb69Tc/preview" width="550">
 
-We also want to show, that the worst impulse response can be inverted appropriate. In the second figure we show the maxiumum of all `max_error_mic` for the given lengths and delays. Here the smallest error for the maximum of all impulse responses appears at `N=8` and `D=3`. 
+Let us see, how the different parameter combinations work to the worst impulse response. In the second figure we show the maxiumum of all `max_error_mic`. Here the smallest error for the maximum of all impulse responses appears at `N=8` and `D=3`. 
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/Tggj3QNGKykqboK/preview" width="550">
 
 We also considered the mean + 2*Std in the thrid figure, where Std is the standard deviation. Here we get little `max_error` for `N=16` and `D=3`. Longer filters also perform good again.
 
-What the three figures tell us is, that there are various parameter combinations that work good. We do not necessarily need long filters for good inversion. This is nice to know, as we have to consider latency for the hearing aid prototype. We choose a short filter with `N=8`. The differences between the different delays for this filter length are very small. In the end the best inversion filter parameters for the microphones of our hearing aid prototype are  `N=8` and `D`=3`.
+What the three figures tell us is, that there are various parameter combinations that work good. We do not necessarily need long filters for good inversion. This is nice to know, as we want to reduce latency due to calculation time for the hearing aid prototype. We choose a short filter with `N=8`. The differences between the most delays for this filter length are very small. In the end the best inversion filter parameters for the microphones of our hearing aid prototype are  `N=8` and `D`=3`. The values `v_h` can be found in the conclusion.
 
 
 
