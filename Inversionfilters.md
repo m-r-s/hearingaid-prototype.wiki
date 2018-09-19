@@ -72,7 +72,7 @@ The skript `Inversion_mic_parameter_plots` gives you three plots as shown below.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/FJM5z8K9apRtRaG/preview" width="550">
 
-The first figure uses the mean value of all `max_error_mic`. If we consider just this mean value, filter parameters of length `N=8` and Delay `D=3` would be a good choice. Also `N=8`, `D=10` or `N=16`, `D=4` are of little `max_error`.
+The first figure uses the mean value of all `max_error_mic`. If we consider just this mean value, filter parameters of length `N=8` and Delay `D=3` would be a good choice. Filters with morge length do perform similar.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/JicwoqRTfeb69Tc/preview" width="550">
 
@@ -80,11 +80,12 @@ We also want to show, that the worst impulse response can be inverted appropriat
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/Tggj3QNGKykqboK/preview" width="550">
 
-We also considered the mean + 2*Std in the thrid figure, where Std is the standard deviation. Here we get little `max_error` for `N=16` and `D=3`, but also again  `N=8` and `D=3`/ `D=10`.
+We also considered the mean + 2*Std in the thrid figure, where Std is the standard deviation. Here we get little `max_error` for `N=16` and `D=3`. Longer filters also perform good again.
 
-We havent considered longer N because of calculation time and therefor frequency purposes. 
+What the three figures tell us is, that we do not need long filters with long delay for good inversion. As we have to consider latency for the hearing aid prototyp we want to have short filters. That is why we choose `N=8` and `D=3` to be the best filter parameters for our purpose.
 
-Even thoug  D=10 is better we chose to be best combination, as it is the fastest to calculate, so we can decrease latency. But we can see that longer filters are not werth it.
+
+
 
 
 
