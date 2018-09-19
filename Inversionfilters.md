@@ -76,7 +76,7 @@ The first figure uses the mean value of all `max_error_mic`. If we consider just
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/JicwoqRTfeb69Tc/preview" width="550">
 
-We also want to show, that the worst impulse response can be inverted appropriate. In the second figure we show the maxiumum of all `max_error_mic` for the given lengths and delays.
+We also want to show, that the worst impulse response can be inverted appropriate. In the second figure we show the maxiumum of all `max_error_mic` for the given lengths and delays. Here the smallest error for the maximum of all impulse responses appears at `N=8` and `D=10`. Also `N=8` and `D=3` is a good choice.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/fnGoQZH4fKKDCqr/preview" width="550">
 
