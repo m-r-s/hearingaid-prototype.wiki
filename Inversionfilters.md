@@ -76,9 +76,16 @@ The first figure uses the mean value of all `max_error_mic`. If we consider just
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/JicwoqRTfeb69Tc/preview" width="550">
 
-We also want to show, that the worst impulse response can be inverted appropriate. In the second figure we show the maxiumum of all `max_error_mic` for the given lengths and delays. Here the smallest error for the maximum of all impulse responses appears at `N=8` and `D=10`. Also `N=8` and `D=3` is a good choice.
+We also want to show, that the worst impulse response can be inverted appropriate. In the second figure we show the maxiumum of all `max_error_mic` for the given lengths and delays. Here the smallest error for the maximum of all impulse responses appears at `N=8` and `D=10`. Also `N=8` and `D=3` is again a good choice.
 
-<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/fnGoQZH4fKKDCqr/preview" width="550">
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/Tggj3QNGKykqboK/preview" width="550">
+
+We also considered the mean + 2*Std in the thrid figure, where Std is the standard deviation. Here we get little `max_error` for `N=16` and `D=3`, but also again  `N=8` and `D=3`/ `D=10`.
+
+We havent considered longer N because of calculation time and therefor frequency purposes. 
+
+Even thoug  D=10 is better we chose to be best combination, as it is the fastest to calculate, so we can decrease latency. But we can see that longer filters are not werth it.
+
 
 
 
