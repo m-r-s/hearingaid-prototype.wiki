@@ -72,9 +72,11 @@ The skript `Inversion_mic_parameter_plots` gives you three plots as shown below.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/FJM5z8K9apRtRaG/preview" width="550">
 
-The first figure uses the mean value of all `max_error_mic`. If we consider just this mean value, filter parameters of length `N=8` and Delay `D=3` would be a good choice. Also `N=8`, `D=10` or `N=16`, `D=4` would be of good performance.
+The first figure uses the mean value of all `max_error_mic`. If we consider just this mean value, filter parameters of length `N=8` and Delay `D=3` would be a good choice. Also `N=8`, `D=10` or `N=16`, `D=4` are of little `max_error`.
 
-<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/sjjzs3bXE3HJDET/preview" width="550">
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/JicwoqRTfeb69Tc/preview" width="550">
+
+We also want to show, that the worst impulse response can be inverted appropriate. In the second figure we show the maxiumum of all `max_error_mic` for the given lengths and delays.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/fnGoQZH4fKKDCqr/preview" width="550">
 
