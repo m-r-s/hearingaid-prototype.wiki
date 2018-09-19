@@ -76,13 +76,15 @@ The first figure uses the mean value of all `max_error_mic`. If we consider just
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/JicwoqRTfeb69Tc/preview" width="550">
 
-We also want to show, that the worst impulse response can be inverted appropriate. In the second figure we show the maxiumum of all `max_error_mic` for the given lengths and delays. Here the smallest error for the maximum of all impulse responses appears at `N=8` and `D=10`. Also `N=8` and `D=3` is again a good choice.
+We also want to show, that the worst impulse response can be inverted appropriate. In the second figure we show the maxiumum of all `max_error_mic` for the given lengths and delays. Here the smallest error for the maximum of all impulse responses appears at `N=8` and `D=3`. 
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/Tggj3QNGKykqboK/preview" width="550">
 
 We also considered the mean + 2*Std in the thrid figure, where Std is the standard deviation. Here we get little `max_error` for `N=16` and `D=3`. Longer filters also perform good again.
 
-What the three figures tell us is, that we do not need long filters with long delay for good inversion. As we have to consider latency for the hearing aid prototyp we want to have short filters. That is why we choose `N=8` and `D=3` to be the best filter parameters for our purpose.
+What the three figures tell us is, that we do not need long filters for good inversion. As we have to consider latency for the hearing aid prototyp we want to have short filters. Also the differences between the different delays are very small for `N=8`. That is why we choose `N=8` and `D`=3` to be the best inversion filter parameters for the microphones of the hearing aid prototype.
+
+
 
 
 
