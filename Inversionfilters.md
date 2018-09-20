@@ -46,13 +46,13 @@ Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For t
 
 ## Receivers
 
-To figure the best length and delay for the receivers' inversion filter, we are using skript `Inversion_receivers_paramters_plots`. The skript can be found in the repository _inversionfilters_. The skript does bascially the same as `Inversion_mic_parameter_plots` for the microphones does (see _Implementation/Microphones_). You can set filter lengths, delays and frequency range. Also you can set `N_fft` an `mu`.
+To figure the best length and delay for the receivers' inversion filter, we are using the skript `Inversion_receivers_paramters_plots` (_see inversionfilers_). Basically this skript does the same as `Inversion_mic_parameter_plots` for the microphones does. You can set filter lengths, delays and frequency range. Also you can set `N_fft` and `mu`.
 
 The calculation of the inversion filters is done in `Calculation_inversion_receiver` (see also _inversionfilters_). At first the measured impulse responses are loaded. Here you can use your own measurements again.
 
 TRCF
 
-To calculate the inversion filter we define again a mean receiver impulse response, which is in the frequency domain given with `vf_HpTF`.
+To calculate the inversion filter we define again a mean receiver impulse response, which is in the frequency domain given with `vf_HpTF`. As the receiver is working in the ear canal we do not desire a flat frequency response for the receiver. 
 
 
 
