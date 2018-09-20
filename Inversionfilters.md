@@ -46,7 +46,7 @@ Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For t
 
 ## Receivers
 
-To figure the best length and delay for the receivers' inversion filter, we are using the skript `Inversion_receivers_paramters_plots` (see _inversionfilters_). Basically this skript does the same as `Inversion_mic_parameter_plots` for the microphones does. You can set filter lengths, delays and frequency range. Also you can set `N_fft` and `mu`, which defines the length of the fast fourier transform and the regularization parameter.
+To figure the best length and delay for the receivers' inversion filter, we are using the skript `Inversion_receivers_paramters_plots` (see _inversionfilters_). Basically this skript does the same as `Inversion_mic_parameter_plots` for the microphones does. You can set different filter lengths, delays and frequency range. Also you can set `N_fft` and `mu`, which defines the length of the fast fourier transform and the regularization parameter.
 
 The calculation of the inversion filter is done in `Calculation_inversion_receiver` (see also _inversionfilters_). Here is the major difference to the calculation of the inversion filter of the microphones. For the receiver we do not want to have a flat frequency response at the eardrum. We desire the receiver's frequency response at the eardrum to be similar to the frequency response of an open ear canal. The open ear frequency response at the eardrum is called Target Response Correction function (TRCF), which we have measured (see _inversionfilters/impulse_responses/HRIR\__). 
 
@@ -104,19 +104,20 @@ What the three figures tell us is, that there are various parameter combinations
 
 
 ## Receivers
-Skript ... deliver 3 different plots for different insights in the choice of filter parameters
-* Ergebnisse Diskussion Fehlerdiskussion
+`Inversion_receivers_parameters_plots` gives you two different figures. Both show results for different values of regularization parameter `mu`.
+
 
 
 # Conclusion
 * Mit welchen Daten Ergebnissen sind wir zu welcher Entscheidung gekommen
 * Diese Filterkoeffizienten finden sich auch in der config....
 * Mit eigenen Messungen der Impulsantworten von z.B. anderen Headphones können hiermit auch eigene Inversionsfilter berechnet werden
+* Ergebnisse Diskussion Fehlerdiskussion
 
 
 
 
-You can find them in tools
+
 
 
 
