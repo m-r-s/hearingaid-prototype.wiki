@@ -38,7 +38,7 @@ You can find the implementation in the repository _tools_. Using GNU/Octave (or 
 To run the following skripts you will also need `auditory_distance`, `average_imp`, `average_resp`, `fftR` and `ifftR`, which you can find in _tools_. Make sure that you are using them all in the same folder.
 
 ## Microphones
-To figure the best length and delay of the inversion filter of the microphones, we are using skript `Inversion_mic_parameter_plots`. This skript can also be found in _inversionfilters_ . You can chose a number of different filter lengths and delays. Also you can set the sampling rate and a frequency range in between which we try to optimize our filter. We set `f_min` and `f_max` to be from 500 to 4000 Hz as this frequency range is supposed to be most important for speech.
+To figure the best length and delay of the microphones' inversion filter, we are using skript `Inversion_mic_parameter_plots`. This skript can also be found in _inversionfilters_ . You can chose a number of different filter lengths and delays. Also you can set the sampling rate and a frequency range in between which we try to optimize our filter. We set `f_min` and `f_max` to be from 500 to 4000 Hz as this frequency range is supposed to be most important for speech.
 
 Lets see what the function `Calculation_inversion_mic` in the skript does (see also _inversionfilters_). First of all it loads the measured impulse responses. Here you can add other measured impulse responses i.e. for more individualized calculation. The measured impulse responses are then used to calculate a mean microphone impulse response. This mean impulse response will be set for the calculation of the inversion filter `v_h` in `kn_inversion`, so `v_h` is a mean inversion filter for all measured microphones. In `Calculation_inversion_mic` the calculation of `v_h` will be done for all values of filter's length and delay. 
 
@@ -46,7 +46,11 @@ Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For t
 
 ## Receivers
 
-To figure the best length and delay for the receivers' inversion filter, we are using skript `Inversion_receivers_paramters_plots`. The skript can be found in _inversionfilters_.
+To figure the best length and delay for the receivers' inversion filter, we are using skript `Inversion_receivers_paramters_plots`. The skript can be found in the repository _inversionfilters_. The skript does bascially the same as `Inversion_mic_parameter_plots` for the microphones does (see _Implementation/Microphones_). You can set filter lengths, delays and frequency range. Also you can set values for `mu` and `N_fft`.   
+
+The actual filter calculation takes again place in a different skript `Calculation_inversion_receiver`, which you can also find in _inversionfilters_. At first the measured impulse responses are loaded. Here you can use your own measurements again
+
+
 
 
 
