@@ -63,7 +63,7 @@ Max_error
 
 
 # Results and Discussion
-At first the measured frequency responses are illustrated. Afterwords plots for choosing filter length and delay are shown. All results for both microphones and receivers will be discussed.
+At first the measured frequency responses are illustrated. Afterwords plots for choosing filter length and delay are shown. These plots work with colorbars. Our purpose is not quantify the results but to qualify the best results by color.   All results for both microphones and receivers will be discussed.
 
 ## Impulse responses
 The following figure shows the frequency responses of 10 different microphones. The amplitudes of the frequency responses are not exactly the same due to the difference of the measured microphones with an offset of +/- 1.5 dB. Between the relevant range from 500 to 4000 Hz the microphones show similar spectral shape of their frequency responses. Because these little differences are small we use the mean of the frequency responses. With the fourier of the mean frequency response `v_irsens_mean` we calculate a inversion filter for every Roland CS-10EM Binaural Microphone.
@@ -87,7 +87,7 @@ The first figure uses the mean value of all `max_error_mic`. What the figure doe
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/JicwoqRTfeb69Tc/preview" width="550">
 
-Let us see, how the different parameter combinations work to the worst impulse response. In the second figure we show the maxiumum of all `max_error_mic`. Here the smallest error for the maximum of all impulse responses appears at `N=8` and `D=3`. 
+Let us see, how the different parameter combinations work to the worst impulse response. In the second figure we show the maxiumum of all `max_error_mic`. Here the smallest error for the maximum of all impulse responses appears at `N=8` and `D=3`. So these filter parameters even work good for the worst set-up.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/Tggj3QNGKykqboK/preview" width="550">
 
