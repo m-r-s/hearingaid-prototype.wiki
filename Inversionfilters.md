@@ -110,32 +110,15 @@ The results show us, that there are various parameter combinations that work goo
 * Ergebnisse Diskussion Fehlerdiskussion
 
 
+# Acknowledgments
+Special thanks to Florian Denk, Marc René Schädler and the Medical Physics group for their support throughout this work.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-******
-
-
-
-
-
-
-
-
-
+# References
 
 [1] Kirkeby, O., & Nelson, P. A. (1999). Digital filter design for inversion problems in sound reproduction. Journal of the Audio Engineering Society, 47(7/8), 583-595.
 
 [2] Denk, F., Ernst, S.M.A., Ewert, S.D. Kollmeier, B. (2018) Adapting hearing devices to the individual ear acoustics: Database and target response correction functions for various device styles. Trends in Hearing, vol 22, p. 1-19. DOI:10.1177/2331216518779313
+
+
+
