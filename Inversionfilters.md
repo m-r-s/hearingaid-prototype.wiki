@@ -109,6 +109,15 @@ The results show us, that there are various parameter combinations that work goo
 * Mit eigenen Messungen der Impulsantworten von z.B. anderen Headphones können hiermit auch eigene Inversionsfilter berechnet werden
 * Ergebnisse Diskussion Fehlerdiskussion
 
+Mic:   0.38830
+  -51.63502
+  -21.61600
+    2.13690
+   -5.86821
+    6.76826
+   -3.84954
+    2.51246
+
 
 # Acknowledgments
 Special thanks to Florian Denk, Marc René Schädler and the Medical Physics group for their support throughout this work.
