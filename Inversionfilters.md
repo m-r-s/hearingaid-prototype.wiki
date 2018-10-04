@@ -48,9 +48,11 @@ Beside `v_h`  we are calculating `max_error_mic` as performance indicator. For t
 
 To figure the best length and delay for the receivers' inversion filter, we are using the skript `Inversion_receivers_paramters_plots` (see _inversionfilters_). Basically this skript does the same as `Inversion_mic_parameter_plots` for the microphones does. You can set different filter lengths, delays and frequency range. Also you can set `N_fft` and `mu`, which defines the length of the fast fourier transform and the regularization parameter.
 
-The calculation of the inversion filter is done in `Calculation_inversion_receiver` (see also _inversionfilters_). Here is the major difference to the calculation of the inversion filter of the microphones. For the receiver we do not want to have a flat frequency response at the eardrum. The frequency response of the receiver is to be modified such that the device approaches the transfer characteristics of the open ear. Therefor we measured the transfer characteristics, called Target Response Correction Functions (TRCF) at the eardrum (see _inversionfilters/impulse_responses/HRIR\__). 
+The calculation of the inversion filter is done in `Calculation_inversion_receiver` (see also _inversionfilters_). Here is the major difference to the calculation of the inversion filter of the microphones. For the receiver we do not want to have a flat frequency response at the eardrum. The frequency response of the receiver is to be modified such that the device approaches the transfer characteristics of the open ear. Therefor we measured the Head Related Transfer Function (HRTF) of an open ear at the eardrum and the HRTF at and with mircrophones of the hearingaid. Both can be found in _inversionfilters/impulse_responses/HRIR\__. By deviding those two different transfer function we get the Traget Response Correction Function TRCF. This is the transfer function we want the receivers to achieve with the inversion filter. [2]
 
-In the beginning of `Calculation_inversion_receiver` we load the impulse responses of the receivers. These impulse responses are again summarized to a mean receiver impulse response, which we want to invert. Also we summarize all measured TRCFs to a mean TRCF. In `vf_resp_desired` we devide the mean TRCF by the mean receiver impulse response, which is to be inverted.
+In the beginning of `Calculation_inversion_receiver` we load the impulse responses of the receivers. These impulse responses are again summarized to a mean receiver impulse response `v_HpIR_mean`, which we want to invert in the mentioned manner. Also we summarize all measured TRCFs to `vf_trcf_mean`. By dividing `vf_trcf_mean` with the fourier transform of `v_HpIR` we get `vf_resp_desired`. This is the desired frequency response of the inversion filter.
+
+
 
 This mean impulse response will be set for the calculation of the inversion filter v_h in kn_inversion, so v_h is a mean inversion filter for all measured microphones. In Calculation_inversion_mic the calculation of v_h will be done for all values of filter's length and delay.
 
@@ -142,3 +144,5 @@ What the three figures tell us is, that there are various parameter combinations
 
 
 [1] Kirkeby, O., & Nelson, P. A. (1999). Digital filter design for inversion problems in sound reproduction. Journal of the Audio Engineering Society, 47(7/8), 583-595.
+
+[2] Denk, F., Ernst, S.M.A., Ewert, S.D. Kollmeier, B. (2018) Adapting hearing devices to the individual ear acoustics: Database and target response correction functions for various device styles. Trends in Hearing, vol 22, p. 1-19. DOI:10.1177/2331216518779313
