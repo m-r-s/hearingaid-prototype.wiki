@@ -93,7 +93,7 @@ In the second figure we show the maxiumum of all `max_error_mic`. Here the small
 
 We also considered the mean + 2*Std of all `max_error_mic` in the thrid figure, where Std is the standard deviation. Here we get smallest `max_error_mic` for `N=16` and `D=3`. Longer filters also perform good.
 
-The results show us, that there are various parameter combinations that work good. We do not necessarily need long filters for good inversion. This is nice to know, as we want to reduce latency due to calculation time for the hearing aid prototype. Ergo we want to choose `N=8`. We argue `N=8` to be of good choice because of the results in the first and second figure. Even in the thrid figure this length performs good. For this length `D=3` shows the best results in all three figures. On top of that, `N=8` and `D=3` works the best for the worst impulse response according to the second figure. In the end we determine `N=8` and `D=3` to be the best filter parameters for the microphones. The values `v_h` are presented in the conclusion.
+The results show us, that there are various parameter combinations that work good. We do not necessarily need long filters for good inversion. This is nice to know, as we want to reduce latency due to calculation time for the hearing aid prototype. Ergo we want to choose `N=8`. We argue `N=8` to be of good choice because of the results in the first and second figure. Even in the thrid figure this length performs good. For this length `D=3` shows the best results in all three figures. On top of that, `N=8` and `D=3` works the best for the worst impulse response according to the second figure. In the end we determine `N=8` and `D=3` to be the best filter parameters for the microphones. The values of `v_h` are presented in the conclusion.
 
 
 
@@ -114,8 +114,7 @@ The second figure shows the maximum of all `max_error_receiv`. For this toughest
 The thrid figure shows the mean value of `mean_error_receiv`. To demonstrates the impact of `mu` to the inversion for `N=8` the colorbar is of small scale.
 
 All three different examinations of the inversion filter performance for different parameters show the same trend. Especially the first and the second figure show, that some particular parameter combinations work good and others don't. Again we can see in the first figure, that short filters work comparable good as long filters. Furthermore we still want to reduce calculation time on the prototype. That is why we consider only short filters in our choice. Based on the first figure we then choose `N=16` and `D=8` as filter parameters. The second figure reinforces this decision. Even for the toughest inversion these parameters work the best compared with every other parameter combination!
-In the thrid figure we are working on a different colorbar scale, because of the different calculation of `mean_error_receiv`. For `N=16` we get the smallest mean error for the smallest `mu`. For short filters the inversion influenced by `mu` is performing good for small values of `mu`.
-
+In the thrid figure we are working on a different colorbar scale, because of the different calculation of `mean_error_receiv`. For `N=16` we get the smallest error for the smallest `mu`. For short filters the inversion is performing better for small values of `mu`. In the end we determine `N=16`, `D=8` and `mu=0.001` to be the best filter parameters for the inversion of the receivers. The values `v_Ht` are presented in the conclusion.
 
 
 
