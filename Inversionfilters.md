@@ -99,7 +99,7 @@ The results show us, that there are various parameter combinations that work goo
 
 
 ## Receivers
-Skript `Inversion_receivers_parameters_plots` gives three figures. Within the figures regularization parameter `mu` is changing. The x-axis are representing the delay `D`. In this section the colorbars of the following figures change in scale.
+Skript `Inversion_receivers_parameters_plots` gives three figures. Within the figures regularization parameter `mu` is changing. The x-axis are representing the delay `D`. In this section the colorbars of the following figures to change in scale.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/mP68pmQ8cQC4RKL/preview">
 
@@ -113,28 +113,29 @@ The second figure shows the maximum of all `max_error_receiv`. For this toughest
 
 The thrid figure shows the mean value of `mean_error_receiv`. To demonstrates the impact of `mu` to the inversion for `N=8` the colorbar is of small scale.
 
-All three different examinations of the inversion filter performance for different parameters show the same trend. Especially the first and the second figure show, that some particular parameter combinations work good and others don't. Again we can see in the first figure, that short filters work comparable good as long filters. Furthermore we still want to reduce calculation time on the prototype. That is why we consider only short filters in our choice. Based on the first figure we then choose `N=16` and `D=8` as filter parameters. The second figure reinforces this decision. Even for the toughest inversion these parameters work the best compared with every other parameter combinations!
-In the thrid figure we are working on a different colorbar scale, because of the different calculation of `mean_error_receiv`. For `N=16` `mean_error_receiv` is small for small `mu`. For short filters the inversion is performing better for small values of `mu`. In the end we determine `N=16`, `D=8` and `mu=0.001` to be the best filter parameters for the inversion of the receivers. The values `v_Ht` are presented in the conclusion.
+All three different examinations of the inversion filter performance for different parameters show the same trend. Especially the first and the second figure show, that some particular parameter combinations work good and others don't. Again we can see in the first figure, that short filters work comparable good as long filters. Furthermore we still want to reduce calculation time on the prototype. That is why we consider only short filters in our choice. Based on the first figure we then choose `N=16` and `D=8` as filter parameters. The second figure reinforces this decision. Even for the toughest inversion these parameters work the best compared with every other parameter combination!
+In the thrid figure we are working on a different colorbar scale, because of the different calculation of `mean_error_receiv`. For `N=16` we get the smallest error for the smallest `mu`. For short filters the inversion is performing better for small values of `mu`. In the end we determine `N=16`, `D=8` and `mu=0.001` to be the best filter parameters for the inversion of the receivers. The values `v_Ht` are presented in the conclusion.
+
+
 
 
 
 
 # Conclusion
-* Mit welchen Daten Ergebnissen sind wir zu welcher Entscheidung gekommen
+In this work we determined the best inversion filter parameters lenght, delay and regularization parameter `mu` for both the microphones and the receivers of the hearing aid prototype. Knowing those filter parameters we calculate the inversion filter according to Kirkeby and Nelson's work [1]. For the microphones we recommend the following filter coefficients: 
+
+`0.38830 -51.63502 -21.61600 2.13690 -5.86821 6.76826 -3.84954 2.51246`
+
+For the receiver we recommend: 
+
+`-0.0051100 0.0058418 -0.0029015 -0.0075854 0.0054159 -0.0065281 -0.0138712 0.0280986 -0.0101577 -0.0018500 -0.0015728 0.0011131 0.0135029 -0.0179051 0.0148077 -0.0026030`
+
+
+
 * Diese Filterkoeffizienten finden sich auch in der config....
 * Mit eigenen Messungen der Impulsantworten von z.B. anderen Headphones können hiermit auch eigene Inversionsfilter berechnet werden
-* Ergebnisse Diskussion Fehlerdiskussion
 
-In future one could examine the improvement of a individualized filter parameter calculation.
 
-Mic:   0.38830
-  -51.63502
-  -21.61600
-    2.13690
-   -5.86821
-    6.76826
-   -3.84954
-    2.51246
 
 
 # Acknowledgments
