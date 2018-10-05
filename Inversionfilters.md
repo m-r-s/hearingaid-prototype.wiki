@@ -103,11 +103,15 @@ The results show us, that there are various parameter combinations that work goo
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/mP68pmQ8cQC4RKL/preview">
 
-The first figure shows the mean value of all different `max_error_receiv`
+The first figure shows the mean value of all different `max_error_receiv`. For this examination filter parameters of length `N=16` and `D=8` would be of good choice. Longer filters with more delay perform slightly better.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/NSLWd2HPcxr2MYs/preview">
 
+The second figure shows the maximum of all `max_error_receiv`. This toughest inversion problem regarding the impulse responses, filter parameters of `N=16` and `D=8`, but also `N=32` with less and more delay work good.
+
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/MtAGw6mQEN8XGDz/preview">
+
+The thrid figure demonstrates the impact of `mu` to the inversion for `N=8`.  
 
 The first figure uses. 
 
