@@ -107,25 +107,27 @@ The first figure shows the mean value of all different `max_error_receiv`. For t
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/NSLWd2HPcxr2MYs/preview">
 
-The second figure shows the maximum of all `max_error_receiv`. This toughest inversion problem regarding the impulse responses, filter parameters of `N=16` and `D=8`, but also `N=32` with less and more delay work good.
+The second figure shows the maximum of all `max_error_receiv`. For this toughest inversion problem, regarding the impulse responses, filter parameters of `N=16` and `D=8`, but also `N=32` with less and more delay work good.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/MtAGw6mQEN8XGDz/preview">
 
-The thrid figure demonstrates the impact of `mu` to the inversion for `N=8`.  
+The thrid figure shows the mean value of `mean_error_receiv`. To demonstrates the impact of `mu` to the inversion for `N=8` the colorbar is of small scale.
 
-The first figure uses. 
-
-
-The zoom in scale of figure three shows the influence of `mu`
+All three different examinations of the inversion filter performance for different parameters show the same trend. Especially the first and the second figure show, that some particular parameter combinations work good and others don't. Again we can see in the first figure, that short filters work comparable good as long filters. Furthermore we still want to reduce calculation time on the prototype. That is why we consider only short filters in our choice. Based on the first figure we then choose `N=16` and `D=8` as filter parameters. The second figure reinforces this decision. Even for the toughest inversion these parameters work the best compared with every other parameter combination!
+In the thrid figure we are working on a different colorbar scale, because of the different calculation of `mean_error_receiv`. For `N=16` we get the smallest mean error for the smallest `mu`. For short filters the inversion influenced by `mu` is performing good for small values of `mu`.
 
 
 
 
-The first figure that there are good combinations working much better then the bad combination. Fo the worst we have similar behaviour. For the thrid figure we calculated the error in a different way (`auditory_distance`), so we get different error values. It shows trend to small `mu` being good for our choice.
 
-Again we see that there are good and bad parameter combinations and we see that it is not necessarily to have long filters. That is why we just consider N=8,16 to be discussed.
 
- That is why we want to argue a filter with length 16 to be good for our purpose.
+
+
+ For the thrid figure we calculated the error in a different way (`auditory_distance`), so we get different error values. It shows trend to small `mu` being good for our choice.
+
+
+
+
 
 `mu` does not really make a difference and could be left out.
 
