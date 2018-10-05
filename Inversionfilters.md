@@ -99,7 +99,7 @@ The results show us, that there are various parameter combinations that work goo
 
 
 ## Receivers
-`Inversion_receivers_parameters_plots` gives three different figures. All of them show results for different values of regularization parameter `mu`. In this section the colorbars of the following figures to change in scale and the x-axis are representing the delay `D`.
+Skript `Inversion_receivers_parameters_plots` gives three figures. Within the figures regularization parameter `mu` is changing. The x-axis are representing the delay `D`. In this section the colorbars of the following figures to change in scale.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/mP68pmQ8cQC4RKL/preview">
 
