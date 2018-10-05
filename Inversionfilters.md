@@ -83,7 +83,7 @@ The skript `Inversion_mic_parameter_plots` gives you three plots as shown below.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/FJM5z8K9apRtRaG/preview" width="550">
 
-The first figure uses the mean value of all `max_error_mic`. We can see that there are parameter combinations performing good and others performing bad. In this figure filter parameters of length `N=8` and Delay `D=3` would be of good choice. Longer filters perform similar.
+The first figure uses the mean value of all `max_error_mic`. In this figure filter parameters of length `N=8` and Delay `D=3` would be of good choice. Longer filters perform similar.
 
 <img src="https://cloudstorage.elearning.uni-oldenburg.de/s/JicwoqRTfeb69Tc/preview" width="550">
 
@@ -99,13 +99,15 @@ The results show us, that there are various parameter combinations that work goo
 
 
 ## Receivers
-`Inversion_receivers_parameters_plots` gives three different figures. All of them show results for different values of regularization parameter `mu`. In this section the colorbars of the following figures to change in scale!
+`Inversion_receivers_parameters_plots` gives three different figures. All of them show results for different values of regularization parameter `mu`. In this section the colorbars of the following figures to change in scale and the x-axis are representing the delay `D`.
 
-<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/ncBS69p3R4ogxzf/preview" width="550">
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/mP68pmQ8cQC4RKL/preview">
 
-<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/Hy82rAfwwok8wBm/preview" width="550">
+The first figure shows the mean value of all different `max_error_receiv`
 
-<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/gT4xJKdHwSsHJCS/preview" width="550">
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/NSLWd2HPcxr2MYs/preview">
+
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/MtAGw6mQEN8XGDz/preview">
 
 The first figure uses. 
 
