@@ -101,7 +101,11 @@ The results show us, that there are various parameter combinations that work goo
 ## Receivers
 `Inversion_receivers_parameters_plots` gives three different figures. All of them show results for different values of regularization parameter `mu`. In this section the colorbars of the following figures to change in scale!
 
-<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/FJM5z8K9apRtRaG/preview" width="550">
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/ncBS69p3R4ogxzf/preview" width="550">
+
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/Hy82rAfwwok8wBm/preview" width="550">
+
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/gT4xJKdHwSsHJCS/preview" width="550">
 
 The first figure uses. 
 
