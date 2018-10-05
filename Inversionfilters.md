@@ -130,10 +130,8 @@ For the receiver we recommend:
 
 `-0.0051100 0.0058418 -0.0029015 -0.0075854 0.0054159 -0.0065281 -0.0138712 0.0280986 -0.0101577 -0.0018500 -0.0015728 0.0011131 0.0135029 -0.0179051 0.0148077 -0.0026030`
 
+You can find these filter coefficients in the openMHA.cfg for the microphones in `mha.transducers.calib_in.fir` and for the receivers in `mha.transducers.calib_out.fir`. If you measure your headphones by yourself you can determine your inversion filters with the presented procedure.
 
-
-* Diese Filterkoeffizienten finden sich auch in der config....
-* Mit eigenen Messungen der Impulsantworten von z.B. anderen Headphones können hiermit auch eigene Inversionsfilter berechnet werden
 
 
 
