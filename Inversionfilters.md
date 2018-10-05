@@ -99,7 +99,25 @@ The results show us, that there are various parameter combinations that work goo
 
 
 ## Receivers
-`Inversion_receivers_parameters_plots` gives you two different figures. Both show results for different values of regularization parameter `mu`.
+`Inversion_receivers_parameters_plots` gives three different figures. All of them show results for different values of regularization parameter `mu`. In this section the colorbars of the following figures to change in scale!
+
+<img src="https://cloudstorage.elearning.uni-oldenburg.de/s/FJM5z8K9apRtRaG/preview" width="550">
+
+The first figure uses. 
+
+
+The zoom in scale of figure three shows the influence of `mu`
+
+
+
+
+The first figure that there are good combinations working much better then the bad combination. Fo the worst we have similar behaviour. For the thrid figure we calculated the error in a different way (`auditory_distance`), so we get different error values. It shows trend to small `mu` being good for our choice.
+
+Again we see that there are good and bad parameter combinations and we see that it is not necessarily to have long filters. That is why we just consider N=8,16 to be discussed.
+
+ That is why we want to argue a filter with length 16 to be good for our purpose.
+
+`mu` does not really make a difference and could be left out.
 
 
 
@@ -120,7 +138,7 @@ Mic:   0.38830
 
 
 # Acknowledgments
-Special thanks to Florian Denk, Marc René Schädler and the Medical Physics group for their support throughout this work.
+I would like to thank Florian Denk, Marc René Schädler and the Medical Physics group for their support throughout this work.
 
 
 # References
