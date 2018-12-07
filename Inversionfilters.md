@@ -123,13 +123,14 @@ In the thrid figure we are working on a different colorbar scale, because of the
 
 
 # Conclusion
-In this work we determined the best inversion filter parameters lenght, delay and regularization parameter `mu` for both the microphones and the receivers of the hearing aid prototype. Knowing those filter parameters we calculate the inversion filter according to Kirkeby and Nelson's work [1]. For the microphones we recommend the following filter coefficients: 
+In this work we determined the best inversion filter parameters lenght, delay and regularization parameter `mu` for both the microphones and the receivers of the hearing aid prototype. Knowing those filter parameters we calculate the inversion filter according to Kirkeby and Nelson's work [1]. For the microphones we recommend the following filter coefficients for v_h: 
 
 `0.38830 -51.63502 -21.61600 2.13690 -5.86821 6.76826 -3.84954 2.51246`
+with `N = 8` und `D = 3`
 
 For the receiver we recommend: 
 
-`-0.0051100 0.0058418 -0.0029015 -0.0075854 0.0054159 -0.0065281 -0.0138712 0.0280986 -0.0101577 -0.0018500 -0.0015728 0.0011131 0.0135029 -0.0179051 0.0148077 -0.0026030`
+`-0.0051100 0.0058418 -0.0029015 -0.0075854 0.0054159 -0.0065281 -0.0138712 0.0280986 -0.0101577 -0.0018500 -0.0015728 0.0011131 0.0135029 -0.0179051 0.0148077 -0.0026030` with `N = 16` und `D = 8`
 
 You can find these filter coefficients in the _openMHA.cfg_ for the microphones in `mha.transducers.calib_in.fir` and for the receivers in `mha.transducers.calib_out.fir`. If you now want to use your own measurements you can use the presented procedure to determine your inversion filters.
 
