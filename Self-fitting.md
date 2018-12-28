@@ -6,3 +6,6 @@ It allows to easily toggle/set actions/variables from a remote PC and design a m
 An [example is implemented in Octave](https://github.com/m-r-s/hearingaid-prototype/blob/master/tools/selffitting_gui.m)
 ![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/selffitting.jpg)
 
+The example code requires netcat and sends the commands to 127.0.0.1 port 33338.
+In order to pass the commands to the prototype you need to forward the local port 33338 to the prototype (and run the latest code on the prototype as well).
+A more detailed description will follow...
