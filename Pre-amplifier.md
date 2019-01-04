@@ -42,7 +42,7 @@ The gain is computed by G = (1+R6/R5) * R11/R10 = 11 * R11/1kΩ
 * The amplifier inverts the signal
 * The supply voltage is delivered to the signal port of the microphone. Make sure the particular electret microphone is compatible with the supply voltage of the amplifier.
 * The maximum output voltage amplitude of the amplifier is a bit less than half the supply voltage – keep this in mind when setting the gain
-* Consider the sensitivity of your soundcard when setting the amplifier gain, we recomment to allow for 120 dB SPL - the microphone itself generates about 0.01V for 94 dB SPL, and 0.2V for 120 dB SPL.
+* Consider the sensitivity of your soundcard when setting the amplifier gain, we recommend to allow for 120 dB SPL - the microphone itself generates about 0.01V for 94 dB SPL, and 0.2V for 120 dB SPL.
 
 
 
