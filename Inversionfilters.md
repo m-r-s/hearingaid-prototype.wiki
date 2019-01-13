@@ -1,4 +1,4 @@
-**The scripts for the compensation of the microphones has been revised. This article still refers to an old version of the code.**
+**The scripts for the compensation of the microphones and receivers has been revised. This article still refers to an old version of the code.**
 
 As already mentioned in [Calibration](https://github.com/m-r-s/hearingaid-prototype/wiki/Calibration#input-level-calibration-with-a-level-metermeasurement-microphone) we are using inversion filters for calibration purposes. In this chapter, we want to show how we calculate them and why we choose a specific length and delay of the filters. After calibration is done these filters enable us to determine the sound pressure level (SPL) of the sound field. Furthermore, as the output inversion filter leads to an acoustic transparent device, we know the SPL at the eardrum, as there would not be a device in the ear canal. With this knowledge we can then measure the hearing threshold level and then all together calculate how much gain is needed making a certain sound audible.
 
