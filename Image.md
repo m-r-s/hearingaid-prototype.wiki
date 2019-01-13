@@ -1,5 +1,5 @@
 # Download
-**Version 1.2**:
+**Version 1.2**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-1.2.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - **INCREASED OUTPUT REFERENCE LEVEL TO 100.8 dB SPL** (by 8 dB)
 - Revised [input](https://github.com/m-r-s/hearingaid-prototype/blob/1.2/inversionfilters/Inversion_microphone_parameter_plots.m) and [output](https://github.com/m-r-s/hearingaid-prototype/blob/1.2/inversionfilters/Inversion_receivers_paramters_plots.m) [compensation filter calculation](Inversionfilters)
 - and [updated coefficients in openMHA.cfg](https://github.com/m-r-s/hearingaid-prototype/blob/1.2/openMHA.cfg#L12)
