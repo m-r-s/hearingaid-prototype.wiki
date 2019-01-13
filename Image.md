@@ -1,7 +1,7 @@
 # Download
 **Version 1.2**:
 - **INCREASED OUTPUT REFERENCE LEVEL TO 100.8 dB SPL** (by 8 dB)
-- Revised [input](https://github.com/m-r-s/hearingaid-prototype/blob/1.2/inversionfilters/Inversion_microphone_parameter_plots.m) and [output](https://github.com/m-r-s/hearingaid-prototype/blob/1.2/inversionfilters/Inversion_receivers_paramters_plots.m) compensation filter calculation
+- Revised [input](https://github.com/m-r-s/hearingaid-prototype/blob/1.2/inversionfilters/Inversion_microphone_parameter_plots.m) and [output](https://github.com/m-r-s/hearingaid-prototype/blob/1.2/inversionfilters/Inversion_receivers_paramters_plots.m) [compensation filter calculation](Inversionfilters)
 - and [updated coefficients in openMHA.cfg](https://github.com/m-r-s/hearingaid-prototype/blob/1.2/openMHA.cfg#L12)
 - Added [self-fitting GUI](https://github.com/m-r-s/hearingaid-prototype/wiki/Self-fitting) functionality
 - Updated openMHA to version 4.7.0
