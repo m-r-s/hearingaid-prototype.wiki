@@ -7,5 +7,6 @@ An [example is implemented in Octave](https://github.com/m-r-s/hearingaid-protot
 ![Image](https://github.com/m-r-s/hearingaid-prototype/blob/master/images/selffitting.jpg)
 
 The example code requires netcat and sends the commands to 127.0.0.1 port 33338.
-In order to pass the commands to the prototype you need to forward the local port 33338 to the prototype (and run the latest code on the prototype as well).
+In order to pass the commands to the prototype you need to forward the local port 33338 to the prototype, i.e., connect with `ssh -L33338:localhost:33338 pi@172.24.1.1` under Linux, and run at least version 1.2 of the SD-card image on the prototype.
+
 A more detailed description will follow...
