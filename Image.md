@@ -1,6 +1,7 @@
 # Download
-**Version 2.0**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-1.3.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
-- Added a selection of recordings which can be used with the self-fitting GUI
+**Version 2.0**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.0.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
+- Added a [selection of recordings](https://github.com/m-r-s/hearingaid-prototype/tree/master/recordings) which can be used with the self-fitting GUI
+- Small improvements to [self-fitting GUI](https://github.com/m-r-s/hearingaid-prototype/wiki/Self-fitting)
 - Tried to fix data inconsistency when recording
 - Updated openMHA to version 4.8.1
 - Updated Raspbian
