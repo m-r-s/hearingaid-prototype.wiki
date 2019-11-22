@@ -1,10 +1,15 @@
 # Download
+**Version 2.3**: SD-card image| [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
+- Updated openMHA to version 4.9.0 (which required also changes to openMHA.cfg)
+- Update Raspbian (but not Linux-kernel)
+- Installed [playrec](https://www.playrec.co.uk/)
+- Added real-time processing option with GNU/Octave
+
 **Version 2.2**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.2.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Added more [recorded samples](https://github.com/m-r-s/hearingaid-prototype/tree/master/recordings) (from noisy Lisbon/Portugal)
 - Increased threshold noise by 6dB (adjusted thresholds in self-fitting GUI accordingly)
 - Updated openMHA to version 4.9.0 (which required also changes to openMHA.cfg)
 - Update Raspbian (but not Linux-kernel)
-- Known issue: SD-card image does not expand on first boot
 
 **Version 2.0**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.0.img.xz) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Added a [selection of recordings](https://github.com/m-r-s/hearingaid-prototype/tree/master/recordings) which can be used with the self-fitting GUI
