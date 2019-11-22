@@ -27,7 +27,7 @@ Please read about the consequences of noise induced hearing loss before proceedi
 
 
 # Image download
-* [Latest SD-card image (version 2.2)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.2.img.xz)
+* [Latest SD-card image (version 2.3)](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.3.img.zst)
 
 I (Marc René Schädler) sign the released images with GPG.
 The signatures can be found in the repository:
