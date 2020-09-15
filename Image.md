@@ -1,5 +1,5 @@
 # Download
-**Version 2.3**: [SD-card image](https://cloudstorage.uni-oldenburg.de/s/eV4pKm9fU3W4Z2u/download?path=%2F&files=raspbian-openMHA-2.2.img.zst) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
+**Version 2.3**: [SD-card image](https://cs.uol.de/s/jGrBmXQNDGpR9QG/download) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Updated openMHA to version 4.10.0
 - Update Raspbian (but not Linux-kernel)
 - Installed [playrec](https://www.playrec.co.uk/)
