@@ -134,4 +134,4 @@ OpenMHA is free software: http://www.openmha.org
 
 The openMHA README file provides further pointers: https://github.com/HoerTech-gGmbH/openMHA/blob/master/README.md
 
-
+Download link for one-page setup instructions: https://cs.uol.de/s/AqroQ2ZHmcr8qWC
