@@ -1,4 +1,4 @@
-# Ideas for workshops with mobile hearing aid prototype 
+# Ideas for workshops with the mobile hearing aid prototype 
 
 ## Rationale
 Spoken language is natively used by humans to communicate with each other, and a very important tool for social and cultural participation.
