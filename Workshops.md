@@ -1,5 +1,3 @@
-Download link for the Instructions-PDF: https://cs.uol.de/s/AqroQ2ZHmcr8qWC
-
 # Ideas for workshops with mobile hearing aid prototype 
 
 ## Rationale
