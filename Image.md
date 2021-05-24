@@ -1,4 +1,11 @@
 # Download
+**Version 2.4**: SD-card image | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
+- Updated openMHA to version 4.15.0
+- Updated Raspian
+- Updated Linux kernel to version 5.10
+- Removed .git folders of openMHA and hearingaid-prototype to keep image size small 
+- Changed back image compression format to xz (requested by a user)
+
 **Version 2.3**: [SD-card image](https://cs.uol.de/s/jGrBmXQNDGpR9QG/download) | [GPG-signature](https://github.com/m-r-s/hearingaid-prototype/tree/master/signatures)
 - Updated openMHA to version 4.10.0
 - Update Raspbian (but not Linux-kernel)
